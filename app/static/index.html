@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScamShield</title>
+<meta name="description" content="Explainable detection of digital-arrest and financial scam messages in code-mixed Indian languages">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13z' fill='%231f4e8c'/><path d='m22 32 7 7 14-15' stroke='white' stroke-width='6' fill='none' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap brand">
+    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13z"/><path class="tick" d="m22 32 7 7 14-15"/></svg>
+    <div>
+      <h1>ScamShield</h1>
+      <p class="tag">Check a message or call recording for digital-arrest &amp; financial scams · English · हिन्दी · ಕನ್ನಡ</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card input">
+    <div class="row">
+      <label for="examples" class="lbl">Try an example</label>
+      <select id="examples"><option value="">Choose an example…</option></select>
+    </div>
+    <label for="msg" class="lbl">Paste the message</label>
+    <textarea id="msg" rows="6" placeholder="e.g. Main CBI officer bol raha hoon, aapka Aadhaar money laundering case me hai…"></textarea>
+    <div class="actions">
+      <button id="go" class="primary">Check message</button>
+      <button id="clear" class="ghost" type="button">Clear</button>
+    </div>
+    <details class="audio">
+      <summary>Or upload a call recording / WhatsApp voice note</summary>
+      <div class="audio-row">
+        <input id="audio" type="file" accept=".wav,.mp3,.m4a,.ogg,.opus,.webm,.flac,.aac,audio/*">
+        <button id="goaudio" class="secondary">Transcribe &amp; check</button>
+      </div>
+      <p class="hint" id="audiohint">Speech is transcribed offline with Whisper (Hindi / Kannada / English auto-detected). The first run downloads the model and can take a minute.</p>
+    </details>
+  </section>
+
+  <div id="status" class="status" role="status" aria-live="polite"></div>
+
+  <section id="result" class="card result" hidden>
+    <div class="verdict-row">
+      <div id="badge" class="badge">—</div>
+      <div class="meta">
+        <div class="prob"><span id="probtxt"></span><div class="bar"><div id="probbar"></div></div></div>
+        <div class="cat">Category: <strong id="category"></strong></div>
+      </div>
+    </div>
+
+    <div id="transcriptbox" class="transcript" hidden>
+      <h3>Transcript <small id="audiolang"></small></h3>
+    </div>
+
+    <h3>Why? Highlighted manipulation tactics</h3>
+    <div id="highlighted" class="highlighted"></div>
+    <ul id="legend" class="legend"></ul>
+
+    <div class="explain-head">
+      <h3>Explanation</h3>
+      <div class="toggle" role="tablist">
+        <button id="lang-en" class="on" role="tab" aria-selected="true">EN</button>
+        <button id="lang-kn" role="tab" aria-selected="false">ಕನ್ನಡ</button>
+      </div>
+    </div>
+    <p id="explanation" class="explanation"></p>
+    <p id="notes" class="notes"></p>
+    <p class="foot" id="foot"></p>
+  </section>
+
+  <section class="card help">
+    <strong>Remember:</strong> “Digital arrest” does not exist in Indian law. Police, CBI or RBI never ask you to stay on a video call or transfer money.
+    Report fraud at <strong>1930</strong> or <a href="https://cybercrime.gov.in" target="_blank" rel="noopener">cybercrime.gov.in</a>.
+  </section>
+</main>
+<footer class="wrap small">ScamShield · NLP Experiential Learning, RVCE · research prototype trained on synthetic data — always verify independently.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -20,8 +20,8 @@ LEXICON: Dict[str, List[str]] = {
         r"\b(?:cbi|ncb|trai|rbi|sebi|enforcement directorate|narcotics(?: control)?(?: bureau| dept| department)?|"
         r"customs?(?: officer| dept| department)?|income tax(?: dept| department)?|supreme court(?: of india)?|"
         r"(?:mumbai|delhi) (?:police|crime branch)(?: cyber cell| crime branch)?|cyber ?(?:crime|cell|police|wing)(?: branch| cell| wing| police)?|"
-        r"crime branch|telecom regulatory authority|ed office|judge)\b",
-        r"\b(?:inspector|dcp|acp|sub-inspector|officer)\b(?:\s+[a-z]+){0,2}",
+        r"crime branch|telecom regulatory authority|ed office|judge)(?:\s+(?:officer|headquarters|notice|order))?\b",
+        r"\b(?:inspector|dcp|acp|sub-inspector|officer)\b(?:\s+(?-i:[A-Z][a-z]+)){0,2}",
         r"\b(?:fedex|dhl|blue ?dart|dtdc|india post|aramex|sbi|hdfc(?: bank)?|icici(?: bank)?|axis(?: bank)?|canara(?: bank)?|"
         r"pnb|kotak|yono|jio|airtel|vodafone|amazon|flipkart|kbc|bescom|fastag|paytm|microsoft support|customer care|"
         r"bank manager|head office|electricity board|bijli vibhag|gas agency|lpg gas agency|hotel booking agency)\b",
@@ -38,7 +38,7 @@ LEXICON: Dict[str, List[str]] = {
         r"तुरंत|आज ही|आज रात|जल्दी|आखिरी|ತಕ್ಷಣ|ಇಂದೇ|ಇಂದು ರಾತ್ರಿ|ಬೇಗ|ಕೊನೆಯ ದಿನ",
     ],
     "ISOLATION_SECRECY": [
-        r"\b(?:do ?n[o']?t|never)\s+(?:tell|inform|disconnect|mention|discuss|consult|call|speak|talk|mute|leave|move|share (?:signals|this))\b[^.!?]{0,40}",
+        r"\b(?:do ?n[o']?t|never)\s+(?:tell|inform|disconnect|mention|discuss|consult|call|speak|talk|mute|leave|move|share signals)\b[^.!?]{0,40}",
         r"\b(?:stay|remain|keep)\s+(?:on|the)\s+(?:the\s+)?(?:video\s+)?(?:call|line)\b|\bkeep (?:the )?camera on\b|"
         r"\b(?:tell|inform)\s+(?:nobody|no one)\b|\b(?:confidential|secret investigation|keep (?:this|it) (?:confidential|secret|quiet))\b|"
         r"\bdelete this chat\b",
