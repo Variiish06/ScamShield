@@ -2,7 +2,7 @@
 
 Backends (override with env ``SCAMSHIELD_BACKEND=ensemble|transformer|baseline``; default ``auto``):
 * ``ensemble`` (auto default when both are trained): 50/50 average of MuRIL and TF-IDF probabilities;
-  spans = MuRIL BIO spans + non-overlapping rule spans.
+  spans = rule spans + non-overlapping MuRIL BIO spans.
 * ``transformer``: joint MuRIL model (verdict, category, BIO spans) + rule spans.
 * ``baseline``: TF-IDF + LogisticRegression + rule-based tactic detector (always available fallback).
 
@@ -123,7 +123,7 @@ class ScamShield:
                     "notes": notes + [msg], "latency_ms": round((time.perf_counter() - t0) * 1000, 1), **ex}
         cls = self._classify(text)
         rule_spans = [s.as_list() for s in detect_tactics(text)]
-        spans = merge_spans(cls["model_spans"], rule_spans)
+        spans = merge_spans(rule_spans, cls["model_spans"])  # rules first: better span F1 on val (DECISIONS #19)
         tactics = sorted({s[2] for s in spans})
         verdict = fuse(cls["p_scam"], tactics)
         if verdict == "SAFE":  # do not highlight "tactics" in a message we judge safe (mixed message for users)

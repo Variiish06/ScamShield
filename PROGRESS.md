@@ -1,6 +1,62 @@
 # PROGRESS
 
-(MORNING SUMMARY will be inserted at the top at the end of the build.)
+## ☀️ MORNING SUMMARY
+
+### What works
+* **End-to-end app**: text and audio in; verdict (SCAM/SUSPICIOUS/SAFE) + probability, category, highlighted tactic
+  spans with legend, EN/ಕನ್ನಡ explanation that always includes the 1930 / cybercrime.gov.in advice. Mobile-friendly UI
+  with 8 preloaded examples, fully offline after the first model download.
+* **Dataset**: 3,664 template examples (48 scam + 34 legit families, 5 language variants, noise) + 318 hand-written
+  test messages; validator passes with 0 problems; `data/DATASET_CARD.md`.
+* **Models**: TF-IDF+LR baseline, multilingual regex tactic lexicon, joint MuRIL model (verdict + category + BIO spans,
+  trained 3 epochs on CPU). Runtime default = 50/50 ensemble + rules-first hybrid spans + fusion rule.
+* **Audio**: faster-whisper small int8 on CPU; 3 sample WAVs in `data/samples/audio/`.
+* **API**: `/health`, `/analyze/text`, `/analyze/audio`, `/examples`, `/whatsapp/webhook` (Twilio TwiML stub), docs at `/docs`.
+* **Tests**: 34 pytest tests pass (fresh venv, main venv, and baseline-only fallback mode).
+* **Final check (M11) done**: fresh venv from `requirements.txt` → tests pass → `.\run.ps1 app` → `/health` OK →
+  3 curl `/analyze/text` calls correct (Hinglish digital arrest = SCAM, HDFC OTP = SAFE, Kanglish parcel scam = SCAM) +
+  audio upload = SCAM.
+
+### Commands to start the demo (Windows, PowerShell, from the project folder)
+```powershell
+.\run.ps1 app          # opens http://localhost:8000 (first start ~10-20 s to load MuRIL)
+.\run.ps1 test         # optional: 34 tests
+```
+(`make` is not installed on this PC; `run.ps1` has the same targets: setup, data, train, eval, app, test.
+If PowerShell blocks the script: `Set-ExecutionPolicy -Scope Process Bypass` first.)
+Demo walkthrough: `reports/DEMO_SCRIPT.md`. First audio upload downloads/loads Whisper (~10-20 s); do one warm-up.
+
+### Final key metrics (all from `reports/RESULTS.md`)
+| | Template test (unseen families) | Hand-written test |
+|---|---|---|
+| Pipeline flagged accuracy: ensemble (runtime) / TF-IDF / MuRIL | **0.997** / 0.931 / 0.987 | **0.950** / 0.937 / 0.906 |
+| Category macro-F1: ensemble / TF-IDF / MuRIL | **0.469** / 0.352 / 0.433 | 0.522 / **0.740** / 0.353 |
+| Tactic span partial F1: hybrid / rules / MuRIL | **0.769** / 0.761 / 0.677 | **0.735** / 0.733 / 0.508 |
+Hand-written test, runtime pipeline: misses 14/164 scams and wrongly flags 2/154 legitimate messages. Latency ≈ 65 ms/message on CPU.
+
+### What failed, was cut or is weaker than hoped
+* **MuRIL alone generalises poorly to hand-written text** (verdict macro-F1 0.728 vs TF-IDF 0.912): it over-fits the
+  template style after 3 CPU epochs and misses many hand-written Hinglish/Kanglish scams. I made the **ensemble** the
+  runtime default *after* seeing this, and that is stated openly in RESULTS.md / DECISIONS #14 (so the ensemble's hand-test numbers are optimistic).
+* Training run 1 (bs16, lr3e-5) underfit the span head (F1 0.0 after epoch 1) and was restarted (bs8, lr5e-5).
+* **Category accuracy is mediocre** (macro-F1 ≈ 0.35–0.52 on unseen scenarios / hand test with the transformer); common confusions:
+  courier vs digital arrest, task-job vs investment. The demo's Kannada electricity example gets SUSPICIOUS with the wrong category (the demo script says so).
+* Hinglish TTS sample is read by an English voice → garbled transcript (no Hindi/Kannada offline TTS voice installed).
+* Streamlit/Gradio alternative skipped (optional). Split is 57/18/18 rather than 70/15/15 (family-level split with few families).
+* Screenshots and team names are placeholders in README / report.
+
+### The 3 most important things to check or improve yourself
+1. **Have a native Kannada (and Hindi) speaker review** the Kannada explanation templates (`src/scamshield/explain/generator.py`)
+   and the native-script data. I wrote them carefully but they have not been checked by a native speaker.
+2. **Test on real messages** (your family's SMS/WhatsApp, with consent; real Hindi/Kannada voice notes). The data is
+   synthetic and every score is an upper bound. Add any failures as new seeds/templates and retrain.
+3. **Verify the references** in `reports/PROJECT_REPORT.md` and add screenshots + team details; consider retraining MuRIL
+   for more epochs on a GPU (Colab) with more style-diverse templates. That is the clearest path to beating the TF-IDF baseline on hand-written text.
+
+## 2026-10-23 M11 — Final check
+- Fresh venv (`.venv_fresh`, deleted afterwards) installed from README commands + requirements.txt without errors; 34/34 tests pass.
+- `.\run.ps1 app` → /health OK (ensemble backend, audio enabled); 3 curl text checks + 1 audio check correct; emoji-only handled.
+- Last fixes found during the check: rules-first hybrid spans (val-justified), no mid-word rule spans, clearer wording for fusion-based SCAM verdicts.
 
 ## 2026-10-23 M0 — Scaffold
 - Repo layout, venv (.venv, Python 3.13.7), requirements.txt, Makefile, run.ps1, run.sh, DECISIONS.md created.

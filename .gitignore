@@ -9,3 +9,4 @@ data/raw/*.wav
 data/raw/*.mp3
 .env
 hf_cache/
+.venv_fresh/

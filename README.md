@@ -37,7 +37,7 @@ flowchart LR
     M --> H2[Category head<br/>10 classes]
     M --> H3[BIO token head<br/>8 tactics]
     N --> R[Rule-based multilingual<br/>tactic lexicon]
-    H3 --> S[Hybrid spans]
+    H3 --> S[Hybrid spans<br/>rules first]
     R --> S
     H1 --> F[Fusion rule<br/>P scam + high-risk tactic count]
     S --> F
@@ -128,14 +128,14 @@ All numbers come from `make eval` on this machine (CPU). The dataset is **synthe
 | System | Template test: pipeline flagged acc | Template test: category macro-F1 | Hand-written test: verdict macro-F1 (model only) | Hand-written test: pipeline flagged acc | Hand-written test: category macro-F1 |
 |---|---|---|---|---|---|
 | TF-IDF + LogReg (baseline) | 0.931 | 0.352 | 0.912 | 0.937 | 0.740 |
-| MuRIL joint model | 0.986 | 0.433 | 0.728 | 0.906 | 0.353 |
+| MuRIL joint model | 0.987 | 0.433 | 0.728 | 0.906 | 0.353 |
 | **Ensemble (runtime default)** | **0.997** | **0.469** | 0.736 | **0.950** | 0.522 |
 
 | Tactic span detector (hand-written test) | Exact F1 | Partial-overlap F1 |
 |---|---|---|
-| Rule lexicon | 0.228 | 0.733 |
+| Rule lexicon | 0.233 | 0.733 |
 | MuRIL token classifier | 0.265 | 0.508 |
-| Hybrid (shown in the app) | 0.289 | 0.688 |
+| Hybrid: rules + MuRIL (shown in the app) | 0.239 | 0.735 |
 
 Latency: about 65 ms per message for the full pipeline on CPU (TF-IDF alone ~3 ms).
 Honest takeaways: MuRIL generalises better to *unseen scenarios* but over-fits the template *style* after 3 CPU epochs,

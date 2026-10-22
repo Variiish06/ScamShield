@@ -51,7 +51,7 @@ def to_labels(preds: List[Dict], rule_spans: List[List[list]]) -> Dict[str, list
         is_scam = p["p_scam"] >= 0.5
         out["verdict"].append("SCAM" if is_scam else "SAFE")
         out["category"].append(hierarchical_category(p["category_probs"], is_scam))
-        spans = merge_spans(p["spans"], rs)
+        spans = merge_spans(rs, p["spans"])
         fused = fuse(p["p_scam"], [s[2] for s in spans])
         out["fused3"].append(fused)
         out["fused_bin"].append("SAFE" if fused == "SAFE" else "SCAM")
@@ -150,7 +150,7 @@ def main() -> None:
             }
             if sname == tname:
                 sres["spans"]["MuRIL token classifier"] = span_metrics(gold_s, lab["spans_model"], TACTICS)
-                sres["spans"]["Hybrid (MuRIL + rules)"] = span_metrics(gold_s, lab["spans_hybrid"], TACTICS)
+                sres["spans"]["Hybrid (rules + MuRIL)"] = span_metrics(gold_s, lab["spans_hybrid"], TACTICS)
             # language breakdown
             bl = {}
             for lang in sorted({r["language_mix"] for r in rows}):

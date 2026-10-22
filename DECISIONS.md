@@ -43,3 +43,8 @@ Running log of judgement calls made autonomously (no human available during the 
     ("Some scam-like words were found, but overall the message looks safe.").
 18. **Error analysis**: 15 examples spread over error types (missed scam / false alarm / wrong category) and both test
     sets; reasons are hand-written in `reports/error_notes.json` after reading each example.
+19. **Hybrid span priority = rules first**, MuRIL spans fill only non-overlapping gaps. Justified on validation:
+    rule partial span F1 0.807 vs MuRIL 0.610 on val (`metrics_baseline.json`, train log). Earlier MuRIL-first merging
+    produced split phrases ("kisi" ISOLATION + "ko mat batana" FEAR). Rule matches are extended to the end of the word.
+20. **Explanation wording**: "very likely a scam" only when P(scam) ≥ 0.8; SCAM verdicts reached through the fusion rule
+    say "likely a … : it shows several scam warning signs (model scam probability N%)".

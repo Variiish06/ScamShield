@@ -73,9 +73,12 @@ def explain(verdict: str, probability: float, category: str, tactics: List[str])
         kn = [f"ಈ ಸಂದೇಶ ಸುರಕ್ಷಿತವಾಗಿ ಕಾಣುತ್ತದೆ (ವಂಚನೆಯ ಅಪಾಯ {pct}%). ಯಾವುದೇ ಪ್ರಮುಖ ವಂಚನೆಯ ತಂತ್ರ ಕಂಡುಬಂದಿಲ್ಲ. "
               "ಆದರೂ ನಿಮ್ಮ ಒಟಿಪಿ ಅಥವಾ ಪಿನ್ ಅನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ."]
     else:
-        if verdict == "SCAM":
+        if verdict == "SCAM" and probability >= 0.8:
             en = [f"This message is very likely a {cat_en} (scam risk {pct}%)."]
             kn = [f"ಈ ಸಂದೇಶವು ಬಹುಶಃ {cat_kn} ಆಗಿದೆ (ವಂಚನೆಯ ಅಪಾಯ {pct}%)."]
+        elif verdict == "SCAM":  # flagged by the fusion rule: moderate probability + several tactics
+            en = [f"This message is likely a {cat_en}: it shows several scam warning signs (model scam probability {pct}%)."]
+            kn = [f"ಈ ಸಂದೇಶವು {cat_kn} ಆಗಿರುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು: ಇದರಲ್ಲಿ ಹಲವು ವಂಚನೆಯ ಎಚ್ಚರಿಕೆಯ ಲಕ್ಷಣಗಳಿವೆ (ವಂಚನೆಯ ಸಂಭವನೀಯತೆ {pct}%)."]
         else:
             en = [f"This message shows warning signs of a possible {cat_en} (scam risk {pct}%)."]
             kn = [f"ಈ ಸಂದೇಶದಲ್ಲಿ {cat_kn} ಆಗಿರಬಹುದಾದ ಎಚ್ಚರಿಕೆಯ ಲಕ್ಷಣಗಳಿವೆ (ವಂಚನೆಯ ಅಪಾಯ {pct}%)."]

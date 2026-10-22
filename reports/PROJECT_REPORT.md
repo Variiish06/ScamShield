@@ -17,7 +17,7 @@ lexicon with a jointly fine-tuned MuRIL model (verdict, category and BIO tactic-
 families MuRIL improves verdict macro-F1 (0.906 vs 0.872) and category macro-F1 (0.433 vs 0.352). On hand-written messages it
 under-performs the baseline (verdict macro-F1 0.728 vs 0.912), which shows over-fitting to template style. A fixed 50/50 ensemble with a
 rule-based fusion step flags 95.0% of hand-written messages correctly (91.5% scam recall, i.e. 150/164, with 2 false alarms out of
-154 legitimate messages). Partial-overlap tactic-span F1 reaches 0.733 (rules) and 0.688 (hybrid) on hand-written
+154 legitimate messages). Partial-overlap tactic-span F1 reaches 0.735 for the hybrid (rules + MuRIL) and 0.733 for rules alone on hand-written
 text. We discuss the limits of synthetic data honestly.
 
 ## 1. Introduction
@@ -104,7 +104,7 @@ validation (mean of verdict F1, category F1 and span F1).
 inference the category is the best *scam* category when the verdict is SCAM, otherwise `legitimate`.
 
 **Ensemble and fusion.** The runtime model averages MuRIL and TF-IDF probabilities (fixed 0.5/0.5). Displayed spans are
-MuRIL spans plus non-overlapping rule spans. With *p* = P(scam) and *h* = number of distinct high-risk tactics (all except
+rule spans plus non-overlapping MuRIL spans (rules first, chosen on validation span F1). With *p* = P(scam) and *h* = number of distinct high-risk tactics (all except
 authority impersonation): SCAM if p ≥ 0.8 or (p ≥ 0.5 and h ≥ 2); SUSPICIOUS if p ≥ 0.5 or h ≥ 2 or (p ≥ 0.3 and h ≥ 1);
 otherwise SAFE. Thresholds were set by hand, not tuned on test data.
 
@@ -129,14 +129,15 @@ per-language breakdowns and CPU latency. All numbers are produced by `python -m 
 | Test set | System | Verdict macro-F1 (model only) | Pipeline flagged acc | Category macro-F1 |
 |---|---|---|---|---|
 | Template (unseen families, n=696) | TF-IDF + LR | 0.872 | 0.931 | 0.352 |
-| | MuRIL joint | 0.906 | 0.986 | 0.433 |
+| | MuRIL joint | 0.906 | 0.987 | 0.433 |
 | | Ensemble | 0.906 | 0.997 | 0.469 |
 | Hand-written (n=318) | TF-IDF + LR | 0.912 | 0.937 | 0.740 |
 | | MuRIL joint | 0.728 | 0.906 | 0.353 |
 | | Ensemble | 0.736 | 0.950 | 0.522 |
 
-**Tactic spans (partial-overlap F1).** Template test: rules 0.761, MuRIL 0.677, hybrid 0.709. Hand-written test: rules 0.733,
-MuRIL 0.508, hybrid 0.688. Exact-match F1 is low for all detectors (0.23–0.36), because gold spans are clause-length
+**Tactic spans (partial-overlap F1).** Template test: rules 0.761, MuRIL 0.677, hybrid 0.769. Hand-written test: rules 0.733,
+MuRIL 0.508, hybrid 0.735. Rule spans take priority in the hybrid because rules scored higher on validation
+(0.807 vs 0.610). Exact-match F1 is low for all detectors (0.23–0.36), because gold spans are clause-length
 while rules match shorter cue phrases and span boundaries are inherently subjective.
 
 **By language (hand-written test, ensemble, pipeline flagged accuracy).** English 0.962, Hinglish 0.963, Kanglish 0.931,

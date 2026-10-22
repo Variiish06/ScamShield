@@ -143,6 +143,8 @@ def detect_tactics(text: str) -> List[Span]:
         for p in pats:
             for m in p.finditer(text):
                 s, e = m.start(), m.end()
+                while e < len(text) and e > s and text[e - 1].isalnum() and text[e].isalnum():  # never cut a word
+                    e += 1
                 while e > s and text[e - 1] in " .,;:!?":  # trim trailing punctuation/space
                     e -= 1
                 if e <= s:

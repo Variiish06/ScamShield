@@ -16,9 +16,9 @@ in English and Kannada, fully offline on a laptop CPU."
 ### 0:40–1:40 Example 1: "Digital arrest (Hinglish)"
 * Pick it from **Try an example**. It analyses automatically.
 * Point at: the red **SCAM** badge and probability; the category **digital arrest**; the coloured highlights:
-  *CBI officer* (authority), *money laundering* (fear), *kisi ko phone mat kijiye* (the model tags this as fear rather than isolation, an honest imperfection worth mentioning),
+  *CBI officer* (authority), *money laundering* (fear), *kisi ko phone mat kijiye* (isolation),
   *RBI safe account me transfer karo* (payment).
-* Say: "Each colour is a manipulation tactic. These come from our MuRIL token classifier merged with a multilingual rule lexicon."
+* Say: "Each colour is a manipulation tactic. These come from a multilingual rule lexicon merged with our MuRIL token classifier."
 
 ### 1:40–2:20 Kannada explanation
 * Click **ಕನ್ನಡ**. Read the first sentence aloud, then the advice line: digital arrest does not exist in Indian law,

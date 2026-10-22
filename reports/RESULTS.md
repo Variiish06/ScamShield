@@ -13,7 +13,7 @@ All numbers below are produced by `python -m scamshield.evaluate` (also `make ev
 | Test set | System | Verdict acc | Verdict macro-F1 | Pipeline flagged acc | Pipeline flagged macro-F1 | Category acc | Category macro-F1 |
 |---|---|---|---|---|---|---|---|
 | Template test (unseen families) (n=696) | TF-IDF+LR | 0.907 | 0.872 | 0.931 | 0.899 | 0.503 | 0.352 |
-| Template test (unseen families) (n=696) | muril-base-cased (joint) | 0.922 | 0.906 | 0.986 | 0.981 | 0.524 | 0.433 |
+| Template test (unseen families) (n=696) | muril-base-cased (joint) | 0.922 | 0.906 | 0.987 | 0.983 | 0.524 | 0.433 |
 | Template test (unseen families) (n=696) | Ensemble (MuRIL+TF-IDF) | 0.922 | 0.906 | 0.997 | 0.996 | 0.576 | 0.469 |
 | Hand-written test (n=318) | TF-IDF+LR | 0.912 | 0.912 | 0.937 | 0.937 | 0.799 | 0.740 |
 | Hand-written test (n=318) | muril-base-cased (joint) | 0.742 | 0.728 | 0.906 | 0.905 | 0.645 | 0.353 |
@@ -22,11 +22,11 @@ All numbers below are produced by `python -m scamshield.evaluate` (also `make ev
 Pipeline 3-way verdict counts (SAFE / SUSPICIOUS / SCAM):
 
 * Template test (unseen families) — TF-IDF+LR: 128 / 82 / 486
-* Template test (unseen families) — muril-base-cased (joint): 182 / 44 / 470
+* Template test (unseen families) — muril-base-cased (joint): 181 / 45 / 470
 * Template test (unseen families) — Ensemble (MuRIL+TF-IDF): 174 / 55 / 467
 * Hand-written test — TF-IDF+LR: 136 / 53 / 129
 * Hand-written test — muril-base-cased (joint): 182 / 55 / 81
-* Hand-written test — Ensemble (MuRIL+TF-IDF): 166 / 71 / 81
+* Hand-written test — Ensemble (MuRIL+TF-IDF): 166 / 70 / 82
 
 ### Per-class category F1
 
@@ -77,25 +77,25 @@ Exact = same start, end and label. Partial = same label and any character overla
 
 | Test set | Detector | Exact P | Exact R | Exact F1 | Partial P | Partial R | Partial F1 |
 |---|---|---|---|---|---|---|---|
-| Template test (unseen families) | Rules (regex lexicon) | 0.250 | 0.245 | 0.247 | 0.792 | 0.732 | 0.761 |
+| Template test (unseen families) | Rules (regex lexicon) | 0.260 | 0.254 | 0.257 | 0.792 | 0.732 | 0.761 |
 | Template test (unseen families) | MuRIL token classifier | 0.330 | 0.400 | 0.361 | 0.629 | 0.733 | 0.677 |
-| Template test (unseen families) | Hybrid (MuRIL + rules) | 0.302 | 0.430 | 0.355 | 0.613 | 0.841 | 0.709 |
-| Hand-written test | Rules (regex lexicon) | 0.223 | 0.234 | 0.228 | 0.741 | 0.725 | 0.733 |
+| Template test (unseen families) | Hybrid (rules + MuRIL) | 0.234 | 0.327 | 0.273 | 0.684 | 0.878 | 0.769 |
+| Hand-written test | Rules (regex lexicon) | 0.228 | 0.239 | 0.233 | 0.741 | 0.725 | 0.733 |
 | Hand-written test | MuRIL token classifier | 0.335 | 0.219 | 0.265 | 0.659 | 0.414 | 0.508 |
-| Hand-written test | Hybrid (MuRIL + rules) | 0.261 | 0.323 | 0.289 | 0.633 | 0.752 | 0.688 |
+| Hand-written test | Hybrid (rules + MuRIL) | 0.218 | 0.264 | 0.239 | 0.695 | 0.781 | 0.735 |
 
 ### Per-tactic partial F1 (hand-written test)
 
-| Tactic | support | Rules (regex lexicon) | MuRIL token classifier | Hybrid (MuRIL + rules) |
+| Tactic | support | Rules (regex lexicon) | MuRIL token classifier | Hybrid (rules + MuRIL) |
 |---|---|---|---|---|
-| AUTHORITY_IMPERSONATION | 116 | 0.708 | 0.557 | 0.645 |
-| URGENCY_THREAT | 69 | 0.706 | 0.397 | 0.624 |
-| ISOLATION_SECRECY | 34 | 0.941 | 0.157 | 0.750 |
-| PAYMENT_DEMAND | 89 | 0.655 | 0.489 | 0.641 |
-| PERSONAL_INFO_REQUEST | 53 | 0.940 | 0.602 | 0.914 |
-| SUSPICIOUS_LINK_OR_APP | 68 | 0.834 | 0.704 | 0.848 |
-| TOO_GOOD_TO_BE_TRUE | 67 | 0.698 | 0.581 | 0.722 |
-| FEAR_LEGAL_CONSEQUENCE | 65 | 0.590 | 0.349 | 0.556 |
+| AUTHORITY_IMPERSONATION | 116 | 0.708 | 0.557 | 0.694 |
+| URGENCY_THREAT | 69 | 0.706 | 0.397 | 0.696 |
+| ISOLATION_SECRECY | 34 | 0.941 | 0.157 | 0.916 |
+| PAYMENT_DEMAND | 89 | 0.655 | 0.489 | 0.688 |
+| PERSONAL_INFO_REQUEST | 53 | 0.940 | 0.602 | 0.943 |
+| SUSPICIOUS_LINK_OR_APP | 68 | 0.834 | 0.704 | 0.840 |
+| TOO_GOOD_TO_BE_TRUE | 67 | 0.698 | 0.581 | 0.719 |
+| FEAR_LEGAL_CONSEQUENCE | 65 | 0.590 | 0.349 | 0.613 |
 
 ## 3. Results by language mix
 
@@ -110,7 +110,7 @@ Exact = same start, end and label. Partial = same label and any character overla
 | TF-IDF+LR | kannada_script | 35 | 0.886 | 0.470 | 0.886 | 0.083 |
 | muril-base-cased (joint) | english | 207 | 0.952 | 0.943 | 0.990 | 0.500 |
 | muril-base-cased (joint) | hindi_devanagari | 31 | 0.613 | 0.760 | 1.000 | 0.389 |
-| muril-base-cased (joint) | hinglish | 195 | 0.933 | 0.923 | 0.995 | 0.444 |
+| muril-base-cased (joint) | hinglish | 195 | 0.933 | 0.923 | 1.000 | 0.444 |
 | muril-base-cased (joint) | kanglish | 228 | 0.947 | 0.934 | 1.000 | 0.406 |
 | muril-base-cased (joint) | kannada_script | 35 | 0.800 | 0.703 | 0.800 | 0.383 |
 | Ensemble (MuRIL+TF-IDF) | english | 207 | 0.952 | 0.943 | 0.990 | 0.520 |
@@ -167,10 +167,10 @@ Errors of the primary (runtime default) system (Ensemble (MuRIL+TF-IDF), model-o
 
 | Component | mean ms | p50 ms | p95 ms |
 |---|---|---|---|
-| TF-IDF+LR | 2.8 | 2.1 | 7.0 |
+| TF-IDF+LR | 2.9 | 2.7 | 4.1 |
 | Rules | 0.2 | 0.2 | 0.3 |
-| muril-base-cased (joint) | 62.0 | 59.1 | 120.3 |
-| Full pipeline (ensemble:google/muril-base-cased+tfidf-logreg+rules) | 66.0 | 65.5 | 116.7 |
+| muril-base-cased (joint) | 60.0 | 59.8 | 101.7 |
+| Full pipeline (ensemble:google/muril-base-cased+tfidf-logreg+rules) | 64.7 | 65.8 | 102.7 |
 
 ## 6. Transformer training log
 
