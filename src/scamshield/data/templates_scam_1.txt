@@ -1,0 +1,74 @@
+# Format: "@fam <family_id> <category>" then "<lang>|<template>" lines.
+# Markup: [[CODE|phrase]] = tactic span. A=AUTHORITY_IMPERSONATION U=URGENCY_THREAT I=ISOLATION_SECRECY P=PAYMENT_DEMAND
+#         K=PERSONAL_INFO_REQUEST L=SUSPICIOUS_LINK_OR_APP G=TOO_GOOD_TO_BE_TRUE F=FEAR_LEGAL_CONSEQUENCE
+@fam da_parcel_drugs digital_arrest
+en|This is [[A|{officer} from {agency}]]. A {courier} parcel booked in your name from {city} contains 140g MDMA and 5 passports. [[F|You will be arrested under NDPS Act]] unless you [[I|stay on this video call and tell nobody]].
+hi-en|Main [[A|{agency} se {officer}]] bol raha hoon. Aapke naam ka {courier} parcel {city} se pakda gaya hai jisme drugs mile hain. [[F|Aapko NDPS act me arrest kiya jayega]], [[I|call disconnect mat karna aur kisi ko mat batana]].
+kn-en|Naanu [[A|{agency} {officer}]] maatadtidini. Nimma hesarinalli {courier} parcel {city} alli sikkide, adralli drugs ide. [[F|Nimmanna NDPS act alli arrest madtivi]], [[I|video call disconnect maadabedi, yarigu helabedi]].
+hi|मैं [[A|{agency_hi} से {officer}]] बोल रहा हूँ। आपके नाम का {courier} पार्सल पकड़ा गया है जिसमें ड्रग्स मिले हैं। [[F|आपको गिरफ्तार किया जाएगा]], [[I|वीडियो कॉल बंद मत कीजिए और किसी को मत बताइए]]।
+kn|ನಾನು [[A|{agency_kn} ಅಧಿಕಾರಿ {officer}]] ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ. ನಿಮ್ಮ ಹೆಸರಿನ {courier} ಪಾರ್ಸೆಲ್‌ನಲ್ಲಿ ಡ್ರಗ್ಸ್ ಸಿಕ್ಕಿದೆ. [[F|ನಿಮ್ಮನ್ನು ಬಂಧಿಸಲಾಗುವುದು]], [[I|ವೀಡಿಯೊ ಕಾಲ್ ಕಟ್ ಮಾಡಬೇಡಿ, ಯಾರಿಗೂ ಹೇಳಬೇಡಿ]].
+@fam da_aadhaar_laundering digital_arrest
+en|Your [[K|Aadhaar number]] is linked to a [[F|money laundering case {case}]] registered by [[A|{agency}]]. [[U|Report within {n} hours]] or [[F|an arrest warrant will be issued]].
+hi-en|Aapka [[K|Aadhaar number]] ek [[F|money laundering case {case}]] me link mila hai, [[A|{agency}]] ne FIR ki hai. [[U|{n} ghante me contact karo]] warna [[F|warrant nikal jayega]].
+kn-en|Nimma [[K|Aadhaar number]] [[F|money laundering case {case}]] ge link aagide, [[A|{agency}]] FIR madide. [[U|{n} gante olage contact maadi]] illandre [[F|arrest warrant barutte]].
+hi|आपका [[K|आधार नंबर]] [[F|मनी लॉन्ड्रिंग केस {case}]] से जुड़ा पाया गया है। [[A|{agency_hi}]] ने जाँच शुरू की है। [[U|{n} घंटे में संपर्क करें]] वरना [[F|गिरफ्तारी वारंट जारी होगा]]।
+kn|ನಿಮ್ಮ [[K|ಆಧಾರ್ ಸಂಖ್ಯೆ]] [[F|ಹಣ ವರ್ಗಾವಣೆ ಪ್ರಕರಣ {case}]] ಜೊತೆ ಸಂಬಂಧ ಹೊಂದಿದೆ. [[A|{agency_kn}]] ತನಿಖೆ ಮಾಡುತ್ತಿದೆ. [[U|{n} ಗಂಟೆಯೊಳಗೆ ಸಂಪರ್ಕಿಸಿ]], ಇಲ್ಲವಾದರೆ [[F|ಬಂಧನ ವಾರಂಟ್ ಹೊರಡಿಸಲಾಗುವುದು]].
+@fam da_stay_on_call digital_arrest
+en|You are under [[F|digital arrest]]. [[I|Do not disconnect this call, do not leave your room and do not inform your family or bank]]. [[A|{agency}]] is monitoring you.
+hi-en|Aap [[F|digital arrest]] me hain. [[I|Call disconnect mat karna, kamre se bahar mat jana, ghar walon ko ya bank ko mat batana]]. [[A|{agency}]] aap par nazar rakh rahi hai.
+kn-en|Neevu [[F|digital arrest]] alli iddiri. [[I|Call disconnect maadabedi, mane bittu horage hogabedi, family ge ya bank ge helabedi]]. [[A|{agency}]] nimmannu observe madtide.
+hi|आप [[F|डिजिटल अरेस्ट]] में हैं। [[I|कॉल काटना मत, कमरे से बाहर मत जाना, परिवार या बैंक को कुछ मत बताना]]। [[A|{agency_hi}]] आप पर नज़र रख रही है।
+kn|ನೀವು [[F|ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್]] ನಲ್ಲಿದ್ದೀರಿ. [[I|ಕಾಲ್ ಕಟ್ ಮಾಡಬೇಡಿ, ಕೋಣೆಯಿಂದ ಹೊರಗೆ ಹೋಗಬೇಡಿ, ಕುಟುಂಬಕ್ಕೆ ಅಥವಾ ಬ್ಯಾಂಕ್‌ಗೆ ಹೇಳಬೇಡಿ]]. [[A|{agency_kn}]] ನಿಮ್ಮ ಮೇಲೆ ನಿಗಾ ಇಟ್ಟಿದೆ.
+@fam da_safe_rbi_account digital_arrest
+en|To prove your innocence, [[P|transfer {amt} to the RBI safe account {acct}]] for verification. The amount will be [[G|refunded in full after the investigation]]. [[A|{agency}]] order.
+hi-en|Apni begunahi sabit karne ke liye [[P|{amt} RBI safe account {acct} me transfer karo]]. Verification ke baad [[G|poora paisa wapas mil jayega]]. [[A|{agency}]] ka order hai.
+kn-en|Nimma begunahi saabeetu madalu [[P|{amt} RBI safe account {acct} ge transfer maadi]]. Verification mugida mele [[G|poorti hana waapas sigutte]]. [[A|{agency}]] order.
+hi|अपनी बेगुनाही साबित करने के लिए [[P|{amt} RBI सेफ अकाउंट {acct} में ट्रांसफर करें]]। जाँच के बाद [[G|पूरा पैसा वापस मिल जाएगा]]।
+kn|ನಿಮ್ಮ ನಿರಪರಾಧಿತ್ವ ಸಾಬೀತುಪಡಿಸಲು [[P|{amt} ಅನ್ನು RBI ಸುರಕ್ಷಿತ ಖಾತೆ {acct} ಗೆ ವರ್ಗಾಯಿಸಿ]]. ತನಿಖೆ ಮುಗಿದ ನಂತರ [[G|ಪೂರ್ತಿ ಹಣ ವಾಪಸ್ ಸಿಗುತ್ತದೆ]].
+@fam da_trai_sim digital_arrest
+en|This is [[A|TRAI]]. Your mobile number is [[F|used for illegal advertisements and will be blocked in {n} hours]]. Press 9 to speak to [[A|{agency} officer]] and [[K|verify your Aadhaar and PAN]].
+hi-en|Ye [[A|TRAI]] se call hai. Aapka number [[F|illegal activity me use hua hai, {n} ghante me block ho jayega]]. 9 dabaiye aur [[A|{agency} officer]] se baat kijiye, [[K|Aadhaar aur PAN verify karna hoga]].
+kn-en|Idu [[A|TRAI]] inda. Nimma number [[F|illegal activity ge use aagide, {n} gante alli block aagutte]]. 9 otti [[A|{agency} officer]] jote maatadi, [[K|Aadhaar mattu PAN verify maadbeku]].
+@fam da_fir_video_statement digital_arrest
+en|[[A|{agency}, {city}]]: [[F|FIR {case} has been registered against you]]. You must give a video statement now. [[I|Keep your camera on and do not speak to anyone else]]. [[U|Delay will lead to immediate arrest]].
+hi-en|[[A|{agency}, {city}]]: [[F|Aapke khilaf FIR {case} darj hui hai]]. Abhi video statement dena hoga. [[I|Camera on rakhiye aur kisi aur se baat mat kijiye]]. [[U|Deri hui to turant arrest hoga]].
+kn-en|[[A|{agency}, {city}]]: [[F|Nimma virudda FIR {case} daakhalaagide]]. Eega video statement kodbeku. [[I|Camera on iddi, bere yarotteyu maatadabedi]]. [[U|Tadavaadre takshana arrest]].
+hi|[[A|{agency_hi}, {city_hi}]]: [[F|आपके खिलाफ एफआईआर {case} दर्ज हुई है]]। [[I|कैमरा चालू रखिए और किसी से बात मत कीजिए]]। [[U|देरी करने पर तुरंत गिरफ्तारी होगी]]।
+kn|[[A|{agency_kn}, {city_kn}]]: [[F|ನಿಮ್ಮ ವಿರುದ್ಧ ಎಫ್‌ಐಆರ್ {case} ದಾಖಲಾಗಿದೆ]]. [[I|ಕ್ಯಾಮೆರಾ ಆನ್ ಇಡಿ, ಬೇರೆ ಯಾರೊಂದಿಗೂ ಮಾತನಾಡಬೇಡಿ]]. [[U|ತಡ ಮಾಡಿದರೆ ತಕ್ಷಣ ಬಂಧನ]].
+@fam da_court_warrant digital_arrest
+en|[[A|Supreme Court of India]] order No. {case}: [[F|non-bailable warrant issued in your name]]. To get a stay, [[P|deposit {amt} as security today]]. [[I|This matter is confidential, do not consult any lawyer]].
+hi-en|[[A|Supreme Court]] ka order {case}: [[F|aapke naam non-bailable warrant jaari hua hai]]. Stay ke liye [[P|aaj hi {amt} security deposit karo]]. [[I|Ye confidential hai, kisi vakeel se mat poochna]].
+kn-en|[[A|Supreme Court]] order {case}: [[F|nimma hesarinalli non-bailable warrant jaari aagide]]. Stay sigabeku andre [[P|ivattu {amt} security deposit maadi]]. [[I|Idu confidential, yaaru vakeelarigu helabedi]].
+@fam da_son_arrested digital_arrest
+en|[[A|Inspector {officer} here]]. Your son has been [[F|caught in a rape and drugs case]]. To close the FIR quietly, [[P|send {amt} on {upi} right now]]. [[I|Do not call anyone, his career will be ruined]].
+hi-en|[[A|Main {officer} bol raha hoon]]. Aapka beta [[F|rape aur drugs case me pakda gaya hai]]. FIR band karne ke liye [[P|abhi {amt} {upi} par bhejo]]. [[I|Kisi ko phone mat karo, uska career barbaad ho jayega]].
+kn-en|[[A|Naanu {officer} maatadtidini]]. Nimma maga [[F|drugs case alli sikkibiddidhane]]. FIR close madalu [[P|ivattu {amt} {upi} ge kalisi]]. [[I|Yarigu phone maadabedi]].
+@fam da_ncb_notice digital_arrest
+en|[[A|Narcotics Control Bureau]] notice: your SIM was used to send illegal parcels. [[K|Share your Aadhaar and bank details]] for verification, otherwise [[F|your accounts will be frozen and you will be prosecuted]]. [[U|Last warning]].
+hi-en|[[A|Narcotics Control Bureau]] notice: aapki SIM se illegal parcel bheje gaye. Verification ke liye [[K|Aadhaar aur bank details share karo]], warna [[F|accounts freeze honge aur case chalega]]. [[U|Aakhri warning]].
+kn-en|[[A|Narcotics Control Bureau]] notice: nimma SIM inda illegal parcel kaluhisiddare. Verification ge [[K|Aadhaar mattu bank details kodi]], illandre [[F|accounts freeze aagutte, case aagutte]]. [[U|Kone warning]].
+@fam da_customs_passport digital_arrest
+en|[[A|Customs officer {officer}]]: your passport was found in a seized parcel with fake ATM cards. Join the video call immediately, [[I|do not tell anyone, it is a secret investigation]]. [[F|Non-compliance means arrest]].
+hi-en|[[A|Customs officer {officer}]]: aapka passport ek seized parcel me fake ATM cards ke saath mila. Turant video call join karo, [[I|kisi ko mat batana, secret investigation hai]]. [[F|Na maane to arrest]].
+kn-en|[[A|Customs officer {officer}]]: nimma passport seized parcel alli fake ATM cards jote sikkide. [[U|Takshana video call join aagi]], [[I|yarigu helabedi, secret investigation]]. [[F|Sahakarisadidre arrest]].
+@fam cc_customs_fee courier_customs
+en|[[A|{courier}]]: your parcel from abroad is held at customs. [[P|Pay clearance fee {small} at {link}]] [[U|within {n} hours]] or it will be returned.
+hi-en|[[A|{courier}]]: aapka foreign parcel customs me ruka hai. [[P|Clearance fee {small} yahan bharo {link}]] [[U|{n} ghante me]] warna wapas ho jayega.
+kn-en|[[A|{courier}]]: nimma foreign parcel customs alli ide. [[P|Clearance fee {small} {link} alli pay maadi]] [[U|{n} gante olage]] illandre waapas hogutte.
+hi|[[A|{courier}]]: आपका पार्सल कस्टम में रुका है। [[P|क्लियरेंस फीस {small} यहाँ भरें {link}]] [[U|{n} घंटे में]] वरना वापस भेज दिया जाएगा।
+@fam cc_address_incomplete courier_customs
+en|[[A|{courier}]]: delivery failed, address incomplete. [[L|Update your address at {link}]] and pay {small} redelivery charge. [[U|Parcel will be destroyed after {n} hours]].
+hi-en|[[A|{courier}]]: delivery fail ho gayi, address adhoora hai. [[L|Address yahan update karo {link}]] aur {small} redelivery charge do. [[U|{n} ghante baad parcel destroy ho jayega]].
+kn-en|[[A|{courier}]]: delivery fail aagide, address incomplete. [[L|Address {link} alli update maadi]], {small} redelivery charge kodi. [[U|{n} gante nantara parcel destroy aagutte]].
+@fam cc_gift_abroad courier_customs
+en|Hi {name}, I am sending you a gift from the UK with jewellery and cash. [[A|Delhi Customs]] stopped it. [[P|Pay {amt} duty to {upi}]] to release your package, [[U|urgent]].
+hi-en|Hi {name}, maine UK se aapko gift bheja hai jisme jewellery aur cash hai. [[A|Delhi Customs]] ne roka hai. [[P|Release ke liye {amt} duty {upi} par bhejo]], [[U|jaldi]].
+kn-en|Hi {name}, UK inda gift kaluhisiddini, jewellery mattu cash ide. [[A|Delhi Customs]] thadediddare. [[P|Release ge {amt} duty {upi} ge kalisi]], [[U|bega]].
+@fam cc_indiapost_failed courier_customs
+en|[[A|India Post]]: your package could not be delivered. [[L|Reschedule here: {link}]] and confirm your [[K|card details]] to pay {small}. [[U|Valid for {n} hours only]].
+hi-en|[[A|India Post]]: aapka package deliver nahi hua. [[L|Yahan reschedule karo: {link}]] aur {small} ke liye apne [[K|card details bharo]]. [[U|Sirf {n} ghante valid]].
+kn-en|[[A|India Post]]: nimma package deliver aagilla. [[L|Illi reschedule maadi: {link}]], {small} pay madalu [[K|card details kodi]]. [[U|{n} gante maatra valid]].
+@fam cc_awb_blocked courier_customs
+en|[[A|{courier}]] AWB {awb} is blocked, contents flagged as illegal. [[K|Send your ID proof and address]] to {phone} to avoid [[F|police complaint]]. [[U|Reply today]].
+hi-en|[[A|{courier}]] AWB {awb} block hai, contents illegal flag hue hain. [[K|ID proof aur address bhejo]] {phone} par, [[F|police complaint]] se bachne ke liye. [[U|Aaj hi reply karo]].
+kn-en|[[A|{courier}]] AWB {awb} block aagide, contents illegal anta flag aagide. [[K|ID proof mattu address kalisi]] {phone} ge, [[F|police complaint]] tappisikollalu. [[U|Ivattu reply maadi]].

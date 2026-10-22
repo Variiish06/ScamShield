@@ -10,6 +10,7 @@ setup:
 data:
 	$(PY) -m scamshield.data.build_dataset
 	$(PY) -m scamshield.data.validate
+	$(PY) -m scamshield.data.make_card
 
 train:
 	$(PY) -m scamshield.models.baseline

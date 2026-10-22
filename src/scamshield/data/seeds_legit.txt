@@ -1,0 +1,155 @@
+# lang|legitimate|text  (hand-written hard negatives; never augmented)
+en|legitimate|482913 is your one time password for logging into SBI YONO. Valid for 5 minutes. Do not share it with anyone, including bank staff.
+en|legitimate|HDFC Bank: Rs 2,340.00 spent on card ending 4417 at BIGBASKET on 12-Oct. Not you? Call 1800 202 6161.
+en|legitimate|ICICI Bank: Your account XX5521 is credited with INR 45,000.00 on 01-Nov by NEFT from ACME TECH. Avl bal INR 82,310.55.
+en|legitimate|Axis Bank: Your credit card statement of Rs 12,430 is generated. Minimum due Rs 620, pay by 18 Nov via the Axis mobile app or net banking.
+en|legitimate|Your FedEx package 7788 4412 9900 is out for delivery and will arrive today between 2 PM and 6 PM.
+en|legitimate|Your Amazon order #408-1234567-8901234 has been delivered. Please rate your experience.
+en|legitimate|DHL Express: Your shipment has cleared customs and is on its way to the destination facility. No action required.
+en|legitimate|Blue Dart: Shipment 5412345678 will be delivered tomorrow. Please keep Rs 450 ready if it is a cash on delivery order.
+en|legitimate|BESCOM: Your bill for September is Rs 1,128. Last date for payment is 20 Oct. Pay through the BESCOM app, nearest collection centre or authorised bank.
+en|legitimate|Scheduled power cut in Jayanagar on Sunday from 10 AM to 1 PM for transformer maintenance.
+en|legitimate|Dear students, the CSE department will hold a seminar on NLP in the seminar hall on Friday at 3 PM. Attendance is compulsory.
+en|legitimate|RVCE: Your hall ticket for the semester end exams is available on the student portal. Download and carry a printout.
+en|legitimate|Reminder: team standup moved to 10:30 AM tomorrow. Please join the Teams link in the calendar invite.
+en|legitimate|Hi Dad, the bank manager called me to come and sign the loan papers tomorrow. I will go after college.
+en|legitimate|Mom, the police uncle came to the society today to talk about safety and CCTV cameras. Nothing serious.
+en|legitimate|Did you see the news? Police arrested a gang running a digital arrest scam. Be careful with unknown video calls.
+en|legitimate|Your Swiggy order from Truffles is on the way. Your delivery partner Manoj will arrive in 12 mins.
+en|legitimate|Zomato: Your refund of Rs 249 has been credited to your original payment source.
+en|legitimate|Your OTP for Uber ride is 4471. Share it only with your driver when you board.
+en|legitimate|PM-KISAN: The 16th instalment has been released. Beneficiaries can check status at pmkisan.gov.in using their registration number.
+en|legitimate|Ayushman Bharat: Eligible families can get free treatment up to Rs 5 lakh per year. Visit the nearest empanelled hospital with your card.
+en|legitimate|Government of India advisory: Digital arrest is not a legal concept. Do not make payments to anyone claiming to be a CBI or police officer on a call.
+en|legitimate|Cyber Crime Helpline 1930: If you have lost money in an online fraud, report immediately at cybercrime.gov.in.
+en|legitimate|Your IRCTC ticket from Bengaluru to Mysuru is confirmed. PNR 2345678901, coach C1, seat 22.
+en|legitimate|Jio: Your recharge of Rs 299 was successful. Plan valid until 25 Nov with 1.5 GB per day.
+en|legitimate|Airtel: Your postpaid bill of Rs 749 is generated. Due date 5 Nov. Pay on the Airtel Thanks app.
+en|legitimate|Dr. Rao's clinic: reminder of your appointment tomorrow at 11 AM. Please bring your previous prescriptions.
+en|legitimate|Your LIC premium of Rs 8,100 is due on 15 Dec. You can pay online at licindia.in or at any branch.
+en|legitimate|Salary for October credited to your account. Download payslip from the HR portal.
+en|legitimate|Hey, I transferred Rs 500 to you for the movie tickets. Please check your GPay.
+en|legitimate|The college fee for the odd semester is due by 30 Oct. Pay via the official ERP portal. Ignore if already paid.
+en|legitimate|Bank holiday notice: all branches of Canara Bank will remain closed on 2 Nov. Online services will continue.
+en|legitimate|Your KYC documents were verified successfully at the branch. No further action is required.
+en|legitimate|Customs notice: Passengers must declare gold above the duty free limit at the airport counter on arrival.
+en|legitimate|Your parcel has been delivered to the security guard at the main gate.
+en|legitimate|Your electricity meter reading for this month is 4,518 units. Thank you for paying your bill on time.
+en|legitimate|Interview scheduled for tomorrow 2 PM at our Whitefield office. Please bring your resume and ID proof. Regards, HR team.
+en|legitimate|Amazon: Your refund for the returned item has been processed and will reach your bank in 3 to 5 business days.
+en|legitimate|Alert from SBI: We never ask for your OTP, PIN or password over phone, SMS or email. Do not respond to such requests.
+en|legitimate|Traffic Police: A challan of Rs 500 was issued for vehicle KA03 MN 2210 for signal violation. View details on the Karnataka Traffic e-challan portal.
+en|legitimate|Your gas cylinder booking is confirmed and will be delivered within 2 days. Please pay after delivery.
+en|legitimate|The CBI has registered a case against the former minister, news reports said on Tuesday.
+en|legitimate|Reminder: Aadhaar update camp at the community hall this Saturday 10 AM to 4 PM. Carry your original documents.
+en|legitimate|Your Flipkart order is out for delivery. Delivery executive will call you. No payment is needed for prepaid orders.
+en|legitimate|Mutual fund SIP of Rs 5,000 was debited from your account on 5th. Units allotted at NAV 48.21. Mutual fund investments are subject to market risks.
+en|legitimate|Your fixed deposit of Rs 1,00,000 matures on 20 Dec. Please visit the branch or log in to net banking to renew.
+en|legitimate|Gym membership renewal is due next week. Visit the front desk to renew or reply STOP to opt out.
+en|legitimate|Parents meeting on Saturday at 10 AM in the school. Please collect the progress card.
+en|legitimate|Your cab booking is confirmed for 6 AM tomorrow to Kempegowda airport. Driver details will be shared 30 minutes before pickup.
+en|legitimate|Your online payment of Rs 1,499 to Myntra was successful. Order will be shipped in 2 days.
+en|legitimate|I am at the police station for the passport police verification, it will take an hour. Will call you after.
+en|legitimate|Hi, I am from the courier company, I am outside your gate with your parcel. Can you come down?
+en|legitimate|Hello sir, this is HDFC Bank customer service following up on your request made yesterday. We have updated your address. No further action needed from your side.
+en|legitimate|Last date to file income tax returns is 31 July. File on the official incometax.gov.in portal.
+en|legitimate|Grandma, if anyone calls you saying police or CBI and asks for money, just cut the call and tell me. These are scams.
+en|legitimate|Online safety tip: never install apps sent through links by unknown people and never share screen with strangers.
+en|legitimate|Your insurance claim has been approved. The amount will be credited within 3 working days.
+en|legitimate|The library books are due on Monday. Late fee of Rs 2 per day applies after the due date.
+en|legitimate|Your Ola ride receipt: Rs 183 paid via UPI. Thank you for riding with us.
+en|legitimate|Congratulations on your promotion, Ravi! Proud of you. Dinner on me this weekend.
+hi-en|legitimate|482913 aapka OTP hai SBI YONO login ke liye. 5 minute tak valid. Kisi ke saath share na karein, bank staff ke saath bhi nahi.
+hi-en|legitimate|HDFC Bank: Card 4417 se Rs 2,340 BIGBASKET par kharch hue. Aapne nahi kiya to 1800 202 6161 par call karein.
+hi-en|legitimate|ICICI Bank: Aapke account XX5521 me Rs 45,000 NEFT se credit hue. Balance Rs 82,310.
+hi-en|legitimate|FedEx: Aapka package aaj 2 se 6 baje ke beech deliver hoga. Kripya phone paas rakhein.
+hi-en|legitimate|Amazon order deliver ho gaya. Kripya apna experience rate karein.
+hi-en|legitimate|BESCOM: September ka bill Rs 1,128 hai. Last date 20 Oct. BESCOM app ya nazdiki collection centre par bharein.
+hi-en|legitimate|Sunday ko subah 10 se dopahar 1 baje tak transformer maintenance ke liye bijli band rahegi.
+hi-en|legitimate|Dear students, Friday ko 3 baje seminar hall me NLP seminar hai. Attendance zaroori hai.
+hi-en|legitimate|Reminder: kal standup 10:30 baje hai. Calendar invite ka Teams link use karein.
+hi-en|legitimate|Papa, bank manager ne kal loan papers sign karne bulaya hai. College ke baad chala jaunga.
+hi-en|legitimate|Mummy, society me aaj police aayi thi safety aur CCTV ke baare me. Kuch serious nahi hai.
+hi-en|legitimate|Digital arrest scam wale gang ko police ne pakad liya. Unknown video calls se savdhan rahein.
+hi-en|legitimate|Aapka Swiggy order raaste me hai. Delivery partner 12 minute me pahunchega.
+hi-en|legitimate|PM-KISAN ki nayi kist jaari ho gayi hai. Status pmkisan.gov.in par dekhein.
+hi-en|legitimate|Sarkari salah: Digital arrest koi kaanooni cheez nahi hai. Call par CBI ya police ke naam par paisa maange to na dein.
+hi-en|legitimate|Cyber Crime Helpline 1930: Online fraud me paisa gaya ho to turant cybercrime.gov.in par report karein.
+hi-en|legitimate|IRCTC: Bengaluru se Mysuru ka ticket confirm. PNR 2345678901, coach C1, seat 22.
+hi-en|legitimate|Jio: Rs 299 ka recharge safal. Plan 25 Nov tak valid, roz 1.5 GB.
+hi-en|legitimate|Dr. Rao clinic: kal subah 11 baje aapka appointment hai. Purani prescriptions laayein.
+hi-en|legitimate|October ki salary credit ho gayi. Payslip HR portal se download karein.
+hi-en|legitimate|Maine tumhe movie tickets ke Rs 500 bhej diye. GPay check kar lena.
+hi-en|legitimate|College fee 30 Oct tak due hai. Official ERP portal se bharein. Pehle bhar chuke ho to ignore karein.
+hi-en|legitimate|Bank holiday: 2 Nov ko Canara Bank ki saari branches band rahengi. Online services chalu rahengi.
+hi-en|legitimate|Aaj passport police verification ke liye police station aaya hoon, ek ghanta lagega. Baad me call karta hoon.
+hi-en|legitimate|Courier wala hoon, aapke gate par parcel leke khada hoon. Neeche aa sakte hain?
+hi-en|legitimate|Dadi, agar koi police ya CBI bolke paisa maange to call kaat do aur mujhe batao. Ye scam hota hai.
+hi-en|legitimate|Online safety tip: anjaan logon ke bheje links se app install na karein aur screen share na karein.
+hi-en|legitimate|Aapka insurance claim approve ho gaya. 3 working days me paisa account me aayega.
+hi-en|legitimate|Parents meeting Saturday 10 baje school me hai. Progress card le jaiye.
+hi-en|legitimate|Aapke Myntra order ka Rs 1,499 payment safal. 2 din me ship hoga.
+hi-en|legitimate|Bhai, kal match dekhne chalega? Ticket maine book kar liya hai, paisa baad me de dena.
+hi-en|legitimate|Aapka gas cylinder booking confirm hai. 2 din me delivery hogi. Delivery ke baad payment karein.
+hi-en|legitimate|Income tax return ki last date 31 July hai. Official incometax.gov.in portal par file karein.
+kn-en|legitimate|482913 nimma OTP, SBI YONO login ge. 5 nimisha valid. Yarigu share maadabedi, bank staff ge kooda illa.
+kn-en|legitimate|HDFC Bank: Card 4417 inda Rs 2,340 BIGBASKET alli kharchu aagide. Neevu maadiddallavaadare 1800 202 6161 ge call maadi.
+kn-en|legitimate|ICICI Bank: Nimma account XX5521 ge Rs 45,000 NEFT inda credit aagide. Balance Rs 82,310.
+kn-en|legitimate|FedEx: Nimma package ivattu 2 rindha 6 olage deliver aagutte. Phone hattira ittukolli.
+kn-en|legitimate|Amazon order deliver aagide. Nimma anubhava rate maadi.
+kn-en|legitimate|BESCOM: September bill Rs 1,128. Kone dina 20 Oct. BESCOM app athava hattira collection centre alli pay maadi.
+kn-en|legitimate|Bhanuvaara beligge 10 rindha madhyahna 1 varege transformer maintenance ge vidyut irolla.
+kn-en|legitimate|Dear students, Shukravaara 3 ge seminar hall alli NLP seminar ide. Attendance kaddaaya.
+kn-en|legitimate|Reminder: naale standup 10:30 ge. Calendar invite Teams link use maadi.
+kn-en|legitimate|Appa, bank manager naale loan papers sign maadalu karediddare. College aadmele hogtini.
+kn-en|legitimate|Amma, ivattu society ge police bandidru safety mattu CCTV bagge. Serious yenu illa.
+kn-en|legitimate|Digital arrest scam gang annu police hidididdare. Gottillada video calls bagge echcharike.
+kn-en|legitimate|Nimma Swiggy order daariyalli ide. Delivery partner 12 nimishadalli baruttare.
+kn-en|legitimate|Sarkaari soochane: Digital arrest anta kaanoonu illa. Call alli CBI athava police anta hana keldare kodabedi.
+kn-en|legitimate|Cyber Crime Helpline 1930: Online fraud alli hana hogiddare takshana cybercrime.gov.in alli report maadi.
+kn-en|legitimate|IRCTC: Bengaluru inda Mysuru ticket confirm. PNR 2345678901, coach C1, seat 22.
+kn-en|legitimate|Jio: Rs 299 recharge yashasvi. Plan 25 Nov varege valid, dinakke 1.5 GB.
+kn-en|legitimate|Dr. Rao clinic: naale beligge 11 ge nimma appointment ide. Hindina prescriptions tarali.
+kn-en|legitimate|October salary credit aagide. Payslip HR portal inda download maadi.
+kn-en|legitimate|Movie ticket ge Rs 500 kalisiddini. GPay nodi.
+kn-en|legitimate|College fee 30 Oct varege due. Official ERP portal alli pay maadi. Already kattidre ignore maadi.
+kn-en|legitimate|Bank holiday: 2 Nov ge Canara Bank ella branches closed. Online services irutte.
+kn-en|legitimate|Ivattu passport police verification ge police station ge bandiddini, ondu ghante aagutte. Nantara call maadtini.
+kn-en|legitimate|Courier avaru, nimma gate hattira parcel jote nintiddini. Kelage baruttira?
+kn-en|legitimate|Ajji, yaaraadru police athava CBI anta hana keldare call cut maadi, nange heli. Idu scam.
+kn-en|legitimate|Online safety tip: gottillada avaru kalisida link inda app install maadabedi, screen share maadabedi.
+kn-en|legitimate|Nimma insurance claim approve aagide. 3 working days alli hana account ge baruttade.
+kn-en|legitimate|Parents meeting shanivaara 10 ge school alli. Progress card tegedukondu hogi.
+kn-en|legitimate|Nimma Myntra order ge Rs 1,499 payment yashasvi. 2 dinadalli ship aagutte.
+kn-en|legitimate|Maga, naale cricket match nodalu hogona? Ticket naanu book maadiddini.
+kn-en|legitimate|Nimma gas cylinder booking confirm. 2 dinadalli delivery. Delivery aadmele payment maadi.
+kn-en|legitimate|Income tax return kone dina 31 July. Official incometax.gov.in portal alli file maadi.
+hi|legitimate|आपका ओटीपी 482913 है। 5 मिनट के लिए मान्य। इसे किसी के साथ साझा न करें।
+hi|legitimate|बैंक: आपके खाते में 45,000 रुपये जमा हुए। उपलब्ध शेष 82,310 रुपये।
+hi|legitimate|आपका पार्सल आज शाम तक डिलीवर हो जाएगा। कृपया फोन पास रखें।
+hi|legitimate|बिजली विभाग: आपका सितंबर का बिल 1,128 रुपये है। अंतिम तिथि 20 अक्टूबर। निकटतम कार्यालय या आधिकारिक ऐप से भुगतान करें।
+hi|legitimate|माँ, आज सोसाइटी में पुलिस आई थी सुरक्षा के बारे में बताने। चिंता की कोई बात नहीं।
+hi|legitimate|सरकारी सलाह: डिजिटल अरेस्ट जैसा कोई कानून नहीं है। कॉल पर पुलिस के नाम पर पैसे माँगें तो कॉल काटें।
+hi|legitimate|कल सुबह 11 बजे डॉक्टर के साथ आपका अपॉइंटमेंट है। पुरानी रिपोर्ट साथ लाएँ।
+hi|legitimate|शनिवार को सुबह 10 बजे स्कूल में अभिभावक बैठक है। प्रगति पत्र ले जाएँ।
+hi|legitimate|आपकी रेल टिकट पक्की हो गई है। पीएनआर 2345678901।
+hi|legitimate|इस महीने की सैलरी आपके खाते में जमा हो गई है।
+kn|legitimate|ನಿಮ್ಮ ಒಟಿಪಿ 482913. 5 ನಿಮಿಷ ಮಾತ್ರ ಮಾನ್ಯ. ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.
+kn|legitimate|ಬ್ಯಾಂಕ್: ನಿಮ್ಮ ಖಾತೆಗೆ 45,000 ರೂಪಾಯಿ ಜಮೆಯಾಗಿದೆ. ಲಭ್ಯವಿರುವ ಬಾಕಿ 82,310 ರೂಪಾಯಿ.
+kn|legitimate|ನಿಮ್ಮ ಪಾರ್ಸೆಲ್ ಇಂದು ಸಂಜೆಯೊಳಗೆ ತಲುಪಿಸಲಾಗುವುದು. ದಯವಿಟ್ಟು ಫೋನ್ ಹತ್ತಿರ ಇಡಿ.
+kn|legitimate|ಬೆಸ್ಕಾಂ: ಸೆಪ್ಟೆಂಬರ್ ತಿಂಗಳ ಬಿಲ್ 1,128 ರೂಪಾಯಿ. ಕೊನೆಯ ದಿನಾಂಕ 20 ಅಕ್ಟೋಬರ್. ಹತ್ತಿರದ ಕಚೇರಿ ಅಥವಾ ಅಧಿಕೃತ ಆ್ಯಪ್‌ನಲ್ಲಿ ಪಾವತಿಸಿ.
+kn|legitimate|ಅಮ್ಮಾ, ಇಂದು ಸೊಸೈಟಿಗೆ ಪೊಲೀಸರು ಸುರಕ್ಷತೆ ಬಗ್ಗೆ ಹೇಳಲು ಬಂದಿದ್ದರು. ಚಿಂತಿಸಬೇಡಿ.
+kn|legitimate|ಸರ್ಕಾರಿ ಸೂಚನೆ: ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಎಂಬ ಕಾನೂನು ಇಲ್ಲ. ಕರೆಯಲ್ಲಿ ಪೊಲೀಸರ ಹೆಸರಿನಲ್ಲಿ ಹಣ ಕೇಳಿದರೆ ಕರೆ ಕಟ್ ಮಾಡಿ.
+kn|legitimate|ನಾಳೆ ಬೆಳಿಗ್ಗೆ 11 ಗಂಟೆಗೆ ವೈದ್ಯರ ಬಳಿ ನಿಮ್ಮ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಇದೆ. ಹಿಂದಿನ ವರದಿಗಳನ್ನು ತನ್ನಿ.
+kn|legitimate|ಶನಿವಾರ ಬೆಳಿಗ್ಗೆ 10 ಗಂಟೆಗೆ ಶಾಲೆಯಲ್ಲಿ ಪೋಷಕರ ಸಭೆ ಇದೆ.
+kn|legitimate|ನಿಮ್ಮ ರೈಲು ಟಿಕೆಟ್ ದೃಢಪಟ್ಟಿದೆ. ಪಿಎನ್ಆರ್ 2345678901.
+kn|legitimate|ಈ ತಿಂಗಳ ಸಂಬಳ ನಿಮ್ಮ ಖಾತೆಗೆ ಜಮೆಯಾಗಿದೆ.
+en|legitimate|Hello, this is Sandeep from SBI. You had applied for a home loan. Please visit the branch with your documents on Monday. We will not ask for any OTP on call.
+en|legitimate|Your Aadhaar-linked mobile number update request has been received. Visit the nearest Aadhaar Seva Kendra to complete biometric verification.
+en|legitimate|FedEx: customs duty on your import shipment is Rs 1,240. Pay only through the official FedEx Delivery Manager or on delivery. We never ask for payment via UPI links.
+en|legitimate|Sir, your electricity bill is overdue by 10 days. A reminder has been sent. Please pay at the BESCOM counter at your convenience. Thank you.
+hi-en|legitimate|Sir, aapka bijli bill 10 din se pending hai. Reminder bheja gaya hai. Apni suvidha se BESCOM counter par bhar dijiye. Dhanyavaad.
+kn-en|legitimate|Sir, nimma electricity bill 10 dina inda pending ide. Reminder kalisiddeve. Anukoolakke tagge BESCOM counter alli pay maadi. Dhanyavaadagalu.
+en|legitimate|Task update: please complete the 3 pending tasks assigned to you in Jira by Friday. Reach out to me if you need help.
+en|legitimate|Congrats! You have been shortlisted for the campus placement test. Check the placement cell notice board for the schedule.
+en|legitimate|Win a prize at the college fest! Visit the stall near the main block. Free entry for all students.

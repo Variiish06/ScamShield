@@ -1,0 +1,165 @@
+# lang|category|text  (hand-written; never augmented; used only for the hand-written test set)
+en|digital_arrest|Hello, I am [[A|Inspector Sandeep Rao from Mumbai Police Cyber Cell]]. A parcel in your name containing 200 grams of MDMA was seized at Andheri. [[F|A case under the NDPS Act has been filed against you]].
+en|digital_arrest|Sir this is [[A|CBI headquarters, New Delhi]]. Your Aadhaar was used to open 7 bank accounts for hawala. [[I|You are not allowed to disconnect this Skype call]] until our officer finishes the verification.
+en|digital_arrest|You are now under [[F|digital arrest]]. [[I|Keep the camera on at all times and do not speak to your family]]. Any attempt to leave will be treated as [[F|obstruction of justice]].
+en|digital_arrest|[[A|RBI Verification Department]]: to verify that your funds are legal, [[P|move all your savings to the RBI secure account 3948572011]]. [[G|Funds will be returned within 24 hours after clearance]].
+en|digital_arrest|Your SIM card is linked to a harassment case. [[A|TRAI officer]] will connect you to [[A|the Cyber Police]]. [[F|Your number will be disconnected in 2 hours and an FIR will be filed]].
+en|digital_arrest|I am [[A|Officer Rohan Mehta, Enforcement Directorate]]. We have a freezing order on your accounts. [[P|Deposit Rs 3,50,000 as bail security]], it is [[G|100% refundable]]. [[I|Tell nobody, even your wife]].
+en|digital_arrest|This call is recorded. You are accused in a [[F|human trafficking investigation]]. [[A|Supreme Court notice no. 4471]] has been served. [[U|Join the video hearing in 15 minutes]] or [[F|police will reach your house]].
+en|digital_arrest|Madam, your daughter's name has come up in a [[F|sex racket case]]. I am [[A|DCP Vijay Kulkarni]]. [[P|Pay Rs 2 lakh to close it]]. [[I|Do not inform anyone or the media will find out]].
+en|digital_arrest|[[A|Customs and Narcotics Dept]]: a package with fake passports and drugs is addressed to you. [[K|Send a photo of your Aadhaar and PAN]] now to [[F|avoid immediate arrest]].
+en|digital_arrest|Your bank accounts are being used for money laundering of Rs 2.4 crore. [[A|Income Tax and CBI]] have raided. [[U|Cooperate immediately]] and [[P|transfer the balance to our verification wallet]].
+en|digital_arrest|Stay on the line. [[A|Judge Mr Kapoor]] will hear your case on video. [[I|Do not mute, do not move out, do not call a lawyer]]. [[F|Your arrest warrant is ready]].
+en|digital_arrest|[[A|Delhi Police Crime Branch]]: Your phone number was used to send threatening messages to a minister. [[F|You face 7 years in prison]]. [[U|Call back within 30 minutes]].
+hi-en|digital_arrest|Main [[A|CBI officer Ajay Singh]] bol raha hoon. Aapke Aadhaar se [[F|money laundering]] ho rahi hai. [[I|Skype call par bane rahiye, kisi ko phone mat kijiye]].
+hi-en|digital_arrest|Aapke naam par [[A|FedEx Mumbai]] se ek parcel pakda gaya hai jisme drugs aur 3 passport hain. [[A|Mumbai Crime Branch]] se baat kijiye, [[F|nahi to arrest warrant nikal jayega]].
+hi-en|digital_arrest|Aap abhi [[F|digital arrest]] me hain. [[I|Kamre ka darwaza band rakhiye, family ko mat bataiye]]. [[A|Police aapko dekh rahi hai]].
+hi-en|digital_arrest|[[P|Apna sara paisa RBI ke safe account me transfer kijiye]] jaanch ke liye. [[G|Case khatam hote hi paisa wapas aa jayega]]. [[A|RBI aur CBI ka joint order hai]].
+hi-en|digital_arrest|Sir aapka mobile number [[A|TRAI]] ne [[F|band karne ka notice]] diya hai, [[F|aapke number se obscene calls hue hain]]. [[U|Abhi 1 dabaiye]] [[A|cyber police se baat karne ke liye]].
+hi-en|digital_arrest|Aapka beta [[F|rape case me pakda gaya hai]], main [[A|Inspector Yadav bol raha hoon]]. [[P|5 lakh dedo to FIR nahi hogi]]. [[I|Bahu ko ya kisi ko mat batana]].
+hi-en|digital_arrest|[[A|ED office se call hai]]. Aapke account me [[F|hawala ka paisa aaya hai]]. [[K|Apna bank statement aur Aadhaar bhejiye]] aur [[I|kisi se is baare me baat mat kijiye]].
+hi-en|digital_arrest|[[A|Supreme Court ka notice]]: aapko [[F|3 saal ki saza ho sakti hai]]. [[P|Zamanat ke liye 4 lakh jama kijiye]], [[G|case khatam hone par full refund]].
+hi-en|digital_arrest|Video call par aaiye, [[A|CBI judge]] statement lenge. [[I|Call katna mat, warna]] [[F|police ghar pahunch jayegi]].
+hi-en|digital_arrest|Aapki Aadhaar se [[F|illegal SIM cards]] kharide gaye hain. [[A|Narcotics Bureau]] ki taraf se [[U|aaj hi verification pura karo]], [[F|nahi to arrest]].
+kn-en|digital_arrest|Naanu [[A|CBI officer]] maatadtidini. Nimma Aadhaar [[F|money laundering case alli]] link aagide. [[I|Video call disconnect maadabedi, yarigu helabedi]].
+kn-en|digital_arrest|Nimma hesarinalli [[A|FedEx Mumbai]] parcel alli [[F|drugs sikkide]]. [[A|Mumbai police]] jote maatadi, [[F|illandre arrest warrant barutte]].
+kn-en|digital_arrest|Neevu eega [[F|digital arrest]] alli iddiri. [[I|Kone bittu horage hogabedi, mane avarige helabedi]]. [[A|Police nimmannu nodtide]].
+kn-en|digital_arrest|[[P|Nimma ella hana RBI safe account ge transfer maadi]] verification ge. [[G|Case mugida mele hana waapas barutte]].
+kn-en|digital_arrest|Nimma phone number [[A|TRAI]] [[F|block maaduttide, illegal calls aagide]]. [[U|Eega 9 otti]] [[A|cyber police jote maatadi]].
+kn-en|digital_arrest|Nimma maga [[F|drugs case alli sikkibiddidhane]]. [[A|Naanu Inspector Gowda]]. [[P|3 lakh kalisi, FIR maadolla]]. [[I|Yarigu helabedi]].
+kn-en|digital_arrest|[[A|ED office inda call]]. Nimma account ge [[F|hawala hana bandide]]. [[K|Bank statement mattu Aadhaar kalisi]], [[I|yarigu helabedi]].
+hi|digital_arrest|यह [[A|सीबीआई मुख्यालय]] से कॉल है। आपका आधार [[F|मनी लॉन्ड्रिंग में इस्तेमाल हुआ है]]। [[I|वीडियो कॉल पर बने रहिए और किसी को मत बताइए]]।
+hi|digital_arrest|आपके नाम का पार्सल मुंबई कस्टम में पकड़ा गया है, [[F|उसमें ड्रग्स हैं]]। [[A|नारकोटिक्स अधिकारी]] से बात कीजिए, [[F|वरना गिरफ्तारी होगी]]।
+hi|digital_arrest|[[P|अपना सारा पैसा आरबीआई सुरक्षित खाते में डालिए]]। [[G|जाँच के बाद पूरा पैसा लौटा दिया जाएगा]]।
+kn|digital_arrest|ಇದು [[A|ಸಿಬಿಐ ಕಚೇರಿ]]ಯಿಂದ ಕರೆ. ನಿಮ್ಮ ಆಧಾರ್ [[F|ಹಣ ವರ್ಗಾವಣೆ ಪ್ರಕರಣ]]ದಲ್ಲಿ ಬಳಕೆಯಾಗಿದೆ. [[I|ವೀಡಿಯೊ ಕಾಲ್ ಕಟ್ ಮಾಡಬೇಡಿ, ಯಾರಿಗೂ ಹೇಳಬೇಡಿ]].
+kn|digital_arrest|ನಿಮ್ಮ ಹೆಸರಿನ ಪಾರ್ಸೆಲ್‌ನಲ್ಲಿ [[F|ಡ್ರಗ್ಸ್ ಸಿಕ್ಕಿದೆ]]. [[A|ಮುಂಬೈ ಪೊಲೀಸ್]] ಜೊತೆ ಮಾತನಾಡಿ, [[F|ಇಲ್ಲದಿದ್ದರೆ ಬಂಧನವಾಗುತ್ತದೆ]].
+kn|digital_arrest|[[P|ನಿಮ್ಮ ಎಲ್ಲಾ ಹಣವನ್ನು ಆರ್‌ಬಿಐ ಸುರಕ್ಷಿತ ಖಾತೆಗೆ ಹಾಕಿ]]. [[G|ತನಿಖೆಯ ನಂತರ ಹಣ ವಾಪಸ್ ಸಿಗುತ್ತದೆ]].
+en|courier_customs|[[A|DHL Express]]: Your shipment is on hold at Delhi airport. [[P|Pay Rs 1,850 clearance charges here: dhl-clear.top/pay]] [[U|before 6 PM today]].
+en|courier_customs|[[A|BlueDart]]: We tried delivering your package but nobody was home. [[L|Rebook delivery: bluedart-reschedule.cc]] and [[P|pay Rs 25 redelivery fee]].
+en|courier_customs|Your parcel from Dubai has arrived at [[A|Mumbai Customs]]. [[P|Pay Rs 14,500 duty via UPI]] to receive it. [[F|Unclaimed parcels are reported to police]].
+en|courier_customs|[[A|India Post]]: Package delivery attempt failed. [[L|Update address: indiapost-track.xyz]] [[U|or it will be returned in 24 hours]].
+en|courier_customs|[[A|FedEx]] alert: a parcel with your name has been flagged by customs for restricted items. [[K|Send your Aadhaar copy and call us on 9876543210]] [[F|to avoid legal action]].
+hi-en|courier_customs|[[A|DTDC]]: Aapka parcel customs me atka hai. [[P|1,200 rupaye clearance fee bhariye]] link par: [[L|dtdc-pay.online]]. [[U|Aaj hi]].
+hi-en|courier_customs|[[A|India Post]]: Aapke address par delivery nahi ho payi. [[L|Yahan address update kijiye: indiapost-help.club]] [[U|warna package wapas chala jayega]].
+hi-en|courier_customs|Mere dost ne London se gift bheja hai, [[A|customs wale]] ne roka hai. [[P|Duty ke 18,000 UPI par bhejiye]], [[U|abhi nahi bheja to gift destroy ho jayega]].
+kn-en|courier_customs|[[A|DHL]]: Nimma parcel customs alli sikkibiddide. [[P|Clearance fee Rs 999 illi pay maadi: dhl-kn.help]] [[U|ivattu raatri olage]].
+kn-en|courier_customs|[[A|India Post]]: Nimma address alli delivery aagilla. [[L|Illi update maadi: post-kn.top]] [[P|Rs 20 fee pay maadi]].
+kn-en|courier_customs|[[A|FedEx]] parcel nimma hesarinalli block aagide, [[F|illegal items anta customs hedaridhe]]. [[K|Aadhaar copy kalisi]], [[U|ivattu mugiyuvudaralli]].
+en|kyc_bank_fraud|Dear SBI customer, your YONO account will be [[U|blocked today]]. [[L|Update PAN immediately: sbi-yono-pan.cc/update]]. [[K|Enter your net banking ID and password]].
+en|kyc_bank_fraud|[[A|HDFC Bank]]: Your KYC is incomplete. [[U|Account will be frozen in 24 hours]]. [[L|Complete it here: hdfc-kyc-fast.in]] and [[K|share the OTP]].
+en|kyc_bank_fraud|[[A|ICICI]] credit card: [[G|You have won 12,500 reward points, redeem before they expire today]]. [[L|Download ICICI-Rewards.apk]] and [[K|enter card details]].
+en|kyc_bank_fraud|Hello sir, I am the manager of your bank. We detected a suspicious transaction of Rs 48,000. [[K|Please read out the OTP]] so I can cancel it, [[U|quickly, there are only 2 minutes]].
+en|kyc_bank_fraud|[[A|Axis Bank]]: Your debit card is deactivated. [[L|Reactivate at axis-secure-card.top]] and [[K|enter PIN and CVV]]. [[U|Do it now]].
+en|kyc_bank_fraud|[[A|Income Tax Dept]]: [[G|Refund of Rs 15,490 approved]]. [[L|Claim at incometax-refund.cc]] and [[K|enter account number and ATM PIN]].
+en|kyc_bank_fraud|Your Paytm KYC has expired. [[F|Wallet will be closed and balance forfeited]]. [[K|Share Aadhaar via the link]] [[L|paytm-kyc-help.xyz]].
+hi-en|kyc_bank_fraud|Priya SBI grahak, aapka [[A|YONO]] [[U|aaj block ho jayega]]. [[L|Turant PAN update kijiye: sbi-pan-yono.top]]. [[K|Password aur OTP daaliye]].
+hi-en|kyc_bank_fraud|[[A|HDFC Bank]]: KYC adhoora hai. [[U|24 ghante me account freeze]]. [[L|Yahan click kijiye: hdfc-kyc-now.cc]], [[K|OTP bataiye]].
+hi-en|kyc_bank_fraud|Sir main [[A|bank se bol raha hoon]], aapke card se [[F|fraud transaction ho raha hai]]. [[K|Abhi jo OTP aaya wo bataiye]] [[U|jaldi]].
+hi-en|kyc_bank_fraud|[[G|Aapke credit card ke 9,800 reward points aaj khatam ho rahe hain]]. [[L|Redeem karo: card-points-claim.xyz]], [[K|card number aur CVV daalo]].
+hi-en|kyc_bank_fraud|[[A|Income Tax]] se [[G|15,000 ka refund approve hua]]. [[L|Link: it-refund-gov.in.co]], [[K|bank account number aur ATM PIN daaliye]].
+kn-en|kyc_bank_fraud|Nimma [[A|SBI YONO]] [[U|ivattu block aagutte]]. [[L|Takshana PAN update maadi: sbi-kn-pan.top]]. [[K|Password mattu OTP kodi]].
+kn-en|kyc_bank_fraud|[[A|Canara Bank]]: KYC incomplete. [[U|24 gante alli account freeze]]. [[L|Illi click maadi: canara-kyc.cc]], [[K|OTP kodi]].
+kn-en|kyc_bank_fraud|Sir naanu [[A|bank manager]], nimma card ge [[F|fraud transaction aagtide]]. [[K|Eega bandiruva OTP heli]], [[U|bega]].
+kn-en|kyc_bank_fraud|[[G|Nimma credit card reward points ivattu expire]]. [[L|Redeem maadi: points-kn.xyz]], [[K|card number mattu CVV haaki]].
+hi|kyc_bank_fraud|प्रिय ग्राहक, आपका [[A|एसबीआई]] खाता [[U|आज बंद हो जाएगा]]। [[L|तुरंत पैन अपडेट करें: sbi-pan.top]] और [[K|ओटीपी दर्ज करें]]।
+kn|kyc_bank_fraud|ಆತ್ಮೀಯ ಗ್ರಾಹಕರೇ, ನಿಮ್ಮ [[A|ಕೆನರಾ ಬ್ಯಾಂಕ್]] ಖಾತೆ [[U|ಇಂದೇ ನಿರ್ಬಂಧಿಸಲಾಗುತ್ತದೆ]]. [[L|ಈ ಲಿಂಕ್ ಒತ್ತಿ ಕೆವೈಸಿ ನವೀಕರಿಸಿ]] ಮತ್ತು [[K|ಒಟಿಪಿ ನೀಡಿ]].
+en|utility_disconnection|[[A|BESCOM]]: Your power will be [[U|disconnected tonight 9:30 PM]] as last month's bill is unpaid. [[A|Contact officer on 8765432109]] [[P|and pay Rs 10 via link]].
+en|utility_disconnection|[[A|Electricity Board]]: Bill not updated. [[F|Connection will be cut]] [[U|within 2 hours]]. [[L|Pay now: ebill-pay-now.top]].
+en|utility_disconnection|[[A|Gas Agency]]: Your LPG subsidy is stopped due to pending KYC. [[L|Install KYC-gas.apk]] and [[K|enter Aadhaar and bank account]]. [[U|Last day today]].
+en|utility_disconnection|Your [[A|Jio]] SIM will be [[U|blocked in 3 hours]]. [[K|Share your Aadhaar number]] with our executive on 9812345670 [[L|or click here to verify]].
+en|utility_disconnection|[[A|FASTag]]: Your tag is blacklisted. [[P|Recharge immediately at fastag-recharge-help.cc]] [[F|or face a fine at toll plazas]].
+hi-en|utility_disconnection|[[A|Bijli vibhag]]: Bill pending hai, [[U|aaj raat 9:30 baje connection kat jayega]]. [[A|Officer ko call kijiye 9988776655]] aur [[P|10 rupaye link se bhariye]].
+hi-en|utility_disconnection|[[A|Gas agency]] se: KYC pending hai, [[U|aaj last date]]. [[L|App install kijiye]] aur [[K|Aadhaar daaliye]].
+hi-en|utility_disconnection|Aapka [[A|Vodafone]] number [[U|2 ghante me band hoga]]. [[K|Aadhaar aur OTP bhejiye]].
+kn-en|utility_disconnection|[[A|BESCOM]]: Bill baaki ide, [[U|ivattu raatri 9:30 ge connection cut]]. [[A|Officer ge call maadi 9123456780]], [[P|10 rupayi link inda pay maadi]].
+kn-en|utility_disconnection|[[A|Gas agency]]: KYC pending, [[U|ivattu kone dina]]. [[L|App install maadi]], [[K|Aadhaar kodi]].
+kn-en|utility_disconnection|Nimma [[A|Airtel]] number [[U|2 gante alli band aagutte]]. [[K|Aadhaar mattu OTP kalisi]].
+en|job_task_scam|Hi, we are hiring for part-time online work. [[G|Earn Rs 4,000 per day by liking YouTube videos]]. [[L|Message us on Telegram t.me/liketasks_hr]]. [[P|Small deposit of Rs 500 for registration]].
+en|job_task_scam|Dear candidate, [[A|Amazon HR]]: [[G|work from home, Rs 800 per task, withdraw daily]]. [[L|Join WhatsApp: wa.me/917788990011]].
+en|job_task_scam|You completed 5 tasks and earned Rs 2,300. To withdraw, [[P|complete the merge task by depositing Rs 10,000]]. [[G|You will get Rs 15,000 back]]. [[L|Continue on Telegram]].
+en|job_task_scam|Typing job, [[G|earn Rs 30,000 monthly with no investment, no experience]]. [[P|Pay Rs 1,500 refundable kit charge]]. [[L|Apply: typingjobs-india.cc]].
+en|job_task_scam|[[A|Flipkart]] product review job: [[G|Rs 200 per review, daily payout]]. [[K|Send your bank details and Aadhaar]] on [[L|Telegram]].
+en|job_task_scam|Earn Rs 1,000 per hotel rating. [[U|Only today limited slots]]. [[P|Activation fee Rs 299]]. [[L|Click the group link]].
+hi-en|job_task_scam|Part time job: YouTube videos like karo aur [[G|roz 3,000 rupaye kamao]]. [[L|Telegram par judo]]. [[P|Pehle 500 registration fee]].
+hi-en|job_task_scam|[[A|Amazon se HR]]: [[G|ghar baithe 800 per task]]. [[L|WhatsApp par message karo]]. [[P|Pehle 1000 deposit]].
+hi-en|job_task_scam|Aapne 5 tasks complete kiye, [[G|2,300 earn kiye]]. Withdraw ke liye [[P|10,000 ka merge task karo]], [[G|15,000 wapas milega]].
+hi-en|job_task_scam|Data entry job, [[G|mahine ka 40,000, no experience]]. [[P|1,500 refundable deposit]]. [[K|Aadhaar aur bank details bhejo]].
+hi-en|job_task_scam|[[G|Hotel rating karo, har rating pe 1000]]. [[U|Aaj hi join karo, limited seats]]. [[P|299 activation]].
+kn-en|job_task_scam|Part time job: YouTube videos like maadi [[G|dinakke 3000 sampadisi]]. [[L|Telegram join aagi]]. [[P|Modalu 500 registration fee]].
+kn-en|job_task_scam|[[A|Amazon HR]]: [[G|mane alli kulitu 800 per task]]. [[L|WhatsApp alli message maadi]]. [[P|Modalu 1000 deposit]].
+kn-en|job_task_scam|Neevu 5 tasks mugisiddiri, [[G|2300 sampadisiddiri]]. Withdraw ge [[P|10000 merge task maadi]], [[G|15000 waapas sigutte]].
+kn-en|job_task_scam|Data entry job, [[G|tingalige 40000, anubhava beda]]. [[P|1500 refundable deposit]]. [[K|Aadhaar mattu bank details kalisi]].
+hi|job_task_scam|[[G|घर बैठे रोज़ 3000 रुपये कमाएँ]], बस वीडियो लाइक करें। [[L|टेलीग्राम से जुड़ें]]। [[P|पहले 500 रुपये पंजीकरण शुल्क जमा करें]]।
+kn|job_task_scam|[[G|ಮನೆಯಲ್ಲೇ ಕುಳಿತು ದಿನಕ್ಕೆ 3000 ರೂಪಾಯಿ ಗಳಿಸಿ]], ವೀಡಿಯೊ ಲೈಕ್ ಮಾಡಿ. [[L|ಟೆಲಿಗ್ರಾಂ ಸೇರಿ]]. [[P|ಮೊದಲು 500 ರೂಪಾಯಿ ನೋಂದಣಿ ಶುಲ್ಕ ಪಾವತಿಸಿ]].
+en|investment_trading|Join our free stock tips group. [[G|Our SEBI analyst gives 100% sure shots, last week members made 3 lakh]]. [[L|Download the TradePro app: tradepro-vip.cc]]. [[P|Deposit Rs 20,000 to start]].
+en|investment_trading|[[G|Invest Rs 50,000 in bitcoin and get Rs 1,50,000 in 7 days, guaranteed]]. [[P|Send money to our UPI crypto.invest@ybl]]. [[U|Offer closes tonight]].
+en|investment_trading|[[A|Zerodha institutional desk]]: [[G|IPO allotment guaranteed at 80% discount]]. [[L|Register via the link]] and [[P|pay Rs 40,000 margin]]. [[U|Last 2 slots]].
+en|investment_trading|Our mentor [[A|Mr Rajiv, ex-Goldman Sachs]] shares [[G|daily intraday calls with 95% accuracy]]. [[L|Join the Telegram: t.me/intraday_kings]]. [[P|VIP fee Rs 5,000]].
+en|investment_trading|Welcome to the investors club. [[L|Install the app and log in]], your profit of Rs 1.2 lakh is shown. [[P|Pay 20% tax Rs 24,000 to withdraw]]. [[U|Within 24 hours]].
+en|investment_trading|[[G|Forex trading with zero loss strategy]], earn 5% daily. [[P|Minimum Rs 10,000]]. [[I|Do not discuss with family, they will not understand]].
+hi-en|investment_trading|Hamare group me judo. [[G|SEBI analyst ke 100% pakke tips, pichle hafte members ne 3 lakh kamaye]]. [[L|TradePro app download karo]]. [[P|20,000 deposit karo]].
+hi-en|investment_trading|[[G|Bitcoin me 50,000 lagao aur 7 din me 1,50,000 pao]]. [[P|Paisa UPI par bhejo]]. [[U|Aaj raat tak offer]].
+hi-en|investment_trading|[[A|Zerodha institutional]] se: [[G|IPO me 80% discount par allotment pakka]]. [[P|40,000 margin do]]. [[U|Sirf 2 slots]].
+hi-en|investment_trading|Aapka profit 1.2 lakh dikh raha hai app me. [[P|Withdraw ke liye 24,000 tax bhariye]]. [[U|24 ghante me]]. [[I|Kisi ko mat batana]].
+hi-en|investment_trading|[[G|Intraday calls 95% accuracy ke saath]]. [[L|Telegram join karo]], [[P|VIP fee 5,000]].
+kn-en|investment_trading|Namma group join aagi. [[G|SEBI analyst 100% sure tips, kaledha vaara members 3 lakh sampadisidru]]. [[L|TradePro app download maadi]]. [[P|20000 deposit maadi]].
+kn-en|investment_trading|[[G|Bitcoin alli 50000 haaki 7 dinadalli 150000 padeyiri]]. [[P|Hana UPI ge kalisi]]. [[U|Ivattu raatri varege offer]].
+kn-en|investment_trading|Nimma profit 1.2 lakh app alli torisutte. [[P|Withdraw ge 24000 tax kattabeku]]. [[U|24 gante olage]]. [[I|Yarigu helabedi]].
+kn-en|investment_trading|[[G|Intraday calls 95% accuracy]]. [[L|Telegram join aagi]], [[P|VIP fee 5000]].
+hi|investment_trading|[[G|हर महीने 40% गारंटीड रिटर्न]], [[A|सेबी पंजीकृत सलाहकार]]। [[L|ऐप डाउनलोड करें]] और [[P|20,000 रुपये जमा करें]]।
+kn|investment_trading|[[G|ತಿಂಗಳಿಗೆ 40% ಖಚಿತ ಲಾಭ]], [[A|ಸೆಬಿ ನೋಂದಾಯಿತ ಸಲಹೆಗಾರ]]. [[L|ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ]] ಮತ್ತು [[P|20,000 ರೂಪಾಯಿ ಜಮೆ ಮಾಡಿ]].
+en|lottery_prize|Congratulations! [[A|KBC]] has selected your number for the [[G|Rs 25 lakh jackpot]]. [[K|WhatsApp your name, Aadhaar and bank account]] to 9871234567. [[P|Pay Rs 12,500 as tax]] first.
+en|lottery_prize|You are today's lucky winner of the [[A|Amazon Prime Day draw]]: [[G|iPhone 15 worth Rs 80,000 absolutely free]]. [[L|Claim: amz-prize-win.top]]. [[U|Expires in 1 hour]].
+en|lottery_prize|[[A|Jio Mega Lucky Draw]]: your number won a [[G|Mahindra Thar]]. [[P|Pay Rs 8,000 registration and delivery]]. [[K|Send ID proof]].
+en|lottery_prize|[[G|You have won Rs 5,00,000 in the Coca Cola lucky draw]]. To receive it [[P|deposit Rs 3,000 processing fee]] to lucky.draw@ybl.
+hi-en|lottery_prize|Badhai ho! [[A|KBC]] ne aapka number [[G|25 lakh jackpot]] ke liye chuna hai. [[K|Naam, Aadhaar, bank account WhatsApp karo]]. [[P|Pehle 12,500 tax bharo]].
+hi-en|lottery_prize|Aap [[A|Amazon]] draw ke winner hain: [[G|free iPhone 15]]. [[L|Claim link: amz-win-gift.xyz]]. [[U|1 ghante me expire]].
+hi-en|lottery_prize|[[A|Jio lucky draw]]: aapne [[G|Mahindra Thar jeeti]]. [[P|8,000 registration bhariye]]. [[K|ID proof bhejiye]].
+kn-en|lottery_prize|Abhinandane! [[A|KBC]] nimma number ge [[G|25 lakh jackpot]] aayke maadide. [[K|Hesaru, Aadhaar, bank account WhatsApp maadi]]. [[P|Modalu 12500 tax kodi]].
+kn-en|lottery_prize|Neevu [[A|Amazon]] draw winner: [[G|free iPhone 15]]. [[L|Claim link: amz-kn-win.xyz]]. [[U|1 ghantege expire]].
+kn-en|lottery_prize|[[A|Jio lucky draw]]: neevu [[G|Mahindra Thar gediddiri]]. [[P|8000 registration kodi]]. [[K|ID proof kalisi]].
+kn|lottery_prize|ಅಭಿನಂದನೆಗಳು! [[A|ಕೆಬಿಸಿ]] ನಿಮ್ಮ ಸಂಖ್ಯೆಗೆ [[G|25 ಲಕ್ಷ ಬಹುಮಾನ]] ಬಂದಿದೆ. [[K|ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ ಕಳುಹಿಸಿ]], [[P|ಮೊದಲು 12,500 ತೆರಿಗೆ ಪಾವತಿಸಿ]].
+en|sextortion_blackmail|Hi, I have your nude video from last night's video call. [[F|I will send it to your family, colleagues and post on YouTube]] [[P|unless you pay Rs 25,000 now]]. [[U|You have 1 hour]].
+en|sextortion_blackmail|Dear sir, [[A|Cyber Cell]] has received a complaint about your obscene video. [[F|Your name will be in the newspaper and FIR]]. [[P|Pay Rs 30,000 for settlement]], [[I|and don't tell anyone]].
+en|sextortion_blackmail|I saved your private pictures. [[F|They will go viral on Instagram and WhatsApp groups]]. [[P|Send Rs 15,000 to my UPI]], [[U|reply in 30 minutes]].
+en|sextortion_blackmail|Your video is recorded. [[F|If you block me, I will post it on your Facebook friends list]]. [[P|Send money]]. [[I|Delete this chat and keep quiet]].
+hi-en|sextortion_blackmail|Tumhara nude video mere paas hai. [[F|Family, office aur YouTube par daal dunga]] [[P|agar 25,000 abhi nahi bheje]]. [[U|1 ghanta hai]].
+hi-en|sextortion_blackmail|[[A|Cyber Cell se]]: aapke obscene video ki complaint hai. [[F|FIR aur akhbaar me naam aayega]]. [[P|30,000 settlement do]], [[I|kisi ko mat batana]].
+hi-en|sextortion_blackmail|Tumhari private photos mere paas hain. [[F|Instagram aur WhatsApp par viral kar dunga]]. [[P|15,000 UPI karo]], [[U|30 minute me]].
+kn-en|sextortion_blackmail|Nimma nude video nanna hattira ide. [[F|Family, office mattu YouTube alli haakuttene]] [[P|25000 ivattu kalisadiddare]]. [[U|1 gante ide]].
+kn-en|sextortion_blackmail|[[A|Cyber Cell inda]]: nimma obscene video bagge complaint ide. [[F|FIR mattu pathrikeyalli hesaru baruttade]]. [[P|30000 settlement kodi]], [[I|yarigu helabedi]].
+kn-en|sextortion_blackmail|Nimma private photos nanna hattira ive. [[F|Instagram, WhatsApp alli viral maaduttene]]. [[P|15000 UPI maadi]], [[U|30 nimishadalli]].
+hi|sextortion_blackmail|आपका वीडियो हमारे पास है। [[F|आपके परिवार और ऑफिस को भेज देंगे]] अगर [[P|25,000 रुपये नहीं दिए]]। [[I|किसी को मत बताना]]।
+en|other_scam|[[G|Pre-approved personal loan of Rs 5 lakh, no CIBIL check]]. [[L|Download the app: quickcash-loan.top]]. [[P|Pay Rs 2,999 insurance fee first]]. [[F|We will contact your family if you delay]].
+en|other_scam|Hi, I saw your OLX ad. I will pay advance. [[L|Scan this QR to receive Rs 12,000]], then [[K|enter your UPI PIN]]. [[U|Hurry, I am boarding a flight]].
+en|other_scam|Hi Mom, this is my new number, old one lost. I am stuck at the airport. [[U|Need Rs 40,000 urgently]]. [[P|Send to this account]]. [[I|Don't call, don't tell Dad]].
+en|other_scam|[[A|Customer care]]: your refund is pending. [[L|Install AnyDesk and share the 9 digit code]] so we can process it. [[K|Open your banking app]].
+en|other_scam|Matrimony: I am an NRI doctor and want to marry you. I sent a gift worth Rs 20 lakh. [[A|Customs]] needs you to [[P|pay Rs 60,000 clearance]]. [[I|Don't tell your family yet]].
+hi-en|other_scam|[[G|Bina CIBIL ke 5 lakh ka loan approved]]. [[L|App download karo: fastloan-now.cc]]. [[P|Pehle 2,999 insurance fee]]. [[F|Der ki to contacts ko batayenge]].
+hi-en|other_scam|OLX par aapka add dekha. Advance bhej raha hoon. [[L|Ye QR scan karo paisa lene ke liye]], [[K|UPI PIN daalo]]. [[U|Jaldi, flight hai]].
+hi-en|other_scam|Hi Mummy, ye mera naya number hai. [[U|Urgent 40,000 chahiye]]. [[P|Is account me bhej do]]. [[I|Papa ko mat batana]].
+hi-en|other_scam|[[A|Customer care]]: refund pending hai. [[L|AnyDesk install karke code do]]. [[K|Banking app kholiye]].
+kn-en|other_scam|[[G|CIBIL illade 5 lakh loan approve]]. [[L|App download maadi: kn-loan-fast.top]]. [[P|Modalu 2999 insurance fee]]. [[F|Tadavaadre contacts ge helutteve]].
+kn-en|other_scam|OLX alli nimma ad nodide. Advance kalisutteeni. [[L|Hana padeyalu ee QR scan maadi]], [[K|UPI PIN haaki]]. [[U|Bega, flight ide]].
+kn-en|other_scam|Hi Amma, idu nanna hosa number. [[U|Urgent 40000 beku]]. [[P|Ee account ge kalisi]]. [[I|Appa ge helabedi]].
+kn-en|other_scam|[[A|Customer care]]: refund pending ide. [[L|AnyDesk install maadi code kodi]]. [[K|Banking app tegeyiri]].
+en|digital_arrest|[[A|Officer from the Cyber Crime Branch]]: a case has been registered on your PAN card. [[F|You may be sent to Tihar jail]]. [[U|Come on video call within 10 minutes]] and [[I|do not mention this to anyone]].
+en|digital_arrest|This is the [[A|Telecom Regulatory Authority]]. [[F|Your number will be permanently blocked for sending abusive messages]]. [[U|Press 1 now]] to talk to [[A|the Mumbai Police]].
+hi-en|digital_arrest|[[A|Cyber Crime se officer]]: aapke PAN par case darj hai. [[F|Tihar jail ja sakte hain]]. [[U|10 minute me video call par aaiye]], [[I|kisi ko mat batana]].
+kn-en|digital_arrest|[[A|Cyber Crime officer]]: nimma PAN mele case daakhalaagide. [[F|Tihar jail ge hogabahudu]]. [[U|10 nimishadalli video call ge banni]], [[I|yarigu helabedi]].
+en|kyc_bank_fraud|[[A|PNB]]: Your account is under suspension. [[L|Click to restore: pnb-restore.top]] and [[K|enter debit card number, expiry and PIN]].
+hi-en|kyc_bank_fraud|[[A|PNB]]: Aapka account suspend hai. [[L|Restore karne ke liye click karo: pnb-restore.top]], [[K|debit card number aur PIN daalo]].
+en|job_task_scam|Dear user, [[G|you can earn Rs 20,000 weekly watching ads]]. [[P|Join with a Rs 1,999 starter pack]]. [[L|Download the Ads app]].
+en|investment_trading|[[G|Get 2x returns on your gold investment in 30 days]], [[A|backed by RBI]]. [[P|Transfer Rs 1 lakh]] to join. [[U|Few seats left]].
+kn-en|investment_trading|[[G|Gold investment alli 30 dinadalli 2x return]], [[A|RBI backed]]. [[P|1 lakh transfer maadi]]. [[U|Kelave seats ulidide]].
+en|lottery_prize|[[G|Free recharge of Rs 3,000 for all Jio users]]. [[L|Click and share to 20 friends: jio-free-gift.cc]]. [[K|Enter your number and OTP]].
+hi-en|lottery_prize|[[G|Jio ka 3,000 ka free recharge]]. [[L|20 doston ko share karo: jio-free-gift.cc]]. [[K|Number aur OTP daalo]].
+en|sextortion_blackmail|Pay now or your private chats with that girl will be sent to your wife. [[F|I have screenshots of everything]]. [[P|Rs 20,000 only]], [[U|today]].
+en|courier_customs|[[A|Amazon]] seller: your order is stuck as address verification failed. [[L|Verify here: amz-verify-addr.cc]] and [[P|pay Rs 1 for verification]]. [[K|Enter card details]].
+kn-en|courier_customs|[[A|Amazon]] order address verification fail aagide. [[L|Illi verify maadi: amz-kn-addr.cc]], [[P|Rs 1 pay maadi]]. [[K|Card details haaki]].
+hi-en|utility_disconnection|[[A|Electricity board]]: Meter reading mismatch. [[F|Heavy penalty lagega]]. [[L|Complaint link: ebill-fix.top]], [[U|aaj hi]].
+en|other_scam|[[A|Telegram Premium]]: [[G|you are eligible for free premium for life]]. [[L|Log in here: tg-premium-gift.cc]] and [[K|enter your code]].
+en|digital_arrest|[[A|CBI Cyber Wing]] here. Your Aadhaar was used for a [[F|child pornography case]]. [[I|Stay on the video call, do not touch your phone for other things]]. [[P|Deposit Rs 5 lakh in the safe account]] [[G|to be refunded after verification]].
+hi-en|digital_arrest|[[A|CBI Cyber Wing]]: aapka Aadhaar [[F|child pornography case]] me use hua. [[I|Video call par raho, phone par kuch aur mat karo]]. [[P|5 lakh safe account me jama karo]] [[G|verification ke baad wapas milenge]].
+kn-en|digital_arrest|[[A|CBI Cyber Wing]]: nimma Aadhaar [[F|child pornography case]] alli balaka aagide. [[I|Video call alli iddi, bere yenu maadabedi]]. [[P|5 lakh safe account ge haaki]] [[G|verification mele waapas]].
+en|kyc_bank_fraud|Your net banking will be disabled. [[K|Reply with your customer ID, password and the 6 digit code]] sent to your phone, [[U|within 1 hour]].
