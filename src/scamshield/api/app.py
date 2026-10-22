@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import os
 import tempfile
+from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
@@ -20,14 +21,16 @@ STATIC = ROOT / "app" / "static"
 AUDIO_EXT = {".wav", ".mp3", ".m4a", ".ogg", ".opus", ".webm", ".flac", ".aac"}
 MAX_AUDIO_BYTES = 25 * 1024 * 1024
 
-app = FastAPI(title="ScamShield", version="1.0",
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    get_pipeline()  # load models once at startup
+    yield
+
+
+app = FastAPI(title="ScamShield", version="1.0", lifespan=lifespan,
               description="Explainable detection of digital-arrest and financial scam messages in code-mixed Indian languages.")
 app.include_router(whatsapp_router)
-
-
-@app.on_event("startup")
-def _warm() -> None:
-    get_pipeline()
 
 
 @app.get("/health", response_model=HealthResponse)

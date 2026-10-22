@@ -14,5 +14,6 @@ pydantic==2.14.1
 httpx==0.28.1
 pytest==9.1.1
 faster-whisper==1.2.1
+av==15.1.0
 pyttsx3==2.99
 twilio==9.12.0
