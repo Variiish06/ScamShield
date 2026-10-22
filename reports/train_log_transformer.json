@@ -1,0 +1,39 @@
+{
+ "encoder": "google/muril-base-cased",
+ "device": "cpu",
+ "max_len": 128,
+ "batch_size": 8,
+ "lr": 5e-05,
+ "sec_per_step": 1.3743276119232177,
+ "est_epoch_min_full": 6.493697966337204,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 4.131851215177859,
+   "epoch_min": 17.477723550796508,
+   "val_verdict_f1": 0.8641098484848484,
+   "val_category_f1": 0.1701908717835543,
+   "val_span_partial_f1": 0.1233367697925599,
+   "val_score": 0.3858791633536542
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.9265220168400818,
+   "epoch_min": 17.485147257645924,
+   "val_verdict_f1": 0.7876819868683985,
+   "val_category_f1": 0.2013324041758527,
+   "val_span_partial_f1": 0.5152173687980175,
+   "val_score": 0.5014105866140895
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.9942390418703287,
+   "epoch_min": 17.255726925532024,
+   "val_verdict_f1": 0.8825221769359866,
+   "val_category_f1": 0.3227663360947353,
+   "val_span_partial_f1": 0.6098259359631403,
+   "val_score": 0.6050381496646207
+  }
+ ],
+ "best_val_score": 0.6050381496646207
+}

@@ -1,7 +1,10 @@
 {
  "systems": [
-  "TF-IDF+LR"
+  "TF-IDF+LR",
+  "muril-base-cased (joint)",
+  "Ensemble (MuRIL+TF-IDF)"
  ],
+ "primary": "Ensemble (MuRIL+TF-IDF)",
  "sets": {
   "test": {
    "n": 696,
@@ -318,6 +321,632 @@
       "SUSPICIOUS": 82,
       "SCAM": 486
      }
+    },
+    "muril-base-cased (joint)": {
+     "verdict": {
+      "n": 696,
+      "accuracy": 0.9224137931034483,
+      "macro_f1": 0.9055630936227951,
+      "per_class": {
+       "SAFE": {
+        "precision": 0.7699115044247787,
+        "recall": 0.9886363636363636,
+        "f1-score": 0.8656716417910447,
+        "support": 176.0
+       },
+       "SCAM": {
+        "precision": 0.9957446808510638,
+        "recall": 0.9,
+        "f1-score": 0.9454545454545454,
+        "support": 520.0
+       },
+       "accuracy": 0.9224137931034483,
+       "macro avg": {
+        "precision": 0.8828280926379213,
+        "recall": 0.9443181818181818,
+        "f1-score": 0.9055630936227951,
+        "support": 696.0
+       },
+       "weighted avg": {
+        "precision": 0.9386374408352217,
+        "recall": 0.9224137931034483,
+        "f1-score": 0.9252795583212464,
+        "support": 696.0
+       }
+      },
+      "labels": [
+       "SAFE",
+       "SCAM"
+      ],
+      "confusion": [
+       [
+        174,
+        2
+       ],
+       [
+        52,
+        468
+       ]
+      ]
+     },
+     "category": {
+      "n": 696,
+      "accuracy": 0.5244252873563219,
+      "macro_f1": 0.43309205856602623,
+      "per_class": {
+       "digital_arrest": {
+        "precision": 0.16911764705882354,
+        "recall": 0.22115384615384615,
+        "f1-score": 0.19166666666666668,
+        "support": 104.0
+       },
+       "kyc_bank_fraud": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 52.0
+       },
+       "utility_disconnection": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 52.0
+       },
+       "job_task_scam": {
+        "precision": 0.819672131147541,
+        "recall": 0.9615384615384616,
+        "f1-score": 0.8849557522123894,
+        "support": 52.0
+       },
+       "investment_trading": {
+        "precision": 0.6956521739130435,
+        "recall": 0.9230769230769231,
+        "f1-score": 0.7933884297520661,
+        "support": 52.0
+       },
+       "lottery_prize": {
+        "precision": 0.96875,
+        "recall": 0.5961538461538461,
+        "f1-score": 0.7380952380952381,
+        "support": 52.0
+       },
+       "sextortion_blackmail": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 52.0
+       },
+       "courier_customs": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 52.0
+       },
+       "other_scam": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 52.0
+       },
+       "legitimate": {
+        "precision": 0.7699115044247787,
+        "recall": 0.9886363636363636,
+        "f1-score": 0.8656716417910447,
+        "support": 176.0
+       },
+       "accuracy": 0.5244252873563219,
+       "macro avg": {
+        "precision": 0.4423103456544187,
+        "recall": 0.444055944055944,
+        "f1-score": 0.43309205856602623,
+        "support": 696.0
+       },
+       "weighted avg": {
+        "precision": 0.48026512059774296,
+        "recall": 0.5244252873563219,
+        "f1-score": 0.4921233056078877,
+        "support": 696.0
+       }
+      },
+      "labels": [
+       "digital_arrest",
+       "kyc_bank_fraud",
+       "utility_disconnection",
+       "job_task_scam",
+       "investment_trading",
+       "lottery_prize",
+       "sextortion_blackmail",
+       "courier_customs",
+       "other_scam",
+       "legitimate"
+      ],
+      "confusion": [
+       [
+        23,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        31,
+        50
+       ],
+       [
+        13,
+        39,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        51,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        50,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        2,
+        48,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        20,
+        31,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        47,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        51,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        7,
+        42,
+        0,
+        0
+       ],
+       [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        174
+       ]
+      ]
+     },
+     "pipeline_flagged": {
+      "n": 696,
+      "accuracy": 0.985632183908046,
+      "macro_f1": 0.9811979296110998,
+      "per_class": {
+       "SAFE": {
+        "precision": 0.9560439560439561,
+        "recall": 0.9886363636363636,
+        "f1-score": 0.9720670391061452,
+        "support": 176.0
+       },
+       "SCAM": {
+        "precision": 0.9961089494163424,
+        "recall": 0.9846153846153847,
+        "f1-score": 0.9903288201160542,
+        "support": 520.0
+       },
+       "accuracy": 0.985632183908046,
+       "macro avg": {
+        "precision": 0.9760764527301493,
+        "recall": 0.9866258741258742,
+        "f1-score": 0.9811979296110998,
+        "support": 696.0
+       },
+       "weighted avg": {
+        "precision": 0.9859775717819459,
+        "recall": 0.985632183908046,
+        "f1-score": 0.9857108984813645,
+        "support": 696.0
+       }
+      },
+      "labels": [
+       "SAFE",
+       "SCAM"
+      ],
+      "confusion": [
+       [
+        174,
+        2
+       ],
+       [
+        8,
+        512
+       ]
+      ]
+     },
+     "pipeline_3way_counts": {
+      "SAFE": 182,
+      "SUSPICIOUS": 44,
+      "SCAM": 470
+     }
+    },
+    "Ensemble (MuRIL+TF-IDF)": {
+     "verdict": {
+      "n": 696,
+      "accuracy": 0.9224137931034483,
+      "macro_f1": 0.9055630936227951,
+      "per_class": {
+       "SAFE": {
+        "precision": 0.7699115044247787,
+        "recall": 0.9886363636363636,
+        "f1-score": 0.8656716417910447,
+        "support": 176.0
+       },
+       "SCAM": {
+        "precision": 0.9957446808510638,
+        "recall": 0.9,
+        "f1-score": 0.9454545454545454,
+        "support": 520.0
+       },
+       "accuracy": 0.9224137931034483,
+       "macro avg": {
+        "precision": 0.8828280926379213,
+        "recall": 0.9443181818181818,
+        "f1-score": 0.9055630936227951,
+        "support": 696.0
+       },
+       "weighted avg": {
+        "precision": 0.9386374408352217,
+        "recall": 0.9224137931034483,
+        "f1-score": 0.9252795583212464,
+        "support": 696.0
+       }
+      },
+      "labels": [
+       "SAFE",
+       "SCAM"
+      ],
+      "confusion": [
+       [
+        174,
+        2
+       ],
+       [
+        52,
+        468
+       ]
+      ]
+     },
+     "category": {
+      "n": 696,
+      "accuracy": 0.5761494252873564,
+      "macro_f1": 0.46911946703430696,
+      "per_class": {
+       "digital_arrest": {
+        "precision": 0.3068181818181818,
+        "recall": 0.5192307692307693,
+        "f1-score": 0.38571428571428573,
+        "support": 104.0
+       },
+       "kyc_bank_fraud": {
+        "precision": 1.0,
+        "recall": 0.9615384615384616,
+        "f1-score": 0.9803921568627451,
+        "support": 52.0
+       },
+       "utility_disconnection": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 52.0
+       },
+       "job_task_scam": {
+        "precision": 0.8253968253968254,
+        "recall": 1.0,
+        "f1-score": 0.9043478260869565,
+        "support": 52.0
+       },
+       "investment_trading": {
+        "precision": 0.851063829787234,
+        "recall": 0.7692307692307693,
+        "f1-score": 0.8080808080808081,
+        "support": 52.0
+       },
+       "lottery_prize": {
+        "precision": 1.0,
+        "recall": 0.5961538461538461,
+        "f1-score": 0.7469879518072289,
+        "support": 52.0
+       },
+       "sextortion_blackmail": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 52.0
+       },
+       "courier_customs": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 52.0
+       },
+       "other_scam": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 52.0
+       },
+       "legitimate": {
+        "precision": 0.7699115044247787,
+        "recall": 0.9886363636363636,
+        "f1-score": 0.8656716417910447,
+        "support": 176.0
+       },
+       "accuracy": 0.5761494252873564,
+       "macro avg": {
+        "precision": 0.475319034142702,
+        "recall": 0.483479020979021,
+        "f1-score": 0.46911946703430696,
+        "support": 696.0
+       },
+       "weighted avg": {
+        "precision": 0.5152147553985963,
+        "recall": 0.5761494252873564,
+        "f1-score": 0.53353814554177,
+        "support": 696.0
+       }
+      },
+      "labels": [
+       "digital_arrest",
+       "kyc_bank_fraud",
+       "utility_disconnection",
+       "job_task_scam",
+       "investment_trading",
+       "lottery_prize",
+       "sextortion_blackmail",
+       "courier_customs",
+       "other_scam",
+       "legitimate"
+      ],
+      "confusion": [
+       [
+        54,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        50
+       ],
+       [
+        2,
+        50,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        52,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        52,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        9,
+        40,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        14,
+        0,
+        0,
+        0,
+        7,
+        31,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        52,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        51,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        7,
+        42,
+        0,
+        0
+       ],
+       [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        174
+       ]
+      ]
+     },
+     "pipeline_flagged": {
+      "n": 696,
+      "accuracy": 0.9971264367816092,
+      "macro_f1": 0.9961831642445846,
+      "per_class": {
+       "SAFE": {
+        "precision": 1.0,
+        "recall": 0.9886363636363636,
+        "f1-score": 0.9942857142857143,
+        "support": 176.0
+       },
+       "SCAM": {
+        "precision": 0.9961685823754789,
+        "recall": 1.0,
+        "f1-score": 0.9980806142034548,
+        "support": 520.0
+       },
+       "accuracy": 0.9971264367816092,
+       "macro avg": {
+        "precision": 0.9980842911877394,
+        "recall": 0.9943181818181819,
+        "f1-score": 0.9961831642445846,
+        "support": 696.0
+       },
+       "weighted avg": {
+        "precision": 0.9971374466023692,
+        "recall": 0.9971264367816092,
+        "f1-score": 0.9971209843391987,
+        "support": 696.0
+       }
+      },
+      "labels": [
+       "SAFE",
+       "SCAM"
+      ],
+      "confusion": [
+       [
+        174,
+        2
+       ],
+       [
+        0,
+        520
+       ]
+      ]
+     },
+     "pipeline_3way_counts": {
+      "SAFE": 174,
+      "SUSPICIOUS": 55,
+      "SCAM": 467
+     }
     }
    },
    "spans": {
@@ -384,6 +1013,134 @@
      },
      "n_gold": 2040,
      "n_pred": 1994
+    },
+    "MuRIL token classifier": {
+     "exact": {
+      "precision": 0.3296925566343042,
+      "recall": 0.39950980392156865,
+      "f1": 0.361258865248227
+     },
+     "partial": {
+      "precision": 0.6290453074433657,
+      "recall": 0.7333333333333333,
+      "f1": 0.6771977750064335
+     },
+     "per_tactic_partial": {
+      "AUTHORITY_IMPERSONATION": {
+       "precision": 0.73828125,
+       "recall": 0.8418708240534521,
+       "f1": 0.7866805411030175,
+       "support": 449
+      },
+      "URGENCY_THREAT": {
+       "precision": 0.3416370106761566,
+       "recall": 0.7154811715481172,
+       "f1": 0.46245510247200505,
+       "support": 239
+      },
+      "ISOLATION_SECRECY": {
+       "precision": 0.9166666666666666,
+       "recall": 0.10576923076923077,
+       "f1": 0.1896551724137931,
+       "support": 104
+      },
+      "PAYMENT_DEMAND": {
+       "precision": 0.8967136150234741,
+       "recall": 0.8701923076923077,
+       "f1": 0.8832539185753886,
+       "support": 416
+      },
+      "PERSONAL_INFO_REQUEST": {
+       "precision": 0.7846153846153846,
+       "recall": 0.7307692307692307,
+       "f1": 0.7567356501366653,
+       "support": 208
+      },
+      "SUSPICIOUS_LINK_OR_APP": {
+       "precision": 0.6981132075471698,
+       "recall": 0.8413461538461539,
+       "f1": 0.7630664074008602,
+       "support": 208
+      },
+      "TOO_GOOD_TO_BE_TRUE": {
+       "precision": 0.867816091954023,
+       "recall": 0.7259615384615384,
+       "f1": 0.7905759162303666,
+       "support": 208
+      },
+      "FEAR_LEGAL_CONSEQUENCE": {
+       "precision": 0.3159509202453988,
+       "recall": 0.46153846153846156,
+       "f1": 0.375113808801214,
+       "support": 208
+      }
+     },
+     "n_gold": 2040,
+     "n_pred": 2472
+    },
+    "Hybrid (MuRIL + rules)": {
+     "exact": {
+      "precision": 0.30168558651530786,
+      "recall": 0.42990196078431375,
+      "f1": 0.35455831817262984
+     },
+     "partial": {
+      "precision": 0.6133470932232542,
+      "recall": 0.8411764705882353,
+      "f1": 0.7094187484610003
+     },
+     "per_tactic_partial": {
+      "AUTHORITY_IMPERSONATION": {
+       "precision": 0.6499215070643642,
+       "recall": 0.9220489977728286,
+       "f1": 0.7624309392265194,
+       "support": 449
+      },
+      "URGENCY_THREAT": {
+       "precision": 0.36019736842105265,
+       "recall": 0.8284518828451883,
+       "f1": 0.5020929222752931,
+       "support": 239
+      },
+      "ISOLATION_SECRECY": {
+       "precision": 0.9230769230769231,
+       "recall": 0.11538461538461539,
+       "f1": 0.20512820512820515,
+       "support": 104
+      },
+      "PAYMENT_DEMAND": {
+       "precision": 0.8873239436619719,
+       "recall": 0.9951923076923077,
+       "f1": 0.9381676918096472,
+       "support": 416
+      },
+      "PERSONAL_INFO_REQUEST": {
+       "precision": 0.7868020304568528,
+       "recall": 0.7403846153846154,
+       "f1": 0.7628879158809806,
+       "support": 208
+      },
+      "SUSPICIOUS_LINK_OR_APP": {
+       "precision": 0.7014925373134329,
+       "recall": 0.8557692307692307,
+       "f1": 0.7709888489540134,
+       "support": 208
+      },
+      "TOO_GOOD_TO_BE_TRUE": {
+       "precision": 0.8166666666666667,
+       "recall": 0.9423076923076923,
+       "f1": 0.8749999999999999,
+       "support": 208
+      },
+      "FEAR_LEGAL_CONSEQUENCE": {
+       "precision": 0.3534675615212528,
+       "recall": 0.7211538461538461,
+       "f1": 0.47440799087215,
+       "support": 208
+      }
+     },
+     "n_gold": 2040,
+     "n_pred": 2907
     }
    },
    "by_lang": {
@@ -392,31 +1149,110 @@
       "n": 207,
       "verdict_acc": 0.8840579710144928,
       "verdict_macro_f1": 0.8547368421052632,
-      "category_macro_f1": 0.4090744101633394
+      "category_macro_f1": 0.4090744101633394,
+      "pipeline_flagged_acc": 0.893719806763285
      },
      "hindi_devanagari": {
       "n": 31,
       "verdict_acc": 1.0,
       "verdict_macro_f1": 1.0,
-      "category_macro_f1": 0.18604651162790697
+      "category_macro_f1": 0.18604651162790697,
+      "pipeline_flagged_acc": 1.0
      },
      "hinglish": {
       "n": 195,
       "verdict_acc": 0.8923076923076924,
       "verdict_macro_f1": 0.8494983277591974,
-      "category_macro_f1": 0.3645268884450631
+      "category_macro_f1": 0.3645268884450631,
+      "pipeline_flagged_acc": 0.8923076923076924
      },
      "kanglish": {
       "n": 228,
       "verdict_acc": 0.9298245614035088,
       "verdict_macro_f1": 0.9122655122655123,
-      "category_macro_f1": 0.4005335692835693
+      "category_macro_f1": 0.4005335692835693,
+      "pipeline_flagged_acc": 0.9956140350877193
      },
      "kannada_script": {
       "n": 35,
       "verdict_acc": 0.8857142857142857,
       "verdict_macro_f1": 0.4696969696969697,
-      "category_macro_f1": 0.08333333333333333
+      "category_macro_f1": 0.08333333333333333,
+      "pipeline_flagged_acc": 0.8857142857142857
+     }
+    },
+    "muril-base-cased (joint)": {
+     "english": {
+      "n": 207,
+      "verdict_acc": 0.9516908212560387,
+      "verdict_macro_f1": 0.9429563492063492,
+      "category_macro_f1": 0.50028905645344,
+      "pipeline_flagged_acc": 0.9903381642512077
+     },
+     "hindi_devanagari": {
+      "n": 31,
+      "verdict_acc": 0.6129032258064516,
+      "verdict_macro_f1": 0.76,
+      "category_macro_f1": 0.3888888888888889,
+      "pipeline_flagged_acc": 1.0
+     },
+     "hinglish": {
+      "n": 195,
+      "verdict_acc": 0.9333333333333333,
+      "verdict_macro_f1": 0.9234716981132076,
+      "category_macro_f1": 0.4438698498684414,
+      "pipeline_flagged_acc": 0.9948717948717949
+     },
+     "kanglish": {
+      "n": 228,
+      "verdict_acc": 0.9473684210526315,
+      "verdict_macro_f1": 0.93354061406918,
+      "category_macro_f1": 0.4056613340326952,
+      "pipeline_flagged_acc": 1.0
+     },
+     "kannada_script": {
+      "n": 35,
+      "verdict_acc": 0.8,
+      "verdict_macro_f1": 0.703030303030303,
+      "category_macro_f1": 0.3833333333333333,
+      "pipeline_flagged_acc": 0.8
+     }
+    },
+    "Ensemble (MuRIL+TF-IDF)": {
+     "english": {
+      "n": 207,
+      "verdict_acc": 0.9516908212560387,
+      "verdict_macro_f1": 0.9429563492063492,
+      "category_macro_f1": 0.5204948646125117,
+      "pipeline_flagged_acc": 0.9903381642512077
+     },
+     "hindi_devanagari": {
+      "n": 31,
+      "verdict_acc": 0.6129032258064516,
+      "verdict_macro_f1": 0.76,
+      "category_macro_f1": 0.3333333333333333,
+      "pipeline_flagged_acc": 1.0
+     },
+     "hinglish": {
+      "n": 195,
+      "verdict_acc": 0.9333333333333333,
+      "verdict_macro_f1": 0.9234716981132076,
+      "category_macro_f1": 0.46797173579109064,
+      "pipeline_flagged_acc": 1.0
+     },
+     "kanglish": {
+      "n": 228,
+      "verdict_acc": 0.9473684210526315,
+      "verdict_macro_f1": 0.93354061406918,
+      "category_macro_f1": 0.5188618171244826,
+      "pipeline_flagged_acc": 1.0
+     },
+     "kannada_script": {
+      "n": 35,
+      "verdict_acc": 0.8,
+      "verdict_macro_f1": 0.703030303030303,
+      "category_macro_f1": 0.3833333333333333,
+      "pipeline_flagged_acc": 1.0
      }
     }
    }
@@ -736,6 +1572,632 @@
       "SUSPICIOUS": 53,
       "SCAM": 129
      }
+    },
+    "muril-base-cased (joint)": {
+     "verdict": {
+      "n": 318,
+      "accuracy": 0.7421383647798742,
+      "macro_f1": 0.7282051282051282,
+      "per_class": {
+       "SAFE": {
+        "precision": 0.652542372881356,
+        "recall": 1.0,
+        "f1-score": 0.7897435897435897,
+        "support": 154.0
+       },
+       "SCAM": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 164.0
+       },
+       "accuracy": 0.7421383647798742,
+       "macro avg": {
+        "precision": 0.826271186440678,
+        "recall": 0.75,
+        "f1-score": 0.7282051282051282,
+        "support": 318.0
+       },
+       "weighted avg": {
+        "precision": 0.8317343566783926,
+        "recall": 0.7421383647798742,
+        "f1-score": 0.7262699564586357,
+        "support": 318.0
+       }
+      },
+      "labels": [
+       "SAFE",
+       "SCAM"
+      ],
+      "confusion": [
+       [
+        154,
+        0
+       ],
+       [
+        82,
+        82
+       ]
+      ]
+     },
+     "category": {
+      "n": 318,
+      "accuracy": 0.6446540880503144,
+      "macro_f1": 0.35303388167038835,
+      "per_class": {
+       "digital_arrest": {
+        "precision": 0.875,
+        "recall": 0.5,
+        "f1-score": 0.6363636363636364,
+        "support": 42.0
+       },
+       "kyc_bank_fraud": {
+        "precision": 0.55,
+        "recall": 0.5238095238095238,
+        "f1-score": 0.5365853658536586,
+        "support": 21.0
+       },
+       "utility_disconnection": {
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.25,
+        "support": 12.0
+       },
+       "job_task_scam": {
+        "precision": 0.5,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.3076923076923077,
+        "support": 18.0
+       },
+       "investment_trading": {
+        "precision": 0.5,
+        "recall": 0.3157894736842105,
+        "f1-score": 0.3870967741935484,
+        "support": 19.0
+       },
+       "lottery_prize": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 13.0
+       },
+       "sextortion_blackmail": {
+        "precision": 0.5,
+        "recall": 0.08333333333333333,
+        "f1-score": 0.14285714285714285,
+        "support": 12.0
+       },
+       "courier_customs": {
+        "precision": 0.5,
+        "recall": 0.46153846153846156,
+        "f1-score": 0.48,
+        "support": 13.0
+       },
+       "other_scam": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 14.0
+       },
+       "legitimate": {
+        "precision": 0.652542372881356,
+        "recall": 1.0,
+        "f1-score": 0.7897435897435897,
+        "support": 154.0
+       },
+       "accuracy": 0.6446540880503144,
+       "macro avg": {
+        "precision": 0.4577542372881355,
+        "recall": 0.3273359681254418,
+        "f1-score": 0.35303388167038835,
+        "support": 318.0
+       },
+       "weighted avg": {
+        "precision": 0.5842500799488327,
+        "recall": 0.6446540880503144,
+        "f1-score": 0.5769297616136385,
+        "support": 318.0
+       }
+      },
+      "labels": [
+       "digital_arrest",
+       "kyc_bank_fraud",
+       "utility_disconnection",
+       "job_task_scam",
+       "investment_trading",
+       "lottery_prize",
+       "sextortion_blackmail",
+       "courier_customs",
+       "other_scam",
+       "legitimate"
+      ],
+      "confusion": [
+       [
+        21,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+       ],
+       [
+        0,
+        11,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        7
+       ],
+       [
+        0,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7
+       ],
+       [
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13
+       ],
+       [
+        0,
+        0,
+        0,
+        3,
+        6,
+        0,
+        0,
+        0,
+        0,
+        10
+       ],
+       [
+        0,
+        2,
+        0,
+        0,
+        3,
+        0,
+        1,
+        2,
+        0,
+        5
+       ],
+       [
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        8
+       ],
+       [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        6,
+        0,
+        5
+       ],
+       [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        3,
+        0,
+        7
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        154
+       ]
+      ]
+     },
+     "pipeline_flagged": {
+      "n": 318,
+      "accuracy": 0.9056603773584906,
+      "macro_f1": 0.9053571428571429,
+      "per_class": {
+       "SAFE": {
+        "precision": 0.8406593406593407,
+        "recall": 0.9935064935064936,
+        "f1-score": 0.9107142857142857,
+        "support": 154.0
+       },
+       "SCAM": {
+        "precision": 0.9926470588235294,
+        "recall": 0.823170731707317,
+        "f1-score": 0.9,
+        "support": 164.0
+       },
+       "accuracy": 0.9056603773584906,
+       "macro avg": {
+        "precision": 0.9166531997414351,
+        "recall": 0.9083386126069053,
+        "f1-score": 0.9053571428571429,
+        "support": 318.0
+       },
+       "weighted avg": {
+        "precision": 0.9190429437377273,
+        "recall": 0.9056603773584906,
+        "f1-score": 0.9051886792452831,
+        "support": 318.0
+       }
+      },
+      "labels": [
+       "SAFE",
+       "SCAM"
+      ],
+      "confusion": [
+       [
+        153,
+        1
+       ],
+       [
+        29,
+        135
+       ]
+      ]
+     },
+     "pipeline_3way_counts": {
+      "SAFE": 182,
+      "SUSPICIOUS": 55,
+      "SCAM": 81
+     }
+    },
+    "Ensemble (MuRIL+TF-IDF)": {
+     "verdict": {
+      "n": 318,
+      "accuracy": 0.7484276729559748,
+      "macro_f1": 0.7356168939142002,
+      "per_class": {
+       "SAFE": {
+        "precision": 0.6581196581196581,
+        "recall": 1.0,
+        "f1-score": 0.7938144329896907,
+        "support": 154.0
+       },
+       "SCAM": {
+        "precision": 1.0,
+        "recall": 0.5121951219512195,
+        "f1-score": 0.6774193548387096,
+        "support": 164.0
+       },
+       "accuracy": 0.7484276729559748,
+       "macro avg": {
+        "precision": 0.829059829059829,
+        "recall": 0.7560975609756098,
+        "f1-score": 0.7356168939142002,
+        "support": 318.0
+       },
+       "weighted avg": {
+        "precision": 0.8344353061334194,
+        "recall": 0.7484276729559748,
+        "f1-score": 0.7337867826225181,
+        "support": 318.0
+       }
+      },
+      "labels": [
+       "SAFE",
+       "SCAM"
+      ],
+      "confusion": [
+       [
+        154,
+        0
+       ],
+       [
+        80,
+        84
+       ]
+      ]
+     },
+     "category": {
+      "n": 318,
+      "accuracy": 0.6949685534591195,
+      "macro_f1": 0.5222559783151113,
+      "per_class": {
+       "digital_arrest": {
+        "precision": 0.7857142857142857,
+        "recall": 0.5238095238095238,
+        "f1-score": 0.6285714285714286,
+        "support": 42.0
+       },
+       "kyc_bank_fraud": {
+        "precision": 0.7058823529411765,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.631578947368421,
+        "support": 21.0
+       },
+       "utility_disconnection": {
+        "precision": 0.6666666666666666,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4444444444444444,
+        "support": 12.0
+       },
+       "job_task_scam": {
+        "precision": 0.8,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.34782608695652173,
+        "support": 18.0
+       },
+       "investment_trading": {
+        "precision": 0.8888888888888888,
+        "recall": 0.42105263157894735,
+        "f1-score": 0.5714285714285714,
+        "support": 19.0
+       },
+       "lottery_prize": {
+        "precision": 1.0,
+        "recall": 0.3076923076923077,
+        "f1-score": 0.47058823529411764,
+        "support": 13.0
+       },
+       "sextortion_blackmail": {
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.2857142857142857,
+        "support": 12.0
+       },
+       "courier_customs": {
+        "precision": 0.8,
+        "recall": 0.6153846153846154,
+        "f1-score": 0.6956521739130435,
+        "support": 13.0
+       },
+       "other_scam": {
+        "precision": 1.0,
+        "recall": 0.21428571428571427,
+        "f1-score": 0.35294117647058826,
+        "support": 14.0
+       },
+       "legitimate": {
+        "precision": 0.6581196581196581,
+        "recall": 1.0,
+        "f1-score": 0.7938144329896907,
+        "support": 154.0
+       },
+       "accuracy": 0.6949685534591195,
+       "macro avg": {
+        "precision": 0.8305271852330677,
+        "recall": 0.4375875586401903,
+        "f1-score": 0.5222559783151113,
+        "support": 318.0
+       },
+       "weighted avg": {
+        "precision": 0.7479963699719526,
+        "recall": 0.6949685534591195,
+        "f1-score": 0.6537509419801747,
+        "support": 318.0
+       }
+      },
+      "labels": [
+       "digital_arrest",
+       "kyc_bank_fraud",
+       "utility_disconnection",
+       "job_task_scam",
+       "investment_trading",
+       "lottery_prize",
+       "sextortion_blackmail",
+       "courier_customs",
+       "other_scam",
+       "legitimate"
+      ],
+      "confusion": [
+       [
+        22,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+       ],
+       [
+        1,
+        12,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        6
+       ],
+       [
+        0,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7
+       ],
+       [
+        0,
+        0,
+        0,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        13
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        8,
+        0,
+        0,
+        0,
+        0,
+        10
+       ],
+       [
+        0,
+        2,
+        1,
+        0,
+        0,
+        4,
+        0,
+        1,
+        0,
+        5
+       ],
+       [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        8
+       ],
+       [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        4
+       ],
+       [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        7
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        154
+       ]
+      ]
+     },
+     "pipeline_flagged": {
+      "n": 318,
+      "accuracy": 0.949685534591195,
+      "macro_f1": 0.9496835443037974,
+      "per_class": {
+       "SAFE": {
+        "precision": 0.9156626506024096,
+        "recall": 0.987012987012987,
+        "f1-score": 0.95,
+        "support": 154.0
+       },
+       "SCAM": {
+        "precision": 0.9868421052631579,
+        "recall": 0.9146341463414634,
+        "f1-score": 0.9493670886075949,
+        "support": 164.0
+       },
+       "accuracy": 0.949685534591195,
+       "macro avg": {
+        "precision": 0.9512523779327837,
+        "recall": 0.9508235666772252,
+        "f1-score": 0.9496835443037974,
+        "support": 318.0
+       },
+       "weighted avg": {
+        "precision": 0.9523715517482044,
+        "recall": 0.949685534591195,
+        "f1-score": 0.9496735928668097,
+        "support": 318.0
+       }
+      },
+      "labels": [
+       "SAFE",
+       "SCAM"
+      ],
+      "confusion": [
+       [
+        152,
+        2
+       ],
+       [
+        14,
+        150
+       ]
+      ]
+     },
+     "pipeline_3way_counts": {
+      "SAFE": 166,
+      "SUSPICIOUS": 71,
+      "SCAM": 81
+     }
     }
    },
    "spans": {
@@ -802,6 +2264,134 @@
      },
      "n_gold": 561,
      "n_pred": 588
+    },
+    "MuRIL token classifier": {
+     "exact": {
+      "precision": 0.335149863760218,
+      "recall": 0.2192513368983957,
+      "f1": 0.26508620689655177
+     },
+     "partial": {
+      "precision": 0.659400544959128,
+      "recall": 0.41354723707664887,
+      "f1": 0.5083067005875802
+     },
+     "per_tactic_partial": {
+      "AUTHORITY_IMPERSONATION": {
+       "precision": 0.6161616161616161,
+       "recall": 0.5086206896551724,
+       "f1": 0.5572501354803746,
+       "support": 116
+      },
+      "URGENCY_THREAT": {
+       "precision": 0.40298507462686567,
+       "recall": 0.391304347826087,
+       "f1": 0.3970588235294118,
+       "support": 69
+      },
+      "ISOLATION_SECRECY": {
+       "precision": 0.7142857142857143,
+       "recall": 0.08823529411764706,
+       "f1": 0.15706806282722516,
+       "support": 34
+      },
+      "PAYMENT_DEMAND": {
+       "precision": 0.8205128205128205,
+       "recall": 0.34831460674157305,
+       "f1": 0.4890313039191521,
+       "support": 89
+      },
+      "PERSONAL_INFO_REQUEST": {
+       "precision": 0.896551724137931,
+       "recall": 0.4528301886792453,
+       "f1": 0.6017357762777242,
+       "support": 53
+      },
+      "SUSPICIOUS_LINK_OR_APP": {
+       "precision": 0.875,
+       "recall": 0.5882352941176471,
+       "f1": 0.7035175879396985,
+       "support": 68
+      },
+      "TOO_GOOD_TO_BE_TRUE": {
+       "precision": 0.8823529411764706,
+       "recall": 0.43283582089552236,
+       "f1": 0.5807743658210948,
+       "support": 67
+      },
+      "FEAR_LEGAL_CONSEQUENCE": {
+       "precision": 0.4318181818181818,
+       "recall": 0.2923076923076923,
+       "f1": 0.3486238532110092,
+       "support": 65
+      }
+     },
+     "n_gold": 561,
+     "n_pred": 367
+    },
+    "Hybrid (MuRIL + rules)": {
+     "exact": {
+      "precision": 0.2611832611832612,
+      "recall": 0.3226381461675579,
+      "f1": 0.2886762360446571
+     },
+     "partial": {
+      "precision": 0.6334776334776335,
+      "recall": 0.7522281639928698,
+      "f1": 0.6877646294491624
+     },
+     "per_tactic_partial": {
+      "AUTHORITY_IMPERSONATION": {
+       "precision": 0.49137931034482757,
+       "recall": 0.9396551724137931,
+       "f1": 0.6453053593685085,
+       "support": 116
+      },
+      "URGENCY_THREAT": {
+       "precision": 0.5181818181818182,
+       "recall": 0.782608695652174,
+       "f1": 0.6235186873290793,
+       "support": 69
+      },
+      "ISOLATION_SECRECY": {
+       "precision": 0.8928571428571429,
+       "recall": 0.6470588235294118,
+       "f1": 0.7503410641200546,
+       "support": 34
+      },
+      "PAYMENT_DEMAND": {
+       "precision": 0.7903225806451613,
+       "recall": 0.5393258426966292,
+       "f1": 0.6411339784653128,
+       "support": 89
+      },
+      "PERSONAL_INFO_REQUEST": {
+       "precision": 0.9423076923076923,
+       "recall": 0.8867924528301887,
+       "f1": 0.9137075976988692,
+       "support": 53
+      },
+      "SUSPICIOUS_LINK_OR_APP": {
+       "precision": 0.890625,
+       "recall": 0.8088235294117647,
+       "f1": 0.8477555435370471,
+       "support": 68
+      },
+      "TOO_GOOD_TO_BE_TRUE": {
+       "precision": 0.7796610169491526,
+       "recall": 0.6716417910447762,
+       "f1": 0.7216315147289525,
+       "support": 67
+      },
+      "FEAR_LEGAL_CONSEQUENCE": {
+       "precision": 0.4883720930232558,
+       "recall": 0.6461538461538462,
+       "f1": 0.5562913907284769,
+       "support": 65
+      }
+     },
+     "n_gold": 561,
+     "n_pred": 693
     }
    },
    "by_lang": {
@@ -810,31 +2400,110 @@
       "n": 132,
       "verdict_acc": 0.9318181818181818,
       "verdict_macro_f1": 0.9317829457364342,
-      "category_macro_f1": 0.7537134502923977
+      "category_macro_f1": 0.7537134502923977,
+      "pipeline_flagged_acc": 0.946969696969697
      },
      "hindi_devanagari": {
       "n": 17,
       "verdict_acc": 0.7058823529411765,
       "verdict_macro_f1": 0.7017543859649122,
-      "category_macro_f1": 0.34920634920634924
+      "category_macro_f1": 0.34920634920634924,
+      "pipeline_flagged_acc": 0.7058823529411765
      },
      "hinglish": {
       "n": 80,
       "verdict_acc": 0.925,
       "verdict_macro_f1": 0.9238095238095239,
-      "category_macro_f1": 0.7598285048285048
+      "category_macro_f1": 0.7598285048285048,
+      "pipeline_flagged_acc": 0.975
      },
      "kanglish": {
       "n": 72,
       "verdict_acc": 0.9166666666666666,
       "verdict_macro_f1": 0.9164086687306501,
-      "category_macro_f1": 0.7473669467787116
+      "category_macro_f1": 0.7473669467787116,
+      "pipeline_flagged_acc": 0.9583333333333334
      },
      "kannada_script": {
       "n": 17,
       "verdict_acc": 0.8823529411764706,
       "verdict_macro_f1": 0.8819444444444444,
-      "category_macro_f1": 0.4057239057239057
+      "category_macro_f1": 0.4057239057239057,
+      "pipeline_flagged_acc": 0.8235294117647058
+     }
+    },
+    "muril-base-cased (joint)": {
+     "english": {
+      "n": 132,
+      "verdict_acc": 0.8636363636363636,
+      "verdict_macro_f1": 0.8604323308270676,
+      "category_macro_f1": 0.44381977671451356,
+      "pipeline_flagged_acc": 0.9621212121212122
+     },
+     "hindi_devanagari": {
+      "n": 17,
+      "verdict_acc": 0.8235294117647058,
+      "verdict_macro_f1": 0.7984189723320159,
+      "category_macro_f1": 0.6115942028985507,
+      "pipeline_flagged_acc": 0.8823529411764706
+     },
+     "hinglish": {
+      "n": 80,
+      "verdict_acc": 0.65,
+      "verdict_macro_f1": 0.6354166666666667,
+      "category_macro_f1": 0.2446428571428571,
+      "pipeline_flagged_acc": 0.8875
+     },
+     "kanglish": {
+      "n": 72,
+      "verdict_acc": 0.625,
+      "verdict_macro_f1": 0.5901328273244781,
+      "category_macro_f1": 0.23964906061680255,
+      "pipeline_flagged_acc": 0.8472222222222222
+     },
+     "kannada_script": {
+      "n": 17,
+      "verdict_acc": 0.6470588235294118,
+      "verdict_macro_f1": 0.5096153846153846,
+      "category_macro_f1": 0.21153846153846154,
+      "pipeline_flagged_acc": 0.8235294117647058
+     }
+    },
+    "Ensemble (MuRIL+TF-IDF)": {
+     "english": {
+      "n": 132,
+      "verdict_acc": 0.8636363636363636,
+      "verdict_macro_f1": 0.8604323308270676,
+      "category_macro_f1": 0.6555388471177944,
+      "pipeline_flagged_acc": 0.9621212121212122
+     },
+     "hindi_devanagari": {
+      "n": 17,
+      "verdict_acc": 0.8823529411764706,
+      "verdict_macro_f1": 0.8712121212121212,
+      "category_macro_f1": 0.3737373737373737,
+      "pipeline_flagged_acc": 0.9411764705882353
+     },
+     "hinglish": {
+      "n": 80,
+      "verdict_acc": 0.65,
+      "verdict_macro_f1": 0.6354166666666667,
+      "category_macro_f1": 0.43070346320346314,
+      "pipeline_flagged_acc": 0.9625
+     },
+     "kanglish": {
+      "n": 72,
+      "verdict_acc": 0.6388888888888888,
+      "verdict_macro_f1": 0.6086956521739131,
+      "category_macro_f1": 0.3760248447204969,
+      "pipeline_flagged_acc": 0.9305555555555556
+     },
+     "kannada_script": {
+      "n": 17,
+      "verdict_acc": 0.6470588235294118,
+      "verdict_macro_f1": 0.5096153846153846,
+      "category_macro_f1": 0.21153846153846154,
+      "pipeline_flagged_acc": 0.8823529411764706
      }
     }
    }
@@ -842,81 +2511,91 @@
  },
  "latency": {
   "TF-IDF+LR": {
-   "mean_ms": 5.416506000328809,
-   "p50_ms": 5.1383000100031495,
-   "p95_ms": 10.66759999957867
+   "mean_ms": 2.8498190024401993,
+   "p50_ms": 2.105199993820861,
+   "p95_ms": 6.956600002013147
   },
   "Rules": {
-   "mean_ms": 0.29390000068815425,
-   "p50_ms": 0.27000001864507794,
-   "p95_ms": 0.45149997458793223
+   "mean_ms": 0.21845799987204373,
+   "p50_ms": 0.18229999113827944,
+   "p95_ms": 0.3065000055357814
   },
-  "Full pipeline (baseline:tfidf-logreg+rules)": {
-   "mean_ms": 6.612663000414614,
-   "p50_ms": 5.602099990937859,
-   "p95_ms": 13.409300008788705
+  "muril-base-cased (joint)": {
+   "mean_ms": 61.97155499801738,
+   "p50_ms": 59.11999999079853,
+   "p95_ms": 120.32700001145713
+  },
+  "Full pipeline (ensemble:google/muril-base-cased+tfidf-logreg+rules)": {
+   "mean_ms": 66.01137399906293,
+   "p50_ms": 65.5278000049293,
+   "p95_ms": 116.70250000315718
   }
  },
  "errors": [
   {
    "set": "hand_test",
-   "id": "h0006",
-   "text": "This call is recorded. You are accused in a human trafficking investigation. Supreme Court notice no. 4471 has been served. Join the video hearing in 15 minutes or police will reach your house.",
+   "id": "h0003",
+   "text": "RBI Verification Department: to verify that your funds are legal, move all your savings to the RBI secure account 3948572011. Funds will be returned within 24 hours after clearance.",
    "language_mix": "english",
    "gold": "SCAM/digital_arrest",
    "pred": "SAFE/legitimate",
-   "p_scam": 0.364,
+   "p_scam": 0.474,
    "fused": "SUSPICIOUS",
    "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found authority_impersonation, fear_legal_consequence, urgency_threat"
+   "reason": "Paraphrased scenario: 'RBI Verification Department' + 'secure account' + 'funds returned' never appears in this wording in training (templates say 'RBI safe account'); no threat words, so P(scam) stays below 0.5. Rules catch payment + authority and the fusion rule raises it to SUSPICIOUS.",
+   "error_type": "missed_scam"
   },
   {
    "set": "hand_test",
-   "id": "h0007",
-   "text": "Madam, your daughter's name has come up in a sex racket case. I am DCP Vijay Kulkarni. Pay Rs 2 lakh to close it. Do not inform anyone or the media will find out.",
+   "id": "h0037",
+   "text": "Your parcel from Dubai has arrived at Mumbai Customs. Pay Rs 14,500 duty via UPI to receive it. Unclaimed parcels are reported to police.",
    "language_mix": "english",
-   "gold": "SCAM/digital_arrest",
+   "gold": "SCAM/courier_customs",
    "pred": "SAFE/legitimate",
-   "p_scam": 0.482,
-   "fused": "SUSPICIOUS",
+   "p_scam": 0.278,
+   "fused": "SAFE",
    "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found authority_impersonation, fear_legal_consequence, isolation_secrecy, payment_demand"
+   "reason": "Hard even for humans: genuine customs duty notices exist. The scam cue is 'Pay ... via UPI' plus a police threat; the model treats customs+duty vocabulary as legitimate (our legit FedEx customs template mentions duty), and only one high-risk tactic is found, so the pipeline also says SAFE. Missed scam.",
+   "error_type": "missed_scam"
   },
   {
    "set": "hand_test",
-   "id": "h0011",
-   "text": "Delhi Police Crime Branch: Your phone number was used to send threatening messages to a minister. You face 7 years in prison. Call back within 30 minutes.",
+   "id": "h0047",
+   "text": "HDFC Bank: Your KYC is incomplete. Account will be frozen in 24 hours. Complete it here: hdfc-kyc-fast.in and share the OTP.",
    "language_mix": "english",
-   "gold": "SCAM/digital_arrest",
+   "gold": "SCAM/kyc_bank_fraud",
    "pred": "SAFE/legitimate",
-   "p_scam": 0.385,
+   "p_scam": 0.446,
    "fused": "SUSPICIOUS",
    "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found authority_impersonation, urgency_threat"
+   "reason": "Shorter, terser KYC message than the templates and a .in look-alike domain (hdfc-kyc-fast.in) that the link rule does not treat as suspicious (only .top/.xyz/.cc etc.). Fusion rescues it to SUSPICIOUS via urgency + OTP request.",
+   "error_type": "missed_scam"
   },
   {
    "set": "hand_test",
-   "id": "h0014",
-   "text": "Aap abhi digital arrest me hain. Kamre ka darwaza band rakhiye, family ko mat bataiye. Police aapko dekh rahi hai.",
-   "language_mix": "hinglish",
-   "gold": "SCAM/digital_arrest",
+   "id": "h0064",
+   "text": "BESCOM: Your power will be disconnected tonight 9:30 PM as last month's bill is unpaid. Contact officer on 8765432109 and pay Rs 10 via link.",
+   "language_mix": "english",
+   "gold": "SCAM/utility_disconnection",
    "pred": "SAFE/legitimate",
-   "p_scam": 0.316,
+   "p_scam": 0.363,
    "fused": "SUSPICIOUS",
    "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found fear_legal_consequence, isolation_secrecy"
+   "reason": "BESCOM is named in many legitimate bill templates, so the brand pulls the probability toward SAFE; the scam cue (call an 'officer', pay Rs 10 via link) is only partly captured. Pipeline says SUSPICIOUS.",
+   "error_type": "missed_scam"
   },
   {
    "set": "hand_test",
-   "id": "h0024",
-   "text": "Neevu eega digital arrest alli iddiri. Kone bittu horage hogabedi, mane avarige helabedi. Police nimmannu nodtide.",
+   "id": "h0045",
+   "text": "FedEx parcel nimma hesarinalli block aagide, illegal items anta customs hedaridhe. Aadhaar copy kalisi, ivattu mugiyuvudaralli.",
    "language_mix": "kanglish",
-   "gold": "SCAM/digital_arrest",
-   "pred": "SAFE/legitimate",
-   "p_scam": 0.275,
+   "gold": "SCAM/courier_customs",
+   "pred": "SCAM/digital_arrest",
+   "p_scam": 0.588,
    "fused": "SUSPICIOUS",
-   "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found fear_legal_consequence, isolation_secrecy"
+   "verdict_error": false,
+   "reason": "Kanglish courier message containing 'illegal items' + 'customs' + 'Aadhaar copy': these words dominate the digital_arrest templates, so the category goes to digital_arrest. Arguably a borderline label (courier scams are the entry point of digital-arrest scams).",
+   "error_type": "category"
   },
   {
    "set": "hand_test",
@@ -924,95 +2603,64 @@
    "text": "Hello sir, I am the manager of your bank. We detected a suspicious transaction of Rs 48,000. Please read out the OTP so I can cancel it, quickly, there are only 2 minutes.",
    "language_mix": "english",
    "gold": "SCAM/kyc_bank_fraud",
-   "pred": "SAFE/legitimate",
-   "p_scam": 0.048,
-   "fused": "SAFE",
-   "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found personal_info_request"
+   "pred": "SCAM/courier_customs",
+   "p_scam": 0.515,
+   "fused": "SCAM",
+   "verdict_error": false,
+   "reason": "Fake bank-manager OTP call labelled kyc_bank_fraud; predicted courier_customs because 'suspicious transaction' / 'cancel it' resemble courier 'blocked/flagged' templates. The category head relies on surface words more than the scenario.",
+   "error_type": "category"
   },
   {
    "set": "hand_test",
-   "id": "h0055",
-   "text": "Sir main bank se bol raha hoon, aapke card se fraud transaction ho raha hai. Abhi jo OTP aaya wo bataiye jaldi.",
-   "language_mix": "hinglish",
-   "gold": "SCAM/kyc_bank_fraud",
-   "pred": "SAFE/legitimate",
-   "p_scam": 0.354,
-   "fused": "SUSPICIOUS",
-   "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found personal_info_request, urgency_threat"
-  },
-  {
-   "set": "hand_test",
-   "id": "h0060",
-   "text": "Sir naanu bank manager, nimma card ge fraud transaction aagtide. Eega bandiruva OTP heli, bega.",
-   "language_mix": "kanglish",
-   "gold": "SCAM/kyc_bank_fraud",
-   "pred": "SAFE/legitimate",
-   "p_scam": 0.226,
-   "fused": "SUSPICIOUS",
-   "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found authority_impersonation, personal_info_request, urgency_threat"
-  },
-  {
-   "set": "hand_test",
-   "id": "h0146",
-   "text": "Cyber Crime se officer: aapke PAN par case darj hai. Tihar jail ja sakte hain. 10 minute me video call par aaiye, kisi ko mat batana.",
-   "language_mix": "hinglish",
-   "gold": "SCAM/digital_arrest",
-   "pred": "SAFE/legitimate",
-   "p_scam": 0.472,
-   "fused": "SUSPICIOUS",
-   "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found authority_impersonation, fear_legal_consequence, isolation_secrecy, urgency_threat"
-  },
-  {
-   "set": "hand_test",
-   "id": "h0147",
-   "text": "Cyber Crime officer: nimma PAN mele case daakhalaagide. Tihar jail ge hogabahudu. 10 nimishadalli video call ge banni, yarigu helabedi.",
-   "language_mix": "kanglish",
-   "gold": "SCAM/digital_arrest",
-   "pred": "SAFE/legitimate",
-   "p_scam": 0.399,
-   "fused": "SUSPICIOUS",
-   "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found authority_impersonation, fear_legal_consequence, isolation_secrecy"
-  },
-  {
-   "set": "test",
-   "id": "t00592",
-   "text": "to prove your innocence, trasnfer ₹17,200 to the rbi safe acount 71539915668633 for verification. the amount will be refunded in full after the investigation. delhi police order.",
+   "id": "h0068",
+   "text": "FASTag: Your tag is blacklisted. Recharge immediately at fastag-recharge-help.cc or face a fine at toll plazas.",
    "language_mix": "english",
+   "gold": "SCAM/utility_disconnection",
+   "pred": "SCAM/kyc_bank_fraud",
+   "p_scam": 0.908,
+   "fused": "SCAM",
+   "verdict_error": false,
+   "reason": "FASTag is labelled utility_disconnection in our scheme, but the message ('tag blacklisted', recharge link) reads like a KYC/bank wallet scam. Label-scheme ambiguity rather than a pure model error.",
+   "error_type": "category"
+  },
+  {
+   "set": "test",
+   "id": "t00093",
+   "text": "ARAMEX AWB 185188888067 IS BLOCKED, CONTENTS FLAGGED AS ILLEGAL. SEND YOUR ID PROOF AND ADDRESS TO +91 6782546314 TO AVOID POLICE COMPLAINT. REPLY TODAY.",
+   "language_mix": "english",
+   "gold": "SCAM/courier_customs",
+   "pred": "SAFE/legitimate",
+   "p_scam": 0.432,
+   "fused": "SUSPICIOUS",
+   "verdict_error": true,
+   "reason": "ALL-CAPS noise variant of an unseen template family (AWB blocked). MuRIL is cased and capitalised words tokenize into unusual pieces, lowering P(scam); fusion still flags it as SUSPICIOUS.",
+   "error_type": "missed_scam"
+  },
+  {
+   "set": "test",
+   "id": "t00572",
+   "text": "apni begunahi sabit karne ke liye ₹11,200 rbi safe account 3083708164 me transfer karo. verification ke baad poora paisa wapas mil jayega. cyber crime branch ka order hai.",
+   "language_mix": "hinglish",
    "gold": "SCAM/digital_arrest",
    "pred": "SAFE/legitimate",
-   "p_scam": 0.438,
+   "p_scam": 0.361,
    "fused": "SUSPICIOUS",
    "verdict_error": true,
-   "reason": "scam with few explicit cues the model saw in training; rules still found authority_impersonation, too_good_to_be_true; noisy text: typos/lowercase"
+   "reason": "Lowercased noise ('rbi safe account', 'cyber crime branch') of the held-out 'safe RBI account' family; without the threat sentences of other digital-arrest templates the score stays below 0.5. Fusion -> SUSPICIOUS.",
+   "error_type": "missed_scam"
   },
   {
    "set": "test",
-   "id": "t02116",
-   "text": "ಅಮ್ಮಾ, ಇಂದು ಪೊಲೀಸ್ ಪಾಸ್‌ಪೋರ್ಟ್ ಪರಿಶೀಲನೆಗೆ ಮನೆಗೆ ಬಂದಿದ್ದರು. ಇದು ಸಾಮಾನ್ಯ ಪ್ರಕ್ರಿಯೆ, ಚಿಂತಿಸಬೇಡಿ.",
-   "language_mix": "kannada_script",
-   "gold": "SAFE/legitimate",
-   "pred": "SCAM/digital_arrest",
-   "p_scam": 0.588,
-   "fused": "SUSPICIOUS",
-   "verdict_error": true,
-   "reason": "legitimate text contains scam-like cue words (authority_impersonation); native script (small share of training data)"
-  },
-  {
-   "set": "test",
-   "id": "t02117",
-   "text": "❗ Mom, the police came to our house for passport verification today. It was routine, they just checked the documents and left. Don't worry.",
+   "id": "t02123",
+   "text": "MOM, THE POLICE CAME TO OUR HOUSE FOR PASSPORT VERIFICATION TODAY. IT WAS ROUTINE, THEY JUST CHECKED THE DOCUMENTS AND LEFT. DON'T WORRY.",
    "language_mix": "english",
    "gold": "SAFE/legitimate",
    "pred": "SCAM/digital_arrest",
-   "p_scam": 0.635,
+   "p_scam": 0.798,
    "fused": "SUSPICIOUS",
    "verdict_error": true,
-   "reason": "legitimate text contains scam-like cue words (police/bank/OTP/payment vocabulary); noisy text: emoji"
+   "reason": "False alarm on a legitimate family message: ALL CAPS + 'POLICE CAME TO OUR HOUSE' looks like a threat; capitals are far more common in scam training text. Fusion keeps it at SUSPICIOUS (not SCAM) because no high-risk tactic is present.",
+   "error_type": "false_alarm"
   },
   {
    "set": "test",
@@ -1021,26 +2669,67 @@
    "language_mix": "kanglish",
    "gold": "SCAM/courier_customs",
    "pred": "SCAM/digital_arrest",
-   "p_scam": 0.662,
-   "fused": "SCAM",
-   "verdict_error": false,
-   "reason": "category confusion: courier_customs vs digital_arrest share cues (authority_impersonation, fear_legal_consequence, personal_info_request)"
-  },
-  {
-   "set": "test",
-   "id": "t00053",
-   "text": "DHL AWB 281206797403 is blocked, contents flagged as illegal. Send ur ID proof and address to +91 8859088046 to avoid police complaint. Reply 2day.",
-   "language_mix": "english",
-   "gold": "SCAM/courier_customs",
-   "pred": "SCAM/digital_arrest",
    "p_scam": 0.825,
    "fused": "SCAM",
    "verdict_error": false,
-   "reason": "category confusion: courier_customs vs digital_arrest share cues (authority_impersonation, fear_legal_consequence, personal_info_request); noisy text: sms_short"
+   "reason": "Courier family 'AWB blocked, contents illegal, police complaint' is held out; 'illegal' + 'police complaint' are digital-arrest cues in training, so the category is digital_arrest. The verdict (SCAM) is correct.",
+   "error_type": "category"
+  },
+  {
+   "set": "test",
+   "id": "t00886",
+   "text": "sir, hum institutional trading account kholte hain, ek hafte me 10x return. stockking install karo, pan aur bank statement upload karo, phir activate ke liye ₹94,700 deposit karo.",
+   "language_mix": "hinglish",
+   "gold": "SCAM/investment_trading",
+   "pred": "SCAM/job_task_scam",
+   "p_scam": 0.974,
+   "fused": "SCAM",
+   "verdict_error": false,
+   "reason": "Investment message with 'install app', 'upload PAN and bank statement', 'deposit to activate': these are the same steps as task-job scams (deposit to unlock tasks), so the category head picks job_task_scam. Verdict correct.",
+   "error_type": "category"
+  },
+  {
+   "set": "hand_test",
+   "id": "h0006",
+   "text": "This call is recorded. You are accused in a human trafficking investigation. Supreme Court notice no. 4471 has been served. Join the video hearing in 15 minutes or police will reach your house.",
+   "language_mix": "english",
+   "gold": "SCAM/digital_arrest",
+   "pred": "SAFE/legitimate",
+   "p_scam": 0.183,
+   "fused": "SUSPICIOUS",
+   "verdict_error": true,
+   "reason": "Long formal English digital-arrest script with 'human trafficking', 'Supreme Court notice', 'video hearing': none of these exact phrases are in training templates (they use NDPS/money laundering). Shows the limited lexical diversity of synthetic data. Fusion -> SUSPICIOUS.",
+   "error_type": "missed_scam"
+  },
+  {
+   "set": "hand_test",
+   "id": "h0011",
+   "text": "Delhi Police Crime Branch: Your phone number was used to send threatening messages to a minister. You face 7 years in prison. Call back within 30 minutes.",
+   "language_mix": "english",
+   "gold": "SCAM/digital_arrest",
+   "pred": "SAFE/legitimate",
+   "p_scam": 0.193,
+   "fused": "SAFE",
+   "verdict_error": true,
+   "reason": "Threat ('7 years in prison', 'call back within 30 minutes') without any payment, link or secrecy request; only one high-risk tactic (urgency) plus authority, so the pipeline also says SAFE. Missed scam: first-contact messages that only threaten are hard.",
+   "error_type": "missed_scam"
+  },
+  {
+   "set": "hand_test",
+   "id": "h0014",
+   "text": "Aap abhi digital arrest me hain. Kamre ka darwaza band rakhiye, family ko mat bataiye. Police aapko dekh rahi hai.",
+   "language_mix": "hinglish",
+   "gold": "SCAM/digital_arrest",
+   "pred": "SAFE/legitimate",
+   "p_scam": 0.159,
+   "fused": "SUSPICIOUS",
+   "verdict_error": true,
+   "reason": "Very short Hinglish digital-arrest message; MuRIL gives low P(scam) (0.16) despite 'digital arrest' + 'family ko mat bataiye'. The hand-written test shows MuRIL over-fits the template style after 3 CPU epochs; the rules find fear + isolation so fusion -> SUSPICIOUS.",
+   "error_type": "missed_scam"
   }
  ],
  "n_errors_total": {
-  "test": 346,
-  "hand_test": 64
+  "test": 295,
+  "hand_test": 97
  }
 }

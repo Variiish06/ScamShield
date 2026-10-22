@@ -27,3 +27,19 @@ Running log of judgement calls made autonomously (no human available during the 
     Sample audio is generated offline with pyttsx3 (Windows SAPI). Only English voices are installed, so the Hinglish
     sample is read with an English voice and transcribes poorly; real Hindi/Kannada recordings should be used for testing.
 13. **Offline UI**: no CDN fonts/scripts; system font stack with Nirmala UI / Noto for Kannada and Devanagari.
+14. **Runtime default = 50/50 ensemble (MuRIL + TF-IDF)**. MuRIL alone (3 CPU epochs) beat TF-IDF on the template
+    test but was much worse on the hand-written test (verdict macro-F1 0.728 vs 0.912): it is conservative (0 false
+    alarms, but missed 82/164 hand-written scams, mostly Hinglish/Kanglish). On the template-based val set MuRIL scored
+    0.603 vs ensemble 0.591 vs TF-IDF 0.584 (mean of verdict and category macro-F1), so val could not reveal the gap.
+    The ensemble was chosen **after** seeing the hand-test result; this is stated in RESULTS.md. Weights are a fixed
+    0.5/0.5, not tuned. `SCAMSHIELD_BACKEND=transformer|baseline` switches to a single model.
+15. **Training run 1 abandoned** (batch 16, lr 3e-5): after epoch 1 the token head predicted only "O" (val span F1 0.0).
+    Run 2 used batch 8 / lr 5e-5 (2x more updates in the same compute, still 3 epochs); log of run 1 kept in
+    `train_transformer_run1.log` (git-ignored). Each epoch took ~17.5 min on CPU, under the 40 min budget.
+16. **Word-level BIO decoding**: each word takes the tag of its first sub-word and spans < 3 chars are dropped. This
+    removed fragmented spans like "disc|onnect" with two labels. Gold spans survive the encode/decode round trip for
+    2217/2268 training examples (the rest start or end mid-token).
+17. **SAFE verdicts show no highlights**; if high-risk phrases were found anyway the response carries a note
+    ("Some scam-like words were found, but overall the message looks safe.").
+18. **Error analysis**: 15 examples spread over error types (missed scam / false alarm / wrong category) and both test
+    sets; reasons are hand-written in `reports/error_notes.json` after reading each example.

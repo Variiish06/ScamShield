@@ -1,7 +1,9 @@
 """End-to-end inference pipeline: classifier + tactic spans + fusion rule + bilingual explanation.
 
-Backends (chosen automatically, override with env ``SCAMSHIELD_BACKEND=baseline|transformer``):
-* ``transformer``: joint MuRIL model (verdict, category, BIO spans) + rule spans merged in (hybrid spans).
+Backends (override with env ``SCAMSHIELD_BACKEND=ensemble|transformer|baseline``; default ``auto``):
+* ``ensemble`` (auto default when both are trained): 50/50 average of MuRIL and TF-IDF probabilities;
+  spans = MuRIL BIO spans + non-overlapping rule spans.
+* ``transformer``: joint MuRIL model (verdict, category, BIO spans) + rule spans.
 * ``baseline``: TF-IDF + LogisticRegression + rule-based tactic detector (always available fallback).
 
 Fusion rule (documented in README / DECISIONS):
@@ -53,39 +55,53 @@ class ScamShield:
     """Loads available models once and analyses messages."""
 
     def __init__(self, backend: Optional[str] = None):
+        # auto = ensemble when both models exist (see DECISIONS #14); transformer = MuRIL only; baseline = TF-IDF only
         backend = backend or os.environ.get("SCAMSHIELD_BACKEND", "auto")
+        self.backend = backend
         self.baseline = None
         self.transformer = None
         bpath = ROOT / "models" / "baseline.joblib"
-        if bpath.exists():
+        if bpath.exists() and backend in ("auto", "ensemble", "baseline"):
             self.baseline = joblib.load(bpath)
         tdir = ROOT / "models" / "transformer"
-        if backend in ("auto", "transformer") and (tdir / "meta.json").exists():
+        if backend in ("auto", "ensemble", "transformer") and (tdir / "meta.json").exists():
             try:
                 from .models.joint import JointPredictor
                 self.transformer = JointPredictor(tdir)
             except Exception as e:  # never break the app because of the transformer
                 print(f"[ScamShield] transformer unavailable ({e!r}); using baseline")
+                if self.baseline is None and bpath.exists():
+                    self.baseline = joblib.load(bpath)
         if self.transformer is None and self.baseline is None:
             print("[ScamShield] no trained models found; rules-only mode (run `make train`)")
 
     @property
     def model_used(self) -> str:
+        if self.transformer is not None and self.baseline is not None:
+            return f"ensemble:{self.transformer.name}+tfidf-logreg+rules"
         if self.transformer is not None:
             return f"transformer:{self.transformer.name}+rules"
         if self.baseline is not None:
             return "baseline:tfidf-logreg+rules"
         return "rules-only"
 
+    def _baseline(self, text: str) -> Dict:
+        v, c = self.baseline["verdict"], self.baseline["category"]
+        p = float(v.predict_proba([text])[0][list(v.classes_).index("SCAM")])
+        cp = dict(zip(c.classes_, (float(x) for x in c.predict_proba([text])[0])))
+        return {"p_scam": p, "category_probs": cp, "model_spans": []}
+
     def _classify(self, text: str) -> Dict:
         if self.transformer is not None:
             r = self.transformer.predict([text])[0]
-            return {"p_scam": r["p_scam"], "category_probs": r["category_probs"], "model_spans": r["spans"]}
+            out = {"p_scam": r["p_scam"], "category_probs": r["category_probs"], "model_spans": r["spans"]}
+            if self.baseline is not None:  # fixed 50/50 probability average
+                b = self._baseline(text)
+                out["p_scam"] = (out["p_scam"] + b["p_scam"]) / 2
+                out["category_probs"] = {k: (v + b["category_probs"].get(k, 0.0)) / 2 for k, v in out["category_probs"].items()}
+            return out
         if self.baseline is not None:
-            v, c = self.baseline["verdict"], self.baseline["category"]
-            p = float(v.predict_proba([text])[0][list(v.classes_).index("SCAM")])
-            cp = dict(zip(c.classes_, (float(x) for x in c.predict_proba([text])[0])))
-            return {"p_scam": p, "category_probs": cp, "model_spans": []}
+            return self._baseline(text)
         # rules-only: crude probability from tactic count
         h = len({s.label for s in detect_tactics(text)} & HIGH_RISK)
         return {"p_scam": min(0.95, 0.2 * h), "category_probs": {c: 0.0 for c in CATEGORIES}, "model_spans": []}
@@ -110,9 +126,10 @@ class ScamShield:
         spans = merge_spans(cls["model_spans"], rule_spans)
         tactics = sorted({s[2] for s in spans})
         verdict = fuse(cls["p_scam"], tactics)
-        if verdict == "SAFE":  # naming a bank/courier in a safe message is not a manipulation tactic
-            spans = [s for s in spans if s[2] in HIGH_RISK]
-            tactics = sorted({s[2] for s in spans})
+        if verdict == "SAFE":  # do not highlight "tactics" in a message we judge safe (mixed message for users)
+            if any(s[2] in HIGH_RISK for s in spans):
+                notes.append("Some scam-like words were found, but overall the message looks safe.")
+            spans, tactics = [], []
         cp = cls["category_probs"]
         category = hierarchical_category(cp, verdict != "SAFE") if any(cp.values()) else (
             "other_scam" if verdict != "SAFE" else "legitimate")

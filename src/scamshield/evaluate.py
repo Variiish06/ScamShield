@@ -7,6 +7,7 @@ from __future__ import annotations
 import json
 import statistics
 import time
+import warnings
 from collections import defaultdict
 from pathlib import Path
 from typing import Dict, List, Optional
@@ -34,6 +35,13 @@ def baseline_preds(models, texts: List[str]) -> List[Dict]:
     pc = c.predict_proba(texts)
     return [{"p_scam": float(p), "category_probs": dict(zip(c.classes_, map(float, row))), "spans": []}
             for p, row in zip(pv, pc)]
+
+
+def ensemble_preds(pb: List[Dict], pt: List[Dict]) -> List[Dict]:
+    """Fixed 50/50 average of baseline and transformer probabilities; spans from the transformer."""
+    return [{"p_scam": (b["p_scam"] + t["p_scam"]) / 2,
+             "category_probs": {k: (t["category_probs"][k] + b["category_probs"].get(k, 0.0)) / 2 for k in CATEGORIES},
+             "spans": t["spans"]} for b, t in zip(pb, pt)]
 
 
 def to_labels(preds: List[Dict], rule_spans: List[List[list]]) -> Dict[str, list]:
@@ -111,6 +119,7 @@ def fmt(x: float) -> str:
 
 
 def main() -> None:
+    warnings.filterwarnings("ignore", category=UserWarning)
     FIG.mkdir(parents=True, exist_ok=True)
     data = {k: read_jsonl(DATA_DIR / f"{k}.jsonl") for k in TEST_SETS}
     baseline = joblib.load(ROOT / "models" / "baseline.joblib")
@@ -120,7 +129,9 @@ def main() -> None:
     if shield.transformer is not None:
         tname = f"{shield.transformer.name.split('/')[-1]} (joint)"
         systems[tname] = lambda texts: shield.transformer.predict(texts)
-    res: Dict = {"systems": list(systems), "sets": {}}
+        systems["Ensemble (MuRIL+TF-IDF)"] = lambda texts: ensemble_preds(baseline_preds(baseline, texts), shield.transformer.predict(texts))
+    primary = "Ensemble (MuRIL+TF-IDF)" if tname else "TF-IDF+LR"
+    res: Dict = {"systems": list(systems), "primary": primary, "sets": {}}
     errors_pool: List[Dict] = []
     for key, rows in data.items():
         texts = [r["text"] for r in rows]
@@ -148,12 +159,13 @@ def main() -> None:
                 gc = [gold_c[i] for i in idx]; pcc = [lab["category"][i] for i in idx]
                 bl[lang] = {"n": len(idx), "verdict_acc": cls_metrics(gv, pvv, ["SAFE", "SCAM"])["accuracy"],
                             "verdict_macro_f1": cls_metrics(gv, pvv, ["SAFE", "SCAM"])["macro_f1"],
-                            "category_macro_f1": cls_metrics(gc, pcc, CATEGORIES)["macro_f1"]}
+                            "category_macro_f1": cls_metrics(gc, pcc, CATEGORIES)["macro_f1"],
+                            "pipeline_flagged_acc": cls_metrics(gv, [lab["fused_bin"][i] for i in idx], ["SAFE", "SCAM"])["accuracy"]}
             sres["by_lang"][sname] = bl
-            safe_name = sname.split(" ")[0].replace("+", "_").replace("-", "_").lower()
+            safe_name = sname.split(" ")[0].replace("+", "_").replace("-", "_").replace("(", "").lower()
             plot_cm(sres["cls"][sname]["verdict"], f"Verdict - {sname} - {key}", FIG / f"cm_verdict_{safe_name}_{key}.png")
             plot_cm(sres["cls"][sname]["category"], f"Category - {sname} - {key}", FIG / f"cm_category_{safe_name}_{key}.png")
-            if sname == (tname or "TF-IDF+LR"):
+            if sname == primary:
                 for i, r in enumerate(rows):
                     if lab["verdict"][i] != r["verdict"] or lab["category"][i] != r["category"]:
                         errors_pool.append({"set": key, "id": r["id"], "text": r["text"], "language_mix": r["language_mix"],
@@ -175,17 +187,35 @@ def main() -> None:
     res["latency"] = lat
     # error analysis: 15 examples, verdict errors first, balanced across sets
     notes = json.loads(NOTES_FILE.read_text(encoding="utf-8")) if NOTES_FILE.exists() else {}
-    errors_pool.sort(key=lambda e: (not e["verdict_error"], e["set"] != "hand_test", e["id"]))
-    picked = [e for e in errors_pool if e["set"] == "hand_test"][:10]
-    picked += [e for e in errors_pool if e["set"] == "test" and e["verdict_error"]][:3]
-    picked += [e for e in errors_pool if e["set"] == "test" and not e["verdict_error"]][:15 - len(picked)]
+    def kind(e: Dict) -> str:
+        if not e["verdict_error"]:
+            return "category"
+        return "false_alarm" if e["gold"].startswith("SAFE") else "missed_scam"
+    errors_pool.sort(key=lambda e: e["id"])
+    quota = [("hand_test", "missed_scam", 4), ("hand_test", "false_alarm", 3), ("hand_test", "category", 3),
+             ("test", "missed_scam", 2), ("test", "false_alarm", 1), ("test", "category", 2)]
+    picked: List[Dict] = []
+    for st, k, n in quota:  # spread over error types; distinct gold categories first
+        cand = [e for e in errors_pool if e["set"] == st and kind(e) == k]
+        seen_cats, first, rest = set(), [], []
+        for e in cand:
+            (rest if e["gold"] in seen_cats else first).append(e)
+            seen_cats.add(e["gold"])
+        picked += (first + rest)[:n]
+    for e in errors_pool:  # top up to 15 if some buckets were short
+        if len(picked) >= 15:
+            break
+        if e not in picked:
+            picked.append(e)
+    for e in picked:
+        e["error_type"] = kind(e)
     for e in picked:
         if e["id"] in notes:
             e["reason"] = notes[e["id"]]
     res["errors"] = picked
     res["n_errors_total"] = {k: sum(1 for e in errors_pool if e["set"] == k) for k in TEST_SETS}
     (REPORTS / "metrics_eval.json").write_text(json.dumps(res, indent=1, ensure_ascii=False), encoding="utf-8")
-    write_results_md(res, tname)
+    write_results_md(res, res["primary"])
     print("wrote reports/RESULTS.md")
 
 
@@ -198,7 +228,11 @@ def write_results_md(res: Dict, tname: Optional[str]) -> None:
                     "* **Hand-written test**: 318 independently hand-written messages, never augmented.",
                     "* *Model-only* verdict uses P(scam) >= 0.5. *Pipeline (flagged)* uses the fusion rule "
                     "(model probability + tactic count) and counts SUSPICIOUS and SCAM as flagged.",
-                    "* Category uses hierarchical decoding (best scam category when the verdict is SCAM).", ""]
+                    "* Category uses hierarchical decoding (best scam category when the verdict is SCAM).",
+                    "* **Selection transparency:** the runtime default (50/50 ensemble of MuRIL and TF-IDF) was chosen *after* "
+                    "seeing that MuRIL alone under-performs on the hand-written test; on the (template-based) validation set MuRIL "
+                    "alone scored slightly higher. The ensemble's hand-written-test numbers are therefore not a clean held-out "
+                    "estimate. No weights or thresholds were tuned on test data.", ""]
     L += ["## 1. Verdict and category", ""]
     L += ["| Test set | System | Verdict acc | Verdict macro-F1 | Pipeline flagged acc | Pipeline flagged macro-F1 | Category acc | Category macro-F1 |",
           "|---|---|---|---|---|---|---|---|"]
@@ -227,11 +261,11 @@ def write_results_md(res: Dict, tname: Optional[str]) -> None:
     L += ["### Confusion matrices", ""]
     for key in res["sets"]:
         for sname in res["sets"][key]["cls"]:
-            sn = sname.split(" ")[0].replace("+", "_").replace("-", "_").lower()
+            sn = sname.split(" ")[0].replace("+", "_").replace("-", "_").replace("(", "").lower()
             L.append(f"* {TEST_SETS[key]} — {sname}: [verdict](figures/cm_verdict_{sn}_{key}.png), [category](figures/cm_category_{sn}_{key}.png)")
     first = next(iter(res["sets"]["hand_test"]["cls"]))
     last = list(res["sets"]["hand_test"]["cls"])[-1]
-    sn = last.split(" ")[0].replace("+", "_").replace("-", "_").lower()
+    sn = last.split(" ")[0].replace("+", "_").replace("-", "_").replace("(", "").lower()
     L += ["", f"![category confusion, hand-written test, {last}](figures/cm_category_{sn}_hand_test.png)", ""]
     L += ["## 2. Tactic spans", "",
           "Exact = same start, end and label. Partial = same label and any character overlap.", "",
@@ -247,21 +281,21 @@ def write_results_md(res: Dict, tname: Optional[str]) -> None:
         L.append(f"| {t} | {ms[0]['support']} | " + " | ".join(fmt(m["f1"]) for m in ms) + " |")
     L += ["", "## 3. Results by language mix", ""]
     for key, s in res["sets"].items():
-        L += [f"**{TEST_SETS[key]}**", "", "| System | Language mix | n | Verdict acc | Verdict macro-F1 | Category macro-F1 |", "|---|---|---|---|---|---|"]
+        L += [f"**{TEST_SETS[key]}**", "", "| System | Language mix | n | Verdict acc | Verdict macro-F1 | Pipeline flagged acc | Category macro-F1 |", "|---|---|---|---|---|---|---|"]
         for sname, bl in s["by_lang"].items():
             for lang, m in bl.items():
-                L.append(f"| {sname} | {lang} | {m['n']} | {fmt(m['verdict_acc'])} | {fmt(m['verdict_macro_f1'])} | {fmt(m['category_macro_f1'])} |")
+                L.append(f"| {sname} | {lang} | {m['n']} | {fmt(m['verdict_acc'])} | {fmt(m['verdict_macro_f1'])} | {fmt(m['pipeline_flagged_acc'])} | {fmt(m['category_macro_f1'])} |")
         L.append("")
     L += ["![language breakdown](figures/lang_breakdown_hand_test.png)", ""]
     L += ["## 4. Error analysis", "",
-          f"Errors of the primary system ({tname or 'TF-IDF+LR'}, model-only labels): "
+          f"Errors of the primary (runtime default) system ({res['primary']}, model-only labels): "
           f"{res['n_errors_total'].get('hand_test', 0)} on the hand-written test, {res['n_errors_total'].get('test', 0)} on the template test. "
           "15 examples below (verdict errors first). `fused` is the final pipeline verdict after the fusion rule.", "",
-          "| # | Set | Lang | Text | Gold | Predicted | P(scam) | fused | Reason |", "|---|---|---|---|---|---|---|---|---|"]
+          "| # | Set | Error type | Lang | Text | Gold | Predicted | P(scam) | fused | Reason |", "|---|---|---|---|---|---|---|---|---|---|"]
     for i, e in enumerate(res["errors"], 1):
         txt = e["text"].replace("|", "/").replace("\n", " ")
         txt = txt if len(txt) < 160 else txt[:157] + "..."
-        L.append(f"| {i} | {e['set']} | {e['language_mix']} | {txt} | {e['gold']} | {e['pred']} | {e['p_scam']} | {e['fused']} | {e['reason']} |")
+        L.append(f"| {i} | {e['set']} | {e['error_type']} | {e['language_mix']} | {txt} | {e['gold']} | {e['pred']} | {e['p_scam']} | {e['fused']} | {e['reason']} |")
     L += ["", "## 5. Latency (CPU, single message, 100 hand-written messages)", "", "| Component | mean ms | p50 ms | p95 ms |", "|---|---|---|---|"]
     for k, v in res["latency"].items():
         L.append(f"| {k} | {v['mean_ms']:.1f} | {v['p50_ms']:.1f} | {v['p95_ms']:.1f} |")
@@ -274,7 +308,6 @@ def write_results_md(res: Dict, tname: Optional[str]) -> None:
               "| Epoch | train loss | minutes | val verdict F1 | val category F1 | val span partial F1 |", "|---|---|---|---|---|---|"]
         for h in log["history"]:
             L.append(f"| {h['epoch']} | {h['train_loss']:.3f} | {h['epoch_min']:.1f} | {fmt(h['val_verdict_f1'])} | {fmt(h['val_category_f1'])} | {fmt(h['val_span_partial_f1'])} |")
-    bm = REPORTS / "metrics_baseline.json"
     L += ["", "Raw metrics: `reports/metrics_eval.json`, `reports/metrics_baseline.json` (includes val and flat-category scores)."]
     (REPORTS / "RESULTS.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
