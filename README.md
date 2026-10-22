@@ -121,7 +121,27 @@ Trained weights go to `models/` (git-ignored; ~950 MB for MuRIL). Sample audio: 
 
 ## Results (summary)
 
-RESULTS_SUMMARY_PLACEHOLDER
+All numbers come from `make eval` on this machine (CPU). The dataset is **synthetic**; treat the scores as upper bounds.
+"Template test" = template families never seen in training; "hand-written test" = 318 independently written messages.
+"Pipeline flagged" = final verdict after the fusion rule, with SUSPICIOUS or SCAM counted as flagged.
+
+| System | Template test: pipeline flagged acc | Template test: category macro-F1 | Hand-written test: verdict macro-F1 (model only) | Hand-written test: pipeline flagged acc | Hand-written test: category macro-F1 |
+|---|---|---|---|---|---|
+| TF-IDF + LogReg (baseline) | 0.931 | 0.352 | 0.912 | 0.937 | 0.740 |
+| MuRIL joint model | 0.986 | 0.433 | 0.728 | 0.906 | 0.353 |
+| **Ensemble (runtime default)** | **0.997** | **0.469** | 0.736 | **0.950** | 0.522 |
+
+| Tactic span detector (hand-written test) | Exact F1 | Partial-overlap F1 |
+|---|---|---|
+| Rule lexicon | 0.228 | 0.733 |
+| MuRIL token classifier | 0.265 | 0.508 |
+| Hybrid (shown in the app) | 0.289 | 0.688 |
+
+Latency: about 65 ms per message for the full pipeline on CPU (TF-IDF alone ~3 ms).
+Honest takeaways: MuRIL generalises better to *unseen scenarios* but over-fits the template *style* after 3 CPU epochs,
+so on hand-written Hinglish/Kanglish it misses many scams on its own. The ensemble plus the rule-based fusion recovers most of them:
+on the hand-written test the pipeline misses 14 of 164 scams and wrongly flags 2 of 154 legitimate messages. The ensemble was picked after seeing the hand-written test results
+(see `DECISIONS.md` #14), so its hand-written-test numbers are optimistic.
 
 Full tables, confusion matrices, per-language breakdown, error analysis and latency: [`reports/RESULTS.md`](reports/RESULTS.md).
 

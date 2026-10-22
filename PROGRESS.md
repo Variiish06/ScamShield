@@ -40,3 +40,7 @@
 
 ## 2026-10-23 M9 — Tests
 - 34 pytest tests (data validator, span alignment incl. noise, 10 fixed pipeline examples, empty/emoji/long input, fusion, API, WhatsApp). All pass with the ensemble and with the baseline backend.
+
+## 2026-10-23 M10 — Documentation
+- README (problem, Mermaid architecture, setup for Windows/macOS/Linux, run, retrain, results summary, WhatsApp setup, limitations, future work).
+- reports/PROJECT_REPORT.md (academic draft), reports/DEMO_SCRIPT.md (5-min walkthrough checked against actual outputs), reports/SLIDES_OUTLINE.md.
