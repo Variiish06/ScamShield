@@ -5,79 +5,116 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ScamShield</title>
 <meta name="description" content="Explainable detection of digital-arrest and financial scam messages in code-mixed Indian languages">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13z' fill='%231f4e8c'/><path d='m22 32 7 7 14-15' stroke='white' stroke-width='6' fill='none' stroke-linecap='round'/></svg>">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2316181d'/><path d='M9 17l5 5 9-11' stroke='%23f6f4ef' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-<header class="top">
-  <div class="wrap brand">
-    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13z"/><path class="tick" d="m22 32 7 7 14-15"/></svg>
-    <div>
-      <h1>ScamShield</h1>
-      <p class="tag">Check a message or call recording for digital-arrest &amp; financial scams · English · हिन्दी · ಕನ್ನಡ</p>
-    </div>
+<header class="mast">
+  <div class="wrap mast-in">
+    <a class="mark" href="/" aria-label="ScamShield home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6"/><path d="M9 17l5 5 9-11"/></svg>
+      <span>ScamShield</span>
+    </a>
+    <p class="mast-help"><span class="lead">Cyber fraud helpline </span><a href="tel:1930">1930</a><span class="sep">·</span><a href="https://cybercrime.gov.in" target="_blank" rel="noopener">cybercrime.gov.in</a></p>
   </div>
 </header>
 
 <main class="wrap">
-  <section class="card input">
-    <div class="row">
-      <label for="examples" class="lbl">Try an example</label>
-      <select id="examples"><option value="">Choose an example…</option></select>
-    </div>
-    <label for="msg" class="lbl">Paste the message</label>
-    <textarea id="msg" rows="6" placeholder="e.g. Main CBI officer bol raha hoon, aapka Aadhaar money laundering case me hai…"></textarea>
-    <div class="actions">
-      <button id="go" class="primary">Check message</button>
-      <button id="clear" class="ghost" type="button">Clear</button>
-    </div>
-    <details class="audio">
-      <summary>Or upload a call recording / WhatsApp voice note</summary>
-      <div class="audio-row">
-        <input id="audio" type="file" accept=".wav,.mp3,.m4a,.ogg,.opus,.webm,.flac,.aac,audio/*">
-        <button id="goaudio" class="secondary">Transcribe &amp; check</button>
-      </div>
-      <p class="hint" id="audiohint">Speech is transcribed offline with Whisper (Hindi / Kannada / English auto-detected). The first run downloads the model and can take a minute.</p>
-    </details>
+  <section class="intro">
+    <h1>Is this message a scam?</h1>
+    <p>Paste an SMS, WhatsApp message or call transcript in English, Hindi, Kannada, or a mix of them. ScamShield gives a verdict, points to the exact words that are trying to pressure you, and explains why.</p>
   </section>
 
-  <div id="status" class="status" role="status" aria-live="polite"></div>
-
-  <section id="result" class="card result" hidden>
-    <div class="verdict-row">
-      <div id="badge" class="badge">—</div>
-      <div class="meta">
-        <div class="prob"><span id="probtxt"></span><div class="bar"><div id="probbar"></div></div></div>
-        <div class="cat">Category: <strong id="category"></strong></div>
+  <div class="grid">
+    <section class="col-in" aria-label="Message input">
+      <label for="msg" class="eyebrow">Message</label>
+      <div class="field">
+        <textarea id="msg" rows="8" spellcheck="false" placeholder="Main CBI officer bol raha hoon, aapka Aadhaar money laundering case me hai…"></textarea>
+        <div class="field-foot"><span id="count">0 / 2000</span><span class="kbd-hint"><kbd>Ctrl</kbd> <kbd>Enter</kbd></span></div>
       </div>
-    </div>
-
-    <div id="transcriptbox" class="transcript" hidden>
-      <h3>Transcript <small id="audiolang"></small></h3>
-    </div>
-
-    <h3>Why? Highlighted manipulation tactics</h3>
-    <div id="highlighted" class="highlighted"></div>
-    <ul id="legend" class="legend"></ul>
-
-    <div class="explain-head">
-      <h3>Explanation</h3>
-      <div class="toggle" role="tablist">
-        <button id="lang-en" class="on" role="tab" aria-selected="true">EN</button>
-        <button id="lang-kn" role="tab" aria-selected="false">ಕನ್ನಡ</button>
+      <div class="actions">
+        <button id="go" class="btn primary">Check message</button>
+        <button id="clear" class="btn quiet" type="button">Clear</button>
       </div>
-    </div>
-    <p id="explanation" class="explanation"></p>
-    <p id="notes" class="notes"></p>
-    <p class="foot" id="foot"></p>
-  </section>
 
-  <section class="card help">
-    <strong>Remember:</strong> “Digital arrest” does not exist in Indian law. Police, CBI or RBI never ask you to stay on a video call or transfer money.
-    Report fraud at <strong>1930</strong> or <a href="https://cybercrime.gov.in" target="_blank" rel="noopener">cybercrime.gov.in</a>.
-  </section>
+      <div class="audio">
+        <span class="eyebrow">Voice note or call recording</span>
+        <div class="audio-row">
+          <label class="file" for="audio"><span id="filename">Choose audio file</span></label>
+          <input id="audio" type="file" accept=".wav,.mp3,.m4a,.ogg,.opus,.webm,.flac,.aac,audio/*">
+          <button id="goaudio" class="btn outline" type="button">Transcribe &amp; check</button>
+        </div>
+        <p class="hint" id="audiohint">Transcribed on this machine with Whisper. The first file takes longer while the model loads.</p>
+      </div>
+
+      <div class="examples">
+        <span class="eyebrow">Examples</span>
+        <ol id="examples" class="ex-list"></ol>
+      </div>
+    </section>
+
+    <section class="col-out" aria-live="polite">
+      <div id="status" class="status" role="status"></div>
+
+      <div id="empty" class="empty">
+        <p class="pull">“Digital arrest” does not exist in Indian law.</p>
+        <p>No police officer, CBI, ED, RBI or customs official will keep you on a video call, ask you to stay silent, or ask you to transfer money to “verify” it. If someone does, hang up and report it.</p>
+        <dl class="facts">
+          <div><dt>Helpline</dt><dd>1930</dd></div>
+          <div><dt>Report online</dt><dd>cybercrime.gov.in</dd></div>
+        </dl>
+      </div>
+
+      <article id="result" class="result" hidden>
+        <header class="verdict">
+          <div class="verdict-line">
+            <span id="vdot" class="vdot"></span>
+            <h2 id="badge">—</h2>
+          </div>
+          <p class="verdict-sub"><span id="category"></span></p>
+        </header>
+
+        <div class="scale" aria-label="Scam probability">
+          <div class="scale-head"><span>Model scam probability</span><strong id="probtxt">0%</strong></div>
+          <div class="track">
+            <div class="zone z-safe"></div><div class="zone z-low"></div><div class="zone z-susp"></div><div class="zone z-scam"></div>
+            <div id="probbar" class="needle"></div>
+          </div>
+          <div class="ticks"><span style="left:30%">30</span><span style="left:50%">50</span><span style="left:80%">80</span></div>
+        </div>
+
+        <div class="block">
+          <h3 class="eyebrow" id="annohead">Annotated message</h3>
+          <div id="highlighted" class="annotated"></div>
+        </div>
+
+        <div class="block" id="tacticsblock">
+          <h3 class="eyebrow">Pressure tactics found</h3>
+          <ol id="legend" class="evidence"></ol>
+        </div>
+
+        <div class="block">
+          <div class="explain-head">
+            <h3 class="eyebrow">Explanation</h3>
+            <div class="seg" role="tablist" aria-label="Explanation language">
+              <button id="lang-en" class="on" role="tab" aria-selected="true">English</button>
+              <button id="lang-kn" role="tab" aria-selected="false" lang="kn">ಕನ್ನಡ</button>
+            </div>
+          </div>
+          <p id="explanation" class="explanation"></p>
+          <p id="notes" class="notes"></p>
+        </div>
+
+        <footer class="meta" id="foot"></footer>
+      </article>
+    </section>
+  </div>
 </main>
-<footer class="wrap small">ScamShield · NLP Experiential Learning, RVCE · research prototype trained on synthetic data — always verify independently.</footer>
+
+<footer class="site-foot">
+  <div class="wrap">ScamShield · NLP Experiential Learning, RVCE · Research prototype trained mostly on synthetic data. Always verify independently.</div>
+</footer>
 <script src="/static/app.js"></script>
 </body>
 </html>
