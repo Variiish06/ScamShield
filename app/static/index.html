@@ -1,83 +1,200 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ScamShield</title>
 <meta name="description" content="Explainable detection of digital-arrest and financial scam messages in code-mixed Indian languages">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13z' fill='%231f4e8c'/><path d='m22 32 7 7 14-15' stroke='white' stroke-width='6' fill='none' stroke-linecap='round'/></svg>">
-<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231f4fb8'/><path d='M16 6 8 9v6c0 6 3.5 9.5 8 11 4.5-1.5 8-5 8-11V9z' fill='white'/></svg>">
+<script>try { const t = localStorage.getItem("ss-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="stylesheet" href="/static/style.css?v=2">
 </head>
 <body>
-<header class="top">
-  <div class="wrap brand">
-    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13z"/><path class="tick" d="m22 32 7 7 14-15"/></svg>
-    <div>
-      <h1>ScamShield</h1>
-      <p class="tag">Check a message or call recording for digital-arrest &amp; financial scams · English · हिन्दी · ಕನ್ನಡ</p>
+<div class="app-topbar">
+  <a href="#/check" class="app-wordmark">ScamShield</a>
+  <button type="button" class="btn btn-ghost" id="menu-btn" aria-expanded="false" aria-controls="app-sidebar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="visually-hidden">Menu</span>
+  </button>
+</div>
+
+<aside id="app-sidebar" class="app-sidebar" aria-label="Main navigation">
+  <a href="#/check" class="app-wordmark" style="padding:20px 20px 8px">ScamShield</a>
+  <nav class="app-nav">
+    <div class="app-nav__group">
+      <div class="app-nav__title">Check</div>
+      <a class="app-nav-link" href="#/check" data-route="check">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Message</a>
+      <a class="app-nav-link" href="#/live" data-route="live">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>Live call</a>
+      <a class="app-nav-link" href="#/upload" data-route="upload">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg>Recording</a>
+    </div>
+    <div class="app-nav__group">
+      <div class="app-nav__title">Understand</div>
+      <a class="app-nav-link" href="#/how" data-route="how">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2-10 5 10 5 10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>How it works</a>
+      <a class="app-nav-link" href="#/results" data-route="results">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>Results</a>
+    </div>
+  </nav>
+  <div class="app-side-foot">
+    <p class="helpline">Cyber fraud helpline <strong>1930</strong><br><a href="https://cybercrime.gov.in" target="_blank" rel="noopener">cybercrime.gov.in</a></p>
+    <div role="radiogroup" aria-label="Theme" class="theme-switch">
+      <button type="button" role="radio" data-theme-set="light">Light</button>
+      <button type="button" role="radio" data-theme-set="dark">Dark</button>
+      <button type="button" role="radio" data-theme-set="projector">Projector</button>
     </div>
   </div>
-</header>
+</aside>
+<div class="app-scrim" id="scrim"></div>
 
-<main class="wrap">
-  <section class="card input">
-    <div class="row">
-      <label for="examples" class="lbl">Try an example</label>
-      <select id="examples"><option value="">Choose an example…</option></select>
+<main class="app-main">
+<div class="app-main__inner">
+
+<!-- ======================= Check a message ======================= -->
+<section data-view="check" class="animate-fade-in">
+  <header class="page-header">
+    <div>
+      <h1>Check a message</h1>
+      <p>Paste an SMS, WhatsApp message or call transcript in English, Hindi, Kannada or a mix of them. ScamShield marks the words that are pressuring you and explains why.</p>
     </div>
-    <label for="msg" class="lbl">Paste the message</label>
-    <textarea id="msg" rows="6" placeholder="e.g. Main CBI officer bol raha hoon, aapka Aadhaar money laundering case me hai…"></textarea>
-    <div class="actions">
-      <button id="go" class="primary">Check message</button>
-      <button id="clear" class="ghost" type="button">Clear</button>
+    <select class="select" id="examples" aria-label="Example messages"><option value="">Try an example…</option></select>
+  </header>
+
+  <div class="card pad">
+    <label for="msg" class="visually-hidden">Message</label>
+    <textarea id="msg" class="textarea" spellcheck="false" placeholder="Main CBI officer bol raha hoon, aapka Aadhaar money laundering case me hai…"></textarea>
+    <div class="composer__meta"><span id="count">0 / 2000 characters</span><span><span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> to check</span></div>
+    <div class="composer__foot">
+      <button id="go" class="btn btn-primary">Check message</button>
+      <button id="clear" class="btn btn-ghost" type="button">Clear</button>
+      <span class="grow"></span>
+      <span id="status" class="muted small" role="status" aria-live="polite"></span>
     </div>
-    <details class="audio">
-      <summary>Or upload a call recording / WhatsApp voice note</summary>
-      <div class="audio-row">
-        <input id="audio" type="file" accept=".wav,.mp3,.m4a,.ogg,.opus,.webm,.flac,.aac,audio/*">
-        <button id="goaudio" class="secondary">Transcribe &amp; check</button>
-      </div>
-      <p class="hint" id="audiohint">Speech is transcribed offline with Whisper (Hindi / Kannada / English auto-detected). The first run downloads the model and can take a minute.</p>
-    </details>
-  </section>
+  </div>
 
-  <div id="status" class="status" role="status" aria-live="polite"></div>
+  <div id="check-result" class="stack" style="margin-top:28px"></div>
+</section>
 
-  <section id="result" class="card result" hidden>
-    <div class="verdict-row">
-      <div id="badge" class="badge">—</div>
-      <div class="meta">
-        <div class="prob"><span id="probtxt"></span><div class="bar"><div id="probbar"></div></div></div>
-        <div class="cat">Category: <strong id="category"></strong></div>
-      </div>
+<!-- ======================= Live call ======================= -->
+<section data-view="live" hidden class="animate-fade-in">
+  <header class="page-header">
+    <div>
+      <h1>Live call</h1>
+      <p>Put the call on speaker. ScamShield listens through the microphone, writes down each sentence as it is spoken, and updates the verdict after every sentence. Nothing leaves this laptop.</p>
     </div>
+  </header>
 
-    <div id="transcriptbox" class="transcript" hidden>
-      <h3>Transcript <small id="audiolang"></small></h3>
+  <div class="card pad">
+    <div class="live-controls">
+      <label class="field">Language
+        <select class="select" id="live-lang">
+          <option value="auto">Detect automatically</option><option value="en">English</option>
+          <option value="hi">Hindi / Hinglish</option><option value="kn">Kannada</option>
+        </select>
+      </label>
+      <button id="live-mic" class="btn btn-primary btn-lg">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
+        Start listening</button>
+      <label class="field">Or play a recorded call
+        <span style="display:flex;gap:8px"><select class="select" id="live-sample"></select>
+        <button id="live-play" class="btn btn-secondary" type="button">Play &amp; analyse</button></span>
+      </label>
+      <button id="live-stop" class="btn btn-danger" type="button" hidden>Stop</button>
     </div>
+    <div class="status-line" id="live-status"><span>Ready.</span></div>
+    <div style="display:flex;align-items:center;gap:10px;margin-top:6px"><span class="muted small">Input level</span><div class="level"><div id="live-level"></div></div></div>
+  </div>
 
-    <h3>Why? Highlighted manipulation tactics</h3>
-    <div id="highlighted" class="highlighted"></div>
-    <ul id="legend" class="legend"></ul>
+  <div id="live-alarm" class="alarm" style="margin-top:20px" hidden>
+    <strong>Hang up. This looks like a scam.</strong>
+    <p>Do not transfer money or share any code. Police, CBI and banks never ask for money on a call. Report it at 1930 or cybercrime.gov.in.</p>
+  </div>
 
-    <div class="explain-head">
-      <h3>Explanation</h3>
-      <div class="toggle" role="tablist">
-        <button id="lang-en" class="on" role="tab" aria-selected="true">EN</button>
-        <button id="lang-kn" role="tab" aria-selected="false">ಕನ್ನಡ</button>
-      </div>
+  <div class="two-col" style="margin-top:28px">
+    <section>
+      <h2 class="section-title">What was said <span class="muted" id="live-lang-out"></span></h2>
+      <div class="card pad"><ol class="transcript-lines" id="live-lines"><li><time></time><span class="muted">The transcript appears here, one sentence at a time.</span></li></ol></div>
+      <h2 class="section-title" style="margin-top:24px">The call so far, marked up</h2>
+      <div class="card pad"><div class="marked" id="live-marked"><span class="muted">Manipulative words are highlighted as they are spoken.</span></div></div>
+    </section>
+    <section>
+      <h2 class="section-title">Verdict, updated live</h2>
+      <div id="live-verdict"></div>
+      <h3 class="section-title" style="margin-top:24px;font-size:1rem">How the verdict changed during the call</h3>
+      <div class="call-strip" id="live-strip" aria-label="Verdict after each sentence"></div>
+      <p class="muted small" style="margin-top:6px">One block per sentence. Width is how long it was spoken; colour is the verdict after hearing it.</p>
+    </section>
+  </div>
+</section>
+
+<!-- ======================= Upload a recording ======================= -->
+<section data-view="upload" hidden class="animate-fade-in">
+  <header class="page-header">
+    <div>
+      <h1>Check a recording</h1>
+      <p>Upload a call recording or WhatsApp voice note (wav, mp3, m4a, ogg, opus). It is transcribed on this laptop with Whisper, then checked like a message.</p>
     </div>
-    <p id="explanation" class="explanation"></p>
-    <p id="notes" class="notes"></p>
-    <p class="foot" id="foot"></p>
-  </section>
+  </header>
+  <label class="drop-zone" id="drop" for="audio">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg>
+    <strong id="drop-label">Drop an audio file here, or click to choose one</strong>
+    <span class="muted small">The first file takes 10–20 seconds while the speech model loads.</span>
+  </label>
+  <input id="audio" type="file" accept=".wav,.mp3,.m4a,.ogg,.opus,.webm,.flac,.aac,audio/*" class="visually-hidden">
+  <p class="muted small" id="upload-status" style="margin-top:10px" role="status"></p>
+  <div id="upload-result" class="stack" style="margin-top:20px"></div>
+</section>
 
-  <section class="card help">
-    <strong>Remember:</strong> “Digital arrest” does not exist in Indian law. Police, CBI or RBI never ask you to stay on a video call or transfer money.
-    Report fraud at <strong>1930</strong> or <a href="https://cybercrime.gov.in" target="_blank" rel="noopener">cybercrime.gov.in</a>.
-  </section>
+<!-- ======================= How it works ======================= -->
+<section data-view="how" hidden class="animate-fade-in">
+  <header class="page-header">
+    <div>
+      <h1>How it works</h1>
+      <p>Three detectors read every message, a fusion rule decides the verdict, and two explanation layers show why. Everything runs offline on a laptop CPU.</p>
+    </div>
+  </header>
+
+  <div class="card pad">
+    <div class="flow" aria-label="Pipeline">
+      <div><strong>Input</strong><span>Text, a recording, or a live call (Whisper speech-to-text)</span></div>
+      <div class="arrow">→</div>
+      <div><strong>Three detectors</strong><span>TF-IDF + logistic regression · MuRIL joint model · rule lexicon</span></div>
+      <div class="arrow">→</div>
+      <div class="key"><strong>Fusion rule</strong><span>Probability + number of pressure tactics → Scam / Suspicious / Safe</span></div>
+      <div class="arrow">→</div>
+      <div><strong>Explanations</strong><span>Highlighted tactics · word importance · link &amp; number risk · EN/ಕನ್ನಡ text</span></div>
+    </div>
+  </div>
+
+  <ol class="steps" style="margin-top:24px">
+    <li><div><h3>Speech to text (optional)</h3><p>faster-whisper "small" (int8, CPU) turns a recording into text and detects Hindi, Kannada or English. In <a href="#/live">Live call</a>, the browser cuts the microphone audio at pauses and streams each sentence over a WebSocket; each sentence is transcribed on its own, and the end of the transcript so far is given to Whisper as context.</p></div></li>
+    <li><div><h3>TF-IDF + logistic regression</h3><p>Counts character 2–5-grams and word 1–2-grams. Character n-grams cope with the spelling chaos of romanised Hindi and Kannada ("nahi", "nai", "nhi"). Fast and robust on hand-written text.</p></div></li>
+    <li><div><h3>MuRIL joint model</h3><p>Google's MuRIL (BERT pre-trained on 17 Indian languages, including romanised text) fine-tuned with three heads on one shared encoder: verdict, category (10 classes) and BIO tagging of tactic words (17 tags). The final probability is the 50/50 average of MuRIL and TF-IDF.</p></div></li>
+    <li><div><h3>Rule lexicon</h3><p>Hand-written patterns for 8 pressure tactics in English, Hinglish, Kanglish, Hindi and Kannada, with a negation guard so "Do not share this OTP" is not flagged as a request. Rule spans come first; MuRIL spans are added where they do not overlap.</p></div></li>
+    <li><div><h3>Fusion rule</h3><p>p = scam probability, h = number of high-risk tactics (all except impersonating an authority, which genuine police advisories also do).
+      <b>Scam</b> if p ≥ 0.80, or p ≥ 0.50 and h ≥ 2. <b>Suspicious</b> if p ≥ 0.50, or h ≥ 2, or p ≥ 0.30 and h ≥ 1. <b>Safe</b> otherwise.
+      This is why a message the model is unsure about is still flagged when it is full of pressure tactics.</p></div></li>
+    <li><div><h3>Word importance (explainable AI)</h3><p><b>Occlusion</b>: remove one word at a time and measure how much the scam probability drops. <b>LIME</b> (Ribeiro et al., 2016): score ~160 copies of the message with random words removed, then fit a weighted linear model whose coefficients are the word weights; R² shows how faithfully it imitates the real model. Both treat the model as a black box, so they explain the real ensemble, not a simplified copy.</p></div></li>
+    <li><div><h3>Link, number and payment risk</h3><p>Finds links, phone numbers, UPI IDs, e-mails and amounts, then checks them offline: look-alike bank domains (sbi-yono-pan.cc, amaz0n), link shorteners, .apk downloads, raw IP links, cheap domain endings, foreign numbers and UPI IDs to pay. Official domains and helplines (1930, cybercrime.gov.in) are marked as official.</p></div></li>
+    <li><div><h3>Explanation in English and Kannada</h3><p>Filled-in templates, not a chatbot: they cannot invent wrong advice and always end with "Digital arrest does not exist in Indian law. Never transfer money during a call. Report at 1930 or cybercrime.gov.in."</p></div></li>
+  </ol>
+</section>
+
+<!-- ======================= Results ======================= -->
+<section data-view="results" hidden class="animate-fade-in">
+  <header class="page-header">
+    <div>
+      <h1>Results</h1>
+      <p>Measured on two test sets the models never trained on: template messages from unseen scam scenarios, and 318 messages written by hand. The data is synthetic, so treat these as upper bounds.</p>
+    </div>
+  </header>
+  <div id="results-body"><div class="spinner" aria-label="Loading"></div></div>
+</section>
+
+</div>
 </main>
-<footer class="wrap small">ScamShield · NLP Experiential Learning, RVCE · research prototype trained on synthetic data — always verify independently.</footer>
-<script src="/static/app.js"></script>
+<script src="/static/app.js?v=2"></script>
+<script src="/static/live.js?v=2"></script>
 </body>
 </html>

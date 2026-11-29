@@ -65,6 +65,15 @@ flowchart LR
   `SCAM` if p ≥ 0.80 or (p ≥ 0.50 and h ≥ 2); `SUSPICIOUS` if p ≥ 0.50 or h ≥ 2 or (p ≥ 0.30 and h ≥ 1); else `SAFE`.
 * **Explanations** (`explain/generator.py`): templates only, no LLM; English and Kannada script.
 
+## Added in version 2
+
+| Feature | Where | What it does |
+|---|---|---|
+| **Live call** | `api/live.py`, `app/static/live.js`, `mic-worklet.js` | The browser records the microphone at 16 kHz, cuts the audio at pauses (simple voice-activity detection) and streams each sentence over a WebSocket (`/ws/live`). The server transcribes it with Whisper and re-scores the whole call, so the verdict updates after every sentence. A recorded call can be played through the same path for demos. |
+| **Word importance (XAI)** | `explain/attribution.py`, `POST /explain/words` | Shows which words push the scam probability up or down. **Occlusion**: remove one word at a time, weight = drop in probability. **LIME**: score ~160 randomly edited copies and fit a weighted linear model; R² reports how faithful the fit is. Both explain the real ensemble as a black box. |
+| **Link, number and payment risk** | `risk/entities.py` (in every analysis as `risk`) | Finds links, phone numbers, UPI IDs, e-mails and amounts and rates them offline: look-alike bank domains (`sbi-yono-pan.cc`, `amaz0n-offers.xyz`), shorteners, `.apk` downloads, raw-IP links, cheap TLDs, foreign numbers, UPI IDs; official domains and helplines are marked official. Display-only: it does not change the verdict, so the evaluation numbers stay valid. |
+| **New UI** | `app/static/` | Sidebar app with Message, Live call, Recording, How it works and Results pages, in the visual language of [OptiTeach](https://github.com/VasaShashank/OptiTeach): colour carries meaning (red pen = scam, caution = suspicious, tick = safe, highlighter = manipulative words). Light / Dark / **Projector** themes. Still offline, no build step. |
+
 ## Setup
 
 Requires Python 3.10+ (developed on 3.13). About 3 GB of disk for the venv and models.

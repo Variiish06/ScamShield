@@ -28,8 +28,22 @@ def _load():
         from faster_whisper import WhisperModel
         import torch
         device = "cuda" if torch.cuda.is_available() else "cpu"
-        _MODEL = WhisperModel(WHISPER_SIZE, device=device, compute_type="int8" if device == "cpu" else "float16")
+        _MODEL = WhisperModel(WHISPER_SIZE, device=device, compute_type="int8" if device == "cpu" else "float16",
+                              cpu_threads=os.cpu_count() or 4)
     return _MODEL
+
+
+def transcribe_array(audio, language: Optional[str] = None, prompt: Optional[str] = None) -> Dict:
+    """Transcribe one live chunk: a float32 numpy array of 16 kHz mono samples.
+
+    ``prompt`` (the end of the transcript so far) gives Whisper context across chunk boundaries.
+    """
+    model = _load()
+    segments, info = model.transcribe(audio, language=language, beam_size=1, vad_filter=True,
+                                      initial_prompt=prompt or None, condition_on_previous_text=False,
+                                      temperature=0.0)  # no temperature-fallback retries: keeps latency steady
+    text = " ".join(s.text.strip() for s in segments).strip()
+    return {"text": text, "language": info.language, "language_probability": round(float(info.language_probability), 3)}
 
 
 def transcribe(path: str, language: Optional[str] = None) -> Dict:

@@ -48,3 +48,23 @@ Running log of judgement calls made autonomously (no human available during the 
     produced split phrases ("kisi" ISOLATION + "ko mat batana" FEAR). Rule matches are extended to the end of the word.
 20. **Explanation wording**: "very likely a scam" only when P(scam) ≥ 0.8; SCAM verdicts reached through the fusion rule
     say "likely a … : it shows several scam warning signs (model scam probability N%)".
+21. **UI redesign (Nov 2026)** after review feedback that the first UI looked generic. The new UI follows the visual
+    language of OptiTeach (github.com/VasaShashank/OptiTeach): a "teacher's planner" where colour carries meaning
+    (red pen = scam, caution = suspicious, tick = safe, highlighter = manipulative words), a left sidebar with grouped
+    pages, and Light / Dark / Projector themes. The CSS was written for ScamShield, not copied. Still offline: no web
+    fonts (Atkinson Hyperlegible is used only if installed locally), no CDN, no build step.
+22. **Word importance = occlusion (default) and LIME**, both model-agnostic and run on the real ensemble probability.
+    SHAP was not added: on CPU a KernelSHAP run over MuRIL takes minutes per message. Words are whitespace tokens so
+    Kannada/Devanagari words with vowel signs stay whole; messages over 60 words are explained in neighbouring groups.
+    Occlusion weights are small for very confident messages (p ≈ 0.95) because many cues are redundant; LIME, which
+    removes many words at once, shows clearer weights in that case. LIME uses 160 samples, kernel width 0.25, Ridge.
+23. **Link / number / UPI risk check is display-only**: it does not change the verdict, so the reported evaluation
+    numbers stay valid. Rules: official-domain allow-list, brand name in a non-official domain (after undoing digit
+    look-alikes like amaz0n), edit distance ≤ 2 to an official name, shorteners, raw IP, .apk, cheap TLDs, http,
+    foreign phone numbers, UPI IDs (known handles). No network lookups.
+24. **Live call**: browser AudioWorklet at 16 kHz + an energy-based voice activity detector cuts the audio at pauses
+    (≥ 600 ms silence, max 7 s per chunk) and streams float32 PCM over a WebSocket. Each chunk is transcribed on its
+    own with faster-whisper small (temperature 0, no fallback retries, all CPU cores), with the last 200 characters of
+    the transcript as the prompt; the whole transcript is re-analysed after every chunk. Measured on the sample call:
+    3.5–6 s per 5 s chunk on an 8-core laptop CPU. Fixed 5 s cuts split words; pause-based cuts did not.
+    A "play a recorded call" option feeds a sample file through the same path, for demos in noisy rooms.

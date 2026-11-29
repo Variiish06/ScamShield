@@ -24,6 +24,7 @@ import joblib
 from .data.schema import CATEGORIES, ROOT
 from .explain.generator import explain
 from .models.decode import hierarchical_category
+from .risk.entities import extract_entities
 from .tactics.rules import detect_tactics
 
 MAX_CHARS = 2000
@@ -106,6 +107,21 @@ class ScamShield:
         h = len({s.label for s in detect_tactics(text)} & HIGH_RISK)
         return {"p_scam": min(0.95, 0.2 * h), "category_probs": {c: 0.0 for c in CATEGORIES}, "model_spans": []}
 
+    def p_scam_batch(self, texts: List[str]) -> List[float]:
+        """Model scam probability for many texts at once (same 50/50 ensemble as ``_classify``)."""
+        if not texts:
+            return []
+        parts = []
+        if self.transformer is not None:
+            parts.append([r["p_scam"] for r in self.transformer.predict(texts)])
+        if self.baseline is not None:
+            v = self.baseline["verdict"]
+            k = list(v.classes_).index("SCAM")
+            parts.append([float(p[k]) for p in v.predict_proba(texts)])
+        if not parts:  # rules-only fallback
+            return [self._classify(t)["p_scam"] for t in texts]
+        return [sum(col) / len(col) for col in zip(*parts)]
+
     def analyze(self, text: str) -> Dict:
         """Analyse one message and return the API response dict."""
         t0 = time.perf_counter()
@@ -120,7 +136,8 @@ class ScamShield:
             ex = explain("SAFE", 0.0, "legitimate", [])
             return {"text": text, "verdict": "SAFE", "probability": 0.0, "category": "legitimate",
                     "category_probs": {}, "spans": [], "tactics": [], "model_used": "none",
-                    "notes": notes + [msg], "latency_ms": round((time.perf_counter() - t0) * 1000, 1), **ex}
+                    "notes": notes + [msg], "risk": extract_entities(text),
+                    "latency_ms": round((time.perf_counter() - t0) * 1000, 1), **ex}
         cls = self._classify(text)
         rule_spans = [s.as_list() for s in detect_tactics(text)]
         spans = merge_spans(rule_spans, cls["model_spans"])  # rules first: better span F1 on val (DECISIONS #19)
@@ -138,7 +155,7 @@ class ScamShield:
             "text": text, "verdict": verdict, "probability": round(cls["p_scam"], 4), "category": category,
             "category_probs": {k: round(v, 4) for k, v in sorted(cp.items(), key=lambda kv: -kv[1])},
             "spans": [{"start": s, "end": e, "label": l, "text": text[s:e]} for s, e, l in spans],
-            "tactics": tactics, "model_used": self.model_used, "notes": notes,
+            "tactics": tactics, "model_used": self.model_used, "notes": notes, "risk": extract_entities(text),
             "latency_ms": round((time.perf_counter() - t0) * 1000, 1), **ex,
         }
 

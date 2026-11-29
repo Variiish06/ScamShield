@@ -53,6 +53,15 @@ Hand-written test, runtime pipeline: misses 14/164 scams and wrongly flags 2/154
 3. **Verify the references** in `reports/PROJECT_REPORT.md` and add screenshots + team details; consider retraining MuRIL
    for more epochs on a GPU (Colab) with more style-diverse templates. That is the clearest path to beating the TF-IDF baseline on hand-written text.
 
+## 2026-11-29 v2: Live call, word importance, link risk, new UI
+- Review feedback: the project looked basic and the UI looked AI-generated. Added three features and a new UI.
+- Live call over WebSocket with pause-based chunking; on the sample call the verdict moves SAFE -> SUSPICIOUS -> SCAM
+  sentence by sentence, Whisper takes 3.5-6 s per chunk on CPU.
+- Word importance: occlusion (~4 s for a 38-word message) and LIME (~14 s, R^2 0.78 on the Hinglish example).
+- Offline link / phone / UPI / amount risk check, shown in every result.
+- UI rebuilt in OptiTeach's visual language with Light / Dark / Projector themes; checked at laptop and phone width.
+- Tests: 45 pass (11 new: risk rules, attribution on a toy model, explain/metrics/samples endpoints, live socket).
+
 ## 2026-10-23 M11 — Final check
 - Fresh venv (`.venv_fresh`, deleted afterwards) installed from README commands + requirements.txt without errors; 34/34 tests pass.
 - `.\run.ps1 app` → /health OK (ensemble backend, audio enabled); 3 curl text checks + 1 audio check correct; emoji-only handled.

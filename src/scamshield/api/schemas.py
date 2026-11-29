@@ -1,7 +1,7 @@
 """Pydantic request/response schemas."""
 from __future__ import annotations
 
-from typing import Dict, List, Optional
+from typing import Any, Dict, List, Optional
 
 from pydantic import BaseModel, Field
 
@@ -30,8 +30,14 @@ class AnalysisResponse(BaseModel):
     model_used: str
     notes: List[str] = []
     latency_ms: float = 0.0
+    risk: Optional[Dict[str, Any]] = Field(None, description="Links, phone numbers, UPI IDs and amounts with risk levels")
     transcript: Optional[str] = None
     audio_language: Optional[str] = None
+
+
+class ExplainRequest(BaseModel):
+    text: str = Field("", description="Message to explain")
+    method: str = Field("occlusion", description="occlusion (fast) | lime (slower)")
 
 
 class HealthResponse(BaseModel):
