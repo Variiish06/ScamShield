@@ -52,7 +52,7 @@ Running log of judgement calls made autonomously (no human available during the 
     language of OptiTeach (github.com/VasaShashank/OptiTeach): a "teacher's planner" where colour carries meaning
     (red pen = scam, caution = suspicious, tick = safe, highlighter = manipulative words), a left sidebar with grouped
     pages, and Light / Dark / Projector themes. The CSS was written for ScamShield, not copied. Still offline: no web
-    fonts (Atkinson Hyperlegible is used only if installed locally), no CDN, no build step.
+    fonts (Atkinson Hyperlegible Next and Mono are bundled as woff2 files under the SIL Open Font License), no CDN, no build step.
 22. **Word importance = occlusion (default) and LIME**, both model-agnostic and run on the real ensemble probability.
     SHAP was not added: on CPU a KernelSHAP run over MuRIL takes minutes per message. Words are whitespace tokens so
     Kannada/Devanagari words with vowel signs stay whole; messages over 60 words are explained in neighbouring groups.
