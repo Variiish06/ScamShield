@@ -98,12 +98,20 @@ python3 -m venv .venv
 ```
 (On a CUDA machine, install the CUDA torch wheel instead; the code picks the GPU automatically.)
 
+**Trained models.** They are about 850 MB, too large for git, so they are attached to the
+[models-v1 release](https://github.com/Variiish06/ScamShield/releases/tag/models-v1). Download and unpack them with:
+```bash
+.\run.ps1 models      # Windows   (or  ./run.sh models  /  make models)
+```
+This creates `models/baseline.joblib` and `models/transformer/`. To train them yourself instead: `.\run.ps1 train`
+(about 1 hour on a CPU).
+
 ## Run
 
 ```bash
 make app            # or  .\run.ps1 app   /   ./run.sh app
 ```
-Opens **http://localhost:8000**. Pick an example from "Try an example", or paste a message, or upload a voice note.
+Opens **http://localhost:8000**. Check a message (or pick one from "Try an example…"), analyse a call live on the Live call page, or upload a recording.
 
 API:
 ```bash

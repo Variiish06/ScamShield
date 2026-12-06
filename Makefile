@@ -7,6 +7,9 @@ setup:
 	$(PY) -m pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
 	$(PY) -m pip install -r requirements.txt
 
+models:
+	$(PY) -m scamshield.download_models
+
 data:
 	$(PY) -m scamshield.data.build_dataset
 	$(PY) -m scamshield.data.validate
@@ -25,4 +28,4 @@ app:
 test:
 	$(PY) -m pytest -q tests
 
-.PHONY: setup data train eval app test
+.PHONY: setup models data train eval app test
