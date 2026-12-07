@@ -12,8 +12,11 @@ from dataclasses import dataclass
 from typing import Dict, List, Pattern
 
 AMT = r"(?:₹|rs\.?|inr)\s?[\d,]+(?:\.\d+)?"
-NEG = re.compile(r"(do not|don't|dont|never|will not|won't|kabhi nahi|nahi (?:maangta|mangta|poochta)|na karein|na kijiye|"
-                 r"maadabedi|keluvudilla|nahi karein|नहीं|कभी|न करें|ಬೇಡ|ಕೇಳುವುದಿಲ್ಲ)", re.I)
+NEG = re.compile(r"(do not|don't|dont|never|will not|won't|kabhi nahi|nahi (?:maangta|maangte|mangta|mangte|poochta|chahiye)|"
+                 r"na karein|na kijiye|maadabedi|keluvudilla|nahi karein|official (?:app|portal|website)|nearest office|"
+                 r"नहीं|कभी|न करें|ಬೇಡ|ಬೇಕಾಗಿಲ್ಲ|ಕೇಳುವುದಿಲ್ಲ|ಅಧಿಕೃತ ಆ್ಯಪ್|ಹತ್ತಿರದ ಕಚೇರಿ)", re.I)
+FEAR_NEG = re.compile(r"(does not exist|doesn't exist|no such|scam (?:news|ki news)|about that digital arrest|"
+                      r"fake calls?|koi kaanoon nahi|kaanoonu illa|कोई कानून नहीं|ಕಾನೂನಿನಲ್ಲಿ ಇಲ್ಲ|report at 1930)", re.I)
 
 LEXICON: Dict[str, List[str]] = {
     "AUTHORITY_IMPERSONATION": [
@@ -25,8 +28,9 @@ LEXICON: Dict[str, List[str]] = {
         r"\b(?:fedex|dhl|blue ?dart|dtdc|india post|aramex|sbi|hdfc(?: bank)?|icici(?: bank)?|axis(?: bank)?|canara(?: bank)?|"
         r"pnb|kotak|yono|jio|airtel|vodafone|amazon|flipkart|kbc|bescom|fastag|paytm|microsoft support|customer care|"
         r"bank manager|head office|electricity board|bijli vibhag|gas agency|lpg gas agency|hotel booking agency)\b",
-        r"सीबीआई|पुलिस|नारकोटिक्स|कस्टम|प्रवर्तन निदेशालय|केबीसी|सेबी|एसबीआई|आरबीआई|ಸಿಬಿಐ|ಪೊಲೀಸ್|ನಾರ್ಕೋಟಿಕ್ಸ್|ಕಸ್ಟಮ್ಸ್|"
-        r"ಜಾರಿ ನಿರ್ದೇಶನಾಲಯ|ಕೆಬಿಸಿ|ಸೆಬಿ|ಬೆಸ್ಕಾಂ|ಕೆನರಾ ಬ್ಯಾಂಕ್|ಅಧಿಕಾರಿ|अधिकारी",
+        r"सीबीआई|पुलिस|नारकोटिक्स|कस्टम|प्रवर्तन निदेशालय|केबीसी|सेबी|एसबीआई|आरबीआई|सुप्रीम कोर्ट|हेड ऑफिस|"
+        r"ಸಿಬಿಐ|ಪೊಲೀಸ್|ನಾರ್ಕೋಟಿಕ್ಸ್|ಕಸ್ಟಮ್ಸ್|ಜಾರಿ ನಿರ್ದೇಶನಾಲಯ|ಕೆಬಿಸಿ|ಸೆಬಿ|ಬೆಸ್ಕಾಂ|ಕೆನರಾ ಬ್ಯಾಂಕ್|ಆರ್\u200c?ಬಿಐ|"
+        r"ಸುಪ್ರೀಂ ಕೋರ್ಟ್|ಮುಖ್ಯ ಕಚೇರಿ|ಅಧಿಕಾರಿ|अधिकारी",
     ],
     "URGENCY_THREAT": [
         r"\b(?:urgent(?:ly)?|immediately|asap|right now|at once|last (?:warning|chance|date|day)|expires? (?:today|tonight|in)|"
@@ -35,7 +39,8 @@ LEXICON: Dict[str, List[str]] = {
         r"\d+ (?:ghante|minute) (?:me|mein)|aakhri (?:warning|chance)|takshana|bega|ivattu raatri|\d+ gante (?:olage|alli)|"
         r"kone (?:warning|dina|avakasha)|(?:aaj|ivattu) (?:last|kone)|will be (?:blocked|disconnected|deactivated|closed|cancelled)|"
         r"(?:block|band|cut|deactivate|freeze) ho(?: jayega| jayegi)?|(?:block|cut|freeze|deactivate|cancel) aagutte)\b",
-        r"तुरंत|आज ही|आज रात|जल्दी|आखिरी|ತಕ್ಷಣ|ಇಂದೇ|ಇಂದು ರಾತ್ರಿ|ಬೇಗ|ಕೊನೆಯ ದಿನ",
+        r"तुरंत|आज ही|आज रात|जल्दी|आखिरी|बंद हो जाएगा|सस्पेंड|ತಕ್ಷಣ|ಇಂದೇ|ಇಂದು ರಾತ್ರಿ|ಬೇಗ|ಕೊನೆಯ ದಿನ(?!ಾಂಕ)|"
+        r"ಬ್ಲಾಕ್ ಆಗುತ್ತದೆ|ಬಂದ್ ಆಗುತ್ತದೆ|ಸ್ಥಗಿತ",
     ],
     "ISOLATION_SECRECY": [
         r"\b(?:do ?n[o']?t|never)\s+(?:tell|inform|disconnect|mention|discuss|consult|call|speak|talk|mute|leave|move|share signals)\b[^.!?]{0,40}",
@@ -49,25 +54,31 @@ LEXICON: Dict[str, List[str]] = {
         r"मत (?:बताना|बताइए|कीजिए)[^।]{0,20}|किसी को मत[^।]{0,20}|कॉल काटना मत|ಹೇಳಬೇಡಿ|ಕಟ್ ಮಾಡಬೇಡಿ|ಹೊರಗೆ ಹೋಗಬೇಡಿ",
     ],
     "PAYMENT_DEMAND": [
-        r"\b(?:pay|payment|transfer|deposit|send|remit|recharge|bharo|bhariye|bhejo|bhejiye|bhej do|jama kijiye|jama karo|"
+        r"\b(?:pay|payment|transfer|transform|deposit|send|remit|recharge|bharo|bhariye|bhejo|bhejiye|bhej do|jama kijiye|jama karo|"
         r"kodi|kalisi|haaki|trf|trf to)\b(?:\s+\S+){0,6}?\s*" + AMT,
+        r"\b(?:pay|transfer|transform|deposit|send|remit)\s+(?:an\s+)?amount\s+(?:of\s+)?[\d,]+\b",
         r"\b(?:pay|bharo|bhariye|kodi|kalisi|maadi|karo)\b[^.]{0,50}?\b(?:fee|charges?|tax|duty|deposit|upi)\b",
         r"\b(?:registration|processing|clearance|activation|redelivery|vip|refundable|insurance|security|starter|kit|shipping|"
         r"verification|bail|margin)\s*(?:fee|charges?|deposit|duty|kit|pack)s?\b[^.]{0,30}",
         r"\b(?:safe|secure|verification)\s+(?:rbi\s+)?(?:account|wallet)\b|\brbi (?:safe|secure) account\b",
         r"\b\w+@(?:ybl|okaxis|paytm|oksbi)\b",
         AMT + r"[^.]{0,30}?\b(?:tax|fee|duty|deposit|security|processing|settlement|charge)\b",
-        r"(?:₹|rs\.?)\s?[\d,]+[^.।]{0,40}?(?:ಪಾವತಿಸಿ|ವರ್ಗಾಯಿಸಿ|ಜಮೆ ಮಾಡಿ|ಕಳುಹಿಸಿ|ट्रांसफर करें|जमा करें|भरें|भुगतान करें)",
-        r"(?:ट्रांसफर करें|जमा करें|भुगतान करें|ಪಾವತಿಸಿ|ವರ್ಗಾಯಿಸಿ|ಜಮೆ ಮಾಡಿ)",
+        r"(?:₹|rs\.?)\s?[\d,]+[^.।]{0,40}?(?:ಪಾವತಿಸಿ|ವರ್ಗಾಯಿಸಿ|ಜಮೆ ಮಾಡಿ|ಜಮಾ ಮಾಡಿ|ಕಳುಹಿಸಿ|ಹಾಕಿ|ट्रांसफर करें|जमा करें|भरें|भुगतान करें|डालें)|"
+        r"\b[\d,]+\s*(?:ರೂಪಾಯಿ|रुपये)[^.।]{0,30}?(?:ಪಾವತಿಸಿ|ವರ್ಗಾಯಿಸಿ|ಕಳುಹಿಸಿ|ಹಾಕಿ|ट्रांसफर करें|जमा करें|भेजें)|"
+        r"rbi\s*(?:सेफ|सुरक्षित)\s*अकाउंट|सुरक्षित\s*खाते|ಸುರಕ್ಷಿತ\s*ಖಾತೆ\S*|"
+        r"खाते में\s*(?:डालिए|डालें|भेजें|जमा करें|ट्रांसफर करें)|ಖಾತೆಗೆ\s*(?:ಹಾಕಿ|ವರ್ಗಾಯಿಸಿ|ಕಳುಹಿಸಿ|ಜಮಾ ಮಾಡಿ)",
+        r"(?:ट्रांसफर करें|जमा करें|भुगतान करें|ಪಾವತಿಸಿ|ವರ್ಗಾಯಿಸಿ|ಜಮೆ ಮಾಡಿ|ಜಮಾ ಮಾಡಿ)",
     ],
     "PERSONAL_INFO_REQUEST": [
         r"\b(?:share|send|enter|submit|provide|tell|read out|upload|verify|confirm|daalo|daaliye|bhejo|bhejiye|bataiye|batao|"
         r"bata do|kodi|kalisi|haaki|heli|reply with|whatsapp)\b(?:\s+\S+){0,5}?\s*"
         r"(?:otp|pin|cvv|aadhaar|aadhar|pan\b|password|card number|card details|bank (?:account|details|statement)|account number|"
         r"upi pin|id proof|photo id|net[- ]?banking|customer id|passport|aadhaar copy|debit card number|expiry)",
-        r"\b(?:otp|pin|cvv|aadhaar|aadhar|pan|password|card details|bank details|account number|id proof)\b(?:\s+\S+){0,3}?\s*"
-        r"(?:bataiye|batao|share karo|bhejo|bhejiye|daalo|daaliye|kodi|kalisi|haaki|heli|bhariye)\b",
-        r"आधार[^।]{0,25}(?:भेजें|दर्ज करें|बताएं)|ओटीपी दर्ज|कार्ड नंबर[^।]{0,15}|ಆಧಾರ್[^.]{0,30}(?:ಕಳುಹಿಸಿ|ನೀಡಿ|ನಮೂದಿಸಿ)|ಒಟಿಪಿ ನೀಡಿ|ಒಟಿಪಿ ನಮೂದಿಸಿ",
+        r"\b(?:otp|pin|cvv|aadhaar|aadhar|pan|password|card details|bank details|account number|id proof)\b(?:\s+\S+){0,5}?\s*"
+        r"(?:bataiye|batao|bata\w*|share karo|bhejo|bhejiye|daalo|daaliye|kodi|kalisi|haaki|heli|bhariye)\b",
+        r"(?:ओटीपी|ओ\.टी\.पी\.|पिन|सीवीवी|आधार|बैंक विवरण)(?:\s+\S+){0,4}?\s*(?:बताइए|बताओ|बताएं|दें|शेयर करें|डालें|भेजें|दर्ज करें)|"
+        r"(?:ಓಟಿಪಿ|ಒಟಿಪಿ|ಪಿನ್|ಸಿವಿವಿ|ಆಧಾರ್|ಬ್ಯಾಂಕ್ ವಿವರ)(?:\s+\S+){0,4}?\s*(?:ಹೇಳಿ|ಕೊಡಿ|ಹಾಕಿ|ಕಳುಹಿಸಿ|ನೀಡಿ|ನಮೂದಿಸಿ)|"
+        r"कार्ड नंबर[^।]{0,15}",
     ],
     "SUSPICIOUS_LINK_OR_APP": [
         r"\b(?:bit\.ly|tinyurl\.com|wa\.me|t\.me)/\S+",
@@ -91,7 +102,7 @@ LEXICON: Dict[str, List[str]] = {
         r"work from home|ghar baithe|refunded in full|full refund|poora paisa wapas|waapas sigutte|pre-approved|instant loan|"
         r"bina (?:documents|cibil)|cibil illade|documents illade|reward points|refund of [^.]{0,15} (?:is )?pending|refund pending|"
         r"free (?:premium|recharge|iphone)|lucky draw|mahindra thar|jeete hain|jeet gaya|jeeti|gediddiri|gedditu)\b[^.!]{0,30}",
-        r"घर बैठे|गारंटी|जीते|बधाई|कमाएँ|ಗೆದ್ದಿದ್ದೀರಿ|ಖಚಿತ ಲಾಭ|ಗಳಿಸಿ|ಅಭಿನಂದನೆ|ಬಹುಮಾನ|पूरा पैसा वापस",
+        r"घर बैठे|गारंटी|जीते|बधाई|कमाएँ|ಗೆದ್ದಿದ್ದೀರಿ|ಖಚಿತ ಲಾಭ|ಗಳಿಸಿ|ಅಭಿನಂದನೆ|ಬಹುಮಾನ|पूरा पैसा वापस|वापस मिल जाएगा|लौटा दिया जाएगा|ಪೂರ್ತಿ ಹಣ ವಾಪಸ್|ಹಣ ವಾಪಸ್",
     ],
     "FEAR_LEGAL_CONSEQUENCE": [
         r"\b(?:will|shall|be|face|get)\s+(?:be\s+)?(?:arrest\w*|prosecuted|jailed)\b|\barrest warrant\b|\bwarrant (?:issued|nikal|jaari|barutte)\b|"
@@ -151,6 +162,10 @@ def detect_tactics(text: str) -> List[Span]:
                     continue
                 if tactic in NEGATION_SENSITIVE and _negated(text, s, e):
                     continue
+                if tactic == "FEAR_LEGAL_CONSEQUENCE":
+                    ctx = text[max(0, s - 45) : min(len(text), e + 45)]
+                    if FEAR_NEG.search(ctx):
+                        continue
                 cands.append((s, e, tactic))
     cands.sort(key=lambda c: (-(c[1] - c[0]), PRIORITY.index(c[2]), c[0]))
     chosen: List[tuple] = []

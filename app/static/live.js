@@ -25,7 +25,7 @@
   }
 
   function resetView() {
-    segs.length = 0; lastResult = null;
+    segs.length = 0; lastResult = null; pending = 0; ending = false;
     $("live-lines").innerHTML = ""; $("live-marked").innerHTML = '<span class="muted">Listening…</span>';
     $("live-verdict").innerHTML = ""; $("live-strip").innerHTML = ""; $("live-alarm").hidden = true; $("live-lang-out").textContent = "";
   }
@@ -46,7 +46,10 @@
         else if (m.type === "skip") onSkip();
         else if (m.type === "final") onFinal(m);
       };
-      ws.onclose = () => { if (running) stop(true); };
+      ws.onclose = () => {
+        ws = null;
+        if (running || ending) stop(true);
+      };
     });
   }
 
@@ -115,7 +118,7 @@
       while (frames.length && total - frameMs(frames[0]) > PRE_ROLL_MS && frames.length > 3) frames.shift();
       return;
     }
-    if ((silenceMs >= END_SILENCE_MS && speechMs >= MIN_SPEECH_MS) || total >= MAX_UTTER_MS) flush();
+    if ((silenceMs >= END_SILENCE_MS && speechMs >= MIN_SPEECH_MS && pending < 3) || total >= (pending >= 2 ? MAX_UTTER_MS * 2 : MAX_UTTER_MS)) flush();
     else if (silenceMs >= END_SILENCE_MS) { frames = []; speaking = false; speechMs = 0; } // a click or cough
   }
 
@@ -172,12 +175,19 @@
   }
 
   function stop(socketClosed) {
-    if (!running) return;
-    if (speaking && speechMs >= 300) flush();
+    if (!running && !ending) return;
+    if (running && speaking && speechMs >= 300) flush();
     running = false; ending = !socketClosed;
     cleanup();
     $("live-stop").hidden = true;
-    if (socketClosed) { status("Connection closed."); $("live-mic").disabled = $("live-play").disabled = false; return; }
+    if (socketClosed) {
+      pending = 0; ending = false;
+      for (const s of segs) { if (!s.done) { s.done = true; s.text = s.text || ""; } }
+      renderLines();
+      status(lastResult ? "Connection closed before the call finished." : "Connection closed.");
+      $("live-mic").disabled = $("live-play").disabled = false;
+      return;
+    }
     updatePending(); maybeFinish();
   }
 

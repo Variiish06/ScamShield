@@ -9,53 +9,74 @@ kn|{otp} ನಿಮ್ಮ OTP, {amt} ವಹಿವಾಟಿಗೆ. ಯಾರೊಂ
 en|{bank}: Rs {amt} debited from A/c XX{awb} on {date} via UPI. Ref {ref}. If not done by you, call the number on the back of your card.
 hi-en|{bank}: A/c XX{awb} se {amt} debit hue {date} ko UPI se. Ref {ref}. Agar aapne nahi kiya to card ke peeche diye number par call karein.
 kn-en|{bank}: A/c XX{awb} inda {amt} debit aagide {date} ge UPI inda. Ref {ref}. Neevu maadiddallavaadare card hindina number ge call maadi.
+hi|{bank}: खाते XX{awb} से {date} को UPI द्वारा {amt} डेबिट हुए। Ref {ref}। यदि आपने नहीं किया तो कार्ड के पीछे दिए नंबर पर कॉल करें।
+kn|{bank}: ನಿಮ್ಮ ಖಾತೆ XX{awb} ನಿಂದ {date} ರಂದು UPI ಮೂಲಕ {amt} ಕಡಿತವಾಗಿದೆ. Ref {ref}. ನೀವು ಮಾಡದಿದ್ದರೆ ಕಾರ್ಡ್ ಹಿಂದಿರುವ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ.
 @fam lg_bank_credit legitimate
 en|{bank}: Your account has been credited with {amt} on {date}. Available balance is {bal}. Thank you for banking with us.
 hi-en|{bank}: Aapke account me {amt} credit hue {date} ko. Available balance {bal} hai. Dhanyavaad.
 kn-en|{bank}: Nimma account ge {amt} credit aagide {date} ge. Available balance {bal}. Dhanyavaadagalu.
 kn|{bank}: ನಿಮ್ಮ ಖಾತೆಗೆ {amt} ಜಮೆಯಾಗಿದೆ. ಲಭ್ಯವಿರುವ ಬಾಕಿ {bal}. ಧನ್ಯವಾದಗಳು.
+hi|{bank}: आपके खाते में {amt} जमा हुए हैं। उपलब्ध शेष {bal} है। धन्यवाद।
 @fam lg_emi_reminder legitimate
 en|Reminder: your EMI of {amt} for {bank} home loan is due on {date}. Please keep sufficient balance in your account.
 hi-en|Reminder: aapke {bank} home loan ki {amt} ki EMI {date} ko due hai. Account me sufficient balance rakhein.
 kn-en|Reminder: nimma {bank} home loan EMI {amt} {date} ge due ide. Account alli sufficient balance ittukolli.
+hi|अनुस्मारक: आपके {bank} होम लोन की {amt} की ईएमआई {date} को देय है। कृपया खाते में पर्याप्त बैलेंस रखें।
+kn|ಜ್ಞಾಪನೆ: ನಿಮ್ಮ {bank} ಗೃಹ ಸಾಲದ {amt} ಇಎಂಐ {date} ರಂದು ಬಾಕಿ ಇದೆ. ದಯವಿಟ್ಟು ಖಾತೆಯಲ್ಲಿ ಸಾಕಷ್ಟು ಹಣ ಇರಿಸಿ.
 @fam lg_courier_out legitimate
 en|{courier}: Your shipment {awb} is out for delivery today. Please keep your phone available. Track at the official {courier} app.
 hi-en|{courier}: Aapka shipment {awb} aaj delivery ke liye nikla hai. Phone paas rakhein. {courier} app me track karein.
 kn-en|{courier}: Nimma shipment {awb} ivattu delivery ge hodide. Phone hattira ittukolli. {courier} app alli track maadi.
 hi|{courier}: आपका पार्सल {awb} आज डिलीवरी के लिए निकला है। कृपया फोन पास रखें।
+kn|{courier}: ನಿಮ್ಮ ಪಾರ್ಸೆಲ್ {awb} ಇಂದು ಡೆಲಿವರಿಗೆ ಹೊರಟಿದೆ. ದಯವಿಟ್ಟು ಫೋನ್ ಹತ್ತಿರ ಇಟ್ಟುಕೊಳ್ಳಿ.
 @fam lg_courier_delivered legitimate
 en|Your {merchant} order was delivered at {tm} and signed for by {name}. Rate your delivery experience in the app.
 hi-en|Aapka {merchant} order {tm} ko deliver ho gaya, {name} ne receive kiya. App me delivery rate karein.
 kn-en|Nimma {merchant} order {tm} ge deliver aagide, {name} receive maadiddare. App alli rate maadi.
+hi|आपका {merchant} ऑर्डर {tm} बजे डिलीवर हो गया है और {name_hi} ने प्राप्त किया। ऐप में अनुभव रेट करें।
+kn|ನಿಮ್ಮ {merchant} ಆರ್ಡರ್ {tm} ಕ್ಕೆ ಡೆಲಿವರಿ ಆಗಿದೆ, {name_kn} ಸ್ವೀಕರಿಸಿದ್ದಾರೆ. ಆ್ಯಪ್‌ನಲ್ಲಿ ರೇಟ್ ಮಾಡಿ.
 @fam lg_order_shipped legitimate
 en|Hi {name}, your {merchant} order has been shipped and will arrive by {date}. Order total {amt}. Track it in My Orders.
 hi-en|Hi {name}, aapka {merchant} order ship ho gaya hai, {date} tak pahunchega. Total {amt}. My Orders me track karein.
 kn-en|Hi {name}, nimma {merchant} order ship aagide, {date} ge baruttade. Total {amt}. My Orders alli track maadi.
+hi|नमस्ते {name_hi}, आपका {merchant} ऑर्डर भेज दिया गया है और {date} तक पहुंचेगा। कुल राशि {amt}।
+kn|ನಮಸ್ಕಾರ {name_kn}, ನಿಮ್ಮ {merchant} ಆರ್ಡರ್ ರವಾನಿಸಲಾಗಿದೆ, {date} ಕ್ಕೆ ತಲುಪುತ್ತದೆ. ಒಟ್ಟು {amt}.
 @fam lg_food_order legitimate
 en|Your {merchant} order is being prepared. Delivery partner will reach in {n}0 minutes. Bill amount {amt}. Enjoy your meal!
 hi-en|Aapka {merchant} order ban raha hai. Delivery partner {n}0 minute me pahunchega. Bill {amt}. Enjoy!
 kn-en|Nimma {merchant} order tayaaraguttide. Delivery partner {n}0 nimishadalli baruttare. Bill {amt}. Ruchi aagirali!
+hi|आपका {merchant} ऑर्डर तैयार हो रहा है। डिलीवरी पार्टनर {n}0 मिनट में पहुंचेंगे। बिल {amt}।
+kn|ನಿಮ್ಮ {merchant} ಆರ್ಡರ್ ಸಿದ್ಧವಾಗುತ್ತಿದೆ. ಡೆಲಿವರಿ ಪಾಲುದಾರರು {n}0 ನಿಮಿಷದಲ್ಲಿ ಬರುತ್ತಾರೆ. ಬಿಲ್ {amt}.
 @fam lg_refund_processed legitimate
 en|{merchant}: refund of {amt} for your cancelled order has been initiated to your original payment method. It may take 3-5 working days.
 hi-en|{merchant}: cancel order ka {amt} refund aapke original payment method me bhej diya gaya hai. 3-5 working days lag sakte hain.
 kn-en|{merchant}: cancel aada order ge {amt} refund original payment method ge kalisiddeve. 3-5 working days aagabahudu.
+hi|{merchant}: रद्द किए गए ऑर्डर का {amt} रिफंड मूल भुगतान माध्यम में भेज दिया गया है। 3-5 कार्यदिवस लग सकते हैं।
+kn|{merchant}: ರದ್ದಾದ ಆರ್ಡರ್‌ನ {amt} ರೀಫಂಡ್ ಮೂಲ ಪಾವತಿ ವಿಧಾನಕ್ಕೆ ಕಳುಹಿಸಲಾಗಿದೆ. 3-5 ದಿನ ತೆಗೆದುಕೊಳ್ಳಬಹುದು.
 @fam lg_electricity_bill legitimate
 en|Your electricity bill for consumer no {bill} is {amt} for {units} units. Due date is {date}. You can pay at the nearest office or the official app.
 hi-en|Consumer no {bill} ka bijli bill {units} units ke {amt} hai. Due date {date} hai. Nazdiki office ya official app se bhar sakte hain.
 kn-en|Consumer no {bill} electricity bill {units} units ge {amt}. Due date {date}. Hattira office athava official app alli pay maadabahudu.
 kn|ಗ್ರಾಹಕ ಸಂಖ್ಯೆ {bill} ವಿದ್ಯುತ್ ಬಿಲ್ {units} ಯೂನಿಟ್‌ಗೆ {amt}. ಕೊನೆಯ ದಿನಾಂಕ {date}. ಹತ್ತಿರದ ಕಚೇರಿಯಲ್ಲಿ ಪಾವತಿಸಬಹುದು.
+hi|उपभोक्ता संख्या {bill} का बिजली बिल {units} यूनिट के लिए {amt} है। अंतिम तिथि {date} है। निकटतम कार्यालय या आधिकारिक ऐप से भुगतान करें।
 @fam lg_power_maintenance legitimate
 en|Scheduled maintenance: power supply will be off in {city} on {date} from 10 AM to 2 PM for line work. We regret the inconvenience.
 hi-en|Scheduled maintenance: {city} me {date} ko subah 10 se dopahar 2 baje tak line ke kaam ke liye bijli band rahegi. Asuvidha ke liye khed hai.
 kn-en|Scheduled maintenance: {city} alli {date} ge beligge 10 rindha madhyahna 2 varege line kelasakke vidyut illa. Asoukaryakkaagi kshame.
+hi|निर्धारित रखरखाव: {city_hi} में {date} को सुबह 10 से दोपहर 2 बजे तक बिजली आपूर्ति बंद रहेगी। असुविधा के लिए खेद है।
+kn|ನಿಗದಿತ ನಿರ್ವಹಣೆ: {city_kn} ನಲ್ಲಿ {date} ರಂದು ಬೆಳಿಗ್ಗೆ 10 ರಿಂದ ಮಧ್ಯಾಹ್ನ 2 ರವರೆಗೆ ವಿದ್ಯುತ್ ಪೂರೈಕೆ ಇರುವುದಿಲ್ಲ. ಅನಾನುಕೂಲತೆಗೆ ವಿಷಾದಿಸುತ್ತೇವೆ.
 @fam lg_college legitimate
 en|Dear students, the internal assessment timetable has been uploaded on the college portal. Exams begin on {date}. Carry your ID card.
 hi-en|Dear students, internal assessment ka timetable college portal par upload ho gaya hai. Exams {date} se shuru. ID card saath laayein.
 kn-en|Dear students, internal assessment timetable college portal alli upload aagide. Exams {date} inda shuru. ID card tegedukondu banni.
+hi|प्रिय छात्रों, आंतरिक परीक्षा की समय-सारिणी कॉलेज पोर्टल पर अपलोड हो गई है। परीक्षाएं {date} से शुरू हैं। आईडी कार्ड साथ लाएं।
+kn|ಪ್ರಿಯ ವಿದ್ಯಾರ್ಥಿಗಳೇ, ಆಂತರಿಕ ಪರೀಕ್ಷೆಯ ವೇಳಾಪಟ್ಟಿ ಕಾಲೇಜು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅಪ್ಲೋಡ್ ಆಗಿದೆ. ಪರೀಕ್ಷೆಗಳು {date} ರಂದು ಪ್ರಾರಂಭವಾಗುತ್ತವೆ.
 @fam lg_college_fee legitimate
 en|Dear parent, the semester fee of {amt} is due by {date}. Please pay at the college accounts office or through the official portal. Ignore if already paid.
 hi-en|Dear parent, semester fee {amt} {date} tak due hai. College accounts office ya official portal par bharein. Pehle bhar diya ho to ignore karein.
 kn-en|Dear parent, semester fee {amt} {date} varege due ide. College accounts office athava official portal alli pay maadi. Already kattidre ignore maadi.
+hi|प्रिय अभिभावक, सेमेस्टर शुल्क {amt} {date} तक देय है। कृपया कॉलेज कार्यालय या आधिकारिक पोर्टल पर जमा करें।
+kn|ಪ್ರಿಯ ಪೋಷಕರೇ, ಸೆಮಿಸ್ಟರ್ ಶುಲ್ಕ {amt} {date} ಒಳಗೆ ಬಾಕಿ ಇದೆ. ಕಾಲೇಜು ಕಚೇರಿ ಅಥವಾ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪಾವತಿಸಿ.
 @fam lg_office legitimate
 en|Hi team, the sprint review is at {tm} tomorrow in the {city} office. Please update your tasks before the meeting. Thanks, {name}.
 hi-en|Hi team, kal {tm} par sprint review hai {city} office me. Meeting se pehle apne tasks update kar dena. Thanks, {name}.
@@ -65,31 +86,43 @@ en|Mom, the police came to our house for passport verification today. It was rou
 hi-en|Mummy, aaj police ghar aayi thi passport verification ke liye. Routine tha, documents dekh ke chale gaye. Fikar mat karo.
 kn-en|Amma, ivattu police mane ge bandidru passport verification ge. Routine, documents nodi hodru. Chinte maadabedi.
 kn|ಅಮ್ಮಾ, ಇಂದು ಪೊಲೀಸ್ ಪಾಸ್‌ಪೋರ್ಟ್ ಪರಿಶೀಲನೆಗೆ ಮನೆಗೆ ಬಂದಿದ್ದರು. ಇದು ಸಾಮಾನ್ಯ ಪ್ರಕ್ರಿಯೆ, ಚಿಂತಿಸಬೇಡಿ.
+hi|माँ, आज पासपोर्ट सत्यापन के लिए पुलिस घर आई थी। यह सामान्य जांच थी, कागज देखकर चले गए। चिंता मत करो।
 @fam lg_family_parcel legitimate
 en|{name}, the parcel Dad sent from {city} reached the gate. The courier guy is waiting, can you come down and collect it?
 hi-en|{name}, Papa ne {city} se jo parcel bheja wo gate par aa gaya hai. Courier wala wait kar raha hai, neeche aake le lo?
 kn-en|{name}, Appa {city} inda kaluhisida parcel gate ge bandide. Courier avaru kaaytidare, kelage bandu tegedukolli.
 hi|{name_hi}, पापा ने जो पार्सल भेजा था वो गेट पर आ गया है। नीचे आकर ले लो।
+kn|{name_kn}, ಅಪ್ಪ ಕಳುಹಿಸಿದ ಪಾರ್ಸೆಲ್ ಗೇಟ್ ಬಳಿ ಬಂದಿದೆ. ಡೆಲಿವರಿ ಹುಡುಗ ಕಾಯುತ್ತಿದ್ದಾನೆ, ಕೆಳಗೆ ಬಂದು ತೆಗೆದುಕೊಳ್ಳಿ.
 @fam lg_family_bank legitimate
 en|I went to the {bank} branch today to update my address with Aadhaar. The manager said it will be done in 3 days. Will tell you once it is done.
 hi-en|Aaj {bank} branch gaya tha Aadhaar se address update karne. Manager ne kaha 3 din me ho jayega. Ho jaye to bata dunga.
 kn-en|Ivattu {bank} branch ge hogidde Aadhaar inda address update madalu. Manager 3 dinadalli aagutte antha helidru. Aadmele helthini.
+hi|मैं आज {bank} शाखा में आधार से पता अपडेट कराने गया था। मैनेजर ने कहा कि 3 दिन में हो जाएगा।
+kn|ನಾನು ಇಂದು {bank} ಶಾಖೆಗೆ ಆಧಾರ್ ವಿಳಾಸ ಅಪ್ಡೇಟ್ ಮಾಡಲು ಹೋಗಿದ್ದೆ. 3 ದಿನದಲ್ಲಿ ಆಗುತ್ತದೆ ಎಂದು ಮ್ಯಾನೇಜರ್ ಹೇಳಿದರು.
 @fam lg_govt_scheme legitimate
 en|Information: PM Kisan instalment of {amt} will be credited directly to eligible farmers' bank accounts. Check status only on the official pmkisan.gov.in website.
 hi-en|Suchna: PM Kisan ki {amt} ki kist patra kisanon ke bank account me seedhe aayegi. Status sirf official pmkisan.gov.in par dekhein.
 kn-en|Suchane: PM Kisan {amt} kist arhara rytharige bank account ge nerave baruttade. Status official pmkisan.gov.in alli maatra nodi.
+hi|सूचना: पीएम किसान की {amt} किस्त पात्र किसानों के खाते में सीधे आएगी। स्थिति केवल pmkisan.gov.in पर देखें।
+kn|ಸೂಚನೆ: ಪಿಎಂ ಕಿಸಾನ್ {amt} ಕಂತು ಅರ್ಹ ರೈತರ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ನೇರವಾಗಿ ಬರುತ್ತದೆ. pmkisan.gov.in ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.
 @fam lg_gas_booking legitimate
 en|Your LPG refill booking is confirmed. Cylinder will be delivered on {date}. Pay {amt} to the delivery person after receiving the cylinder.
 hi-en|Aapki LPG refill booking confirm ho gayi. Cylinder {date} ko deliver hoga. Cylinder milne par delivery wale ko {amt} dein.
 kn-en|Nimma LPG refill booking confirm aagide. Cylinder {date} ge deliver aagutte. Cylinder sikkamele delivery avarige {amt} kodi.
+hi|आपकी एलपीजी सिलेंडर बुकिंग पक्की हो गई है। डिलीवरी {date} को होगी। सिलेंडर मिलने पर {amt} का भुगतान करें।
+kn|ನಿಮ್ಮ ಎಲ್‌ಪಿಜಿ ಸಿಲಿಂಡರ್ ಬುಕಿಂಗ್ ಖಚಿತವಾಗಿದೆ. {date} ರಂದು ಡೆಲಿವರಿ ಆಗುತ್ತದೆ. ಸಿಲಿಂಡರ್ ಬಂದ ನಂತರ {amt} ಕೊಡಿ.
 @fam lg_irctc legitimate
 en|IRCTC: Your ticket PNR {awb} from {city} is confirmed. Coach B2, berth 34. Journey date {date}. Happy journey!
 hi-en|IRCTC: Aapka ticket PNR {awb} {city} se confirm hai. Coach B2, berth 34. Journey {date}. Shubh yatra!
 kn-en|IRCTC: Nimma ticket PNR {awb} {city} inda confirm aagide. Coach B2, berth 34. Prayana {date}. Shubha prayana!
+hi|आईआरसीटीसी: {city_hi} से आपका टिकट पीएनआर {awb} कन्फर्म है। यात्रा तिथि {date}। शुभ यात्रा!
+kn|ಐಆರ್‌ಸಿಟಿಸಿ: {city_kn} ದಿಂದ ನಿಮ್ಮ ಟಿಕೆಟ್ ಪಿಎನ್‌ಆರ್ {awb} ಖಚಿತವಾಗಿದೆ. ಪ್ರಯಾಣ ದಿನಾಂಕ {date}. ಶುಭ ಪ್ರಯಾಣ!
 @fam lg_recharge legitimate
 en|Recharge of {amt} successful on your Airtel number. Validity extended by 28 days. Thank you for choosing Airtel.
 hi-en|Aapke Airtel number par {amt} ka recharge safal. Validity 28 din badh gayi. Airtel chunne ke liye dhanyavaad.
 kn-en|Nimma Airtel number ge {amt} recharge yashasvi. Validity 28 dina hechchaagide. Airtel aaytu maadiddakke dhanyavaada.
+hi|आपके नंबर पर {amt} का रिचार्ज सफल रहा। वैधता 28 दिन बढ़ गई है। धन्यवाद।
+kn|ನಿಮ್ಮ ಸಂಖ್ಯೆಗೆ {amt} ರೀಚಾರ್ಜ್ ಯಶಸ್ವಿಯಾಗಿದೆ. ವ್ಯಾಲಿಡಿಟಿ 28 ದಿನ ಹೆಚ್ಚಾಗಿದೆ. ಧನ್ಯವಾದಗಳು.
 @fam lg_insurance legitimate
 en|Dear {name}, your LIC premium of {amt} is due on {date}. You can pay at any LIC branch or the official LIC portal. Grace period applies.
 hi-en|Dear {name}, aapka LIC premium {amt} {date} ko due hai. Kisi bhi LIC branch ya official portal par bhar sakte hain. Grace period milega.
@@ -98,6 +131,8 @@ kn-en|Dear {name}, nimma LIC premium {amt} {date} ge due. Yaavude LIC branch ath
 en|{bank} alert: Never share your OTP, PIN or CVV with anyone. Bank staff will never ask for it. Fraud calls claiming CBI or police arrest are fake. Report at 1930.
 hi-en|{bank} alert: OTP, PIN ya CVV kisi se share na karein. Bank wale kabhi nahi maangte. CBI ya police arrest ke naam par aane wale calls fake hain. 1930 par report karein.
 kn-en|{bank} alert: OTP, PIN athava CVV yarigu share maadabedi. Bank staff keluvudilla. CBI athava police arrest anta baruva calls fake. 1930 ge report maadi.
+hi|{bank} सूचना: अपना ओटीपी, पिन या सीवीवी किसी से साझा न करें। बैंक अधिकारी कभी नहीं पूछते। फर्जी गिरफ्तारी कॉल से सावधान रहें।
+kn|{bank} ಎಚ್ಚರಿಕೆ: ನಿಮ್ಮ ಓಟಿಪಿ, ಪಿನ್ ಅಥವಾ ಸಿವಿವಿ ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಬ್ಯಾಂಕ್ ಸಿಬ್ಬಂದಿ ಕೇಳುವುದಿಲ್ಲ. ನಕಲಿ ಕರೆಗಳ ಬಗ್ಗೆ 1930 ಗೆ ದೂರು ನೀಡಿ.
 @fam lg_police_advisory legitimate
 en|{city} Police advisory: Digital arrest does not exist in Indian law. If anyone threatens you on a video call, disconnect and report at cybercrime.gov.in or 1930.
 hi-en|{city} Police advisory: Digital arrest jaisa koi kaanoon nahi hai. Video call par koi dhamki de to call kaat do aur cybercrime.gov.in ya 1930 par report karo.
@@ -108,6 +143,8 @@ hi|पुलिस सलाह: डिजिटल अरेस्ट जैस
 en|Your cab is arriving in {n} minutes. Driver {name} - KA01 AB {awb}. Share OTP {otp} with the driver only when you board.
 hi-en|Aapki cab {n} minute me aa rahi hai. Driver {name} - KA01 AB {awb}. Baithte waqt hi driver ko OTP {otp} batayein.
 kn-en|Nimma cab {n} nimishadalli baruttide. Driver {name} - KA01 AB {awb}. Kulitaaga maatra driver ge OTP {otp} heli.
+hi|आपकी कैब {n} मिनट में आ रही है। बैठने पर ही ड्राइवर को ओटीपी {otp} बताएं।
+kn|ನಿಮ್ಮ ಕ್ಯಾಬ್ {n} ನಿಮಿಷದಲ್ಲಿ ಬರುತ್ತಿದೆ. ಕ್ಯಾಬ್ ಹತ್ತಿದಾಗ ಮಾತ್ರ ಚಾಲಕರಿಗೆ ಓಟಿಪಿ {otp} ಹೇಳಿ.
 @fam lg_doctor legitimate
 en|Dr {name}'s clinic: your appointment is confirmed for {date} at {tm}. Please carry your previous reports. Reply CANCEL to cancel.
 hi-en|Dr {name} clinic: aapka appointment {date} ko {tm} par confirm hai. Pichli reports saath layein. Cancel ke liye CANCEL reply karein.
@@ -120,10 +157,14 @@ kn-en|October salary {amt} nimma {bank} account ge credit aagide. HR portal inda
 en|UIDAI: You can update your address in Aadhaar online at myaadhaar.uidai.gov.in or visit the nearest Aadhaar centre. UIDAI never asks for OTP over phone.
 hi-en|UIDAI: Aap Aadhaar me address myaadhaar.uidai.gov.in par ya nazdiki Aadhaar kendra jaakar update kar sakte hain. UIDAI phone par OTP nahi maangta.
 kn-en|UIDAI: Aadhaar alli address myaadhaar.uidai.gov.in alli athava hattira Aadhaar kendradalli update maadabahudu. UIDAI phone alli OTP keluvudilla.
+hi|यूआईडीएआई: आधार में पता केवल आधिकारिक पोर्टल या आधार केंद्र पर अपडेट करें। यूआईडीएआई फोन पर ओटीपी नहीं मांगता।
+kn|ಯುಐಡಿಎಐ: ಆಧಾರ್ ವಿಳಾಸವನ್ನು ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಅಥವಾ ಆಧಾರ್ ಕೇಂದ್ರದಲ್ಲಿ ಅಪ್ಡೇಟ್ ಮಾಡಿ. ಯುಐडीएಐ ಫೋನ್‌ನಲ್ಲಿ ಓಟಿಪಿ ಕೇಳುವುದಿಲ್ಲ.
 @fam lg_traffic legitimate
 en|{city} Traffic Police: A challan of {amt} has been generated for vehicle KA01 AB {awb}. Check details only on the official echallan website. Pay within 60 days.
 hi-en|{city} Traffic Police: Gadi KA01 AB {awb} ka {amt} ka challan bana hai. Details sirf official echallan website par dekhein. 60 din me bharein.
 kn-en|{city} Traffic Police: Vahana KA01 AB {awb} ge {amt} challan aagide. Details official echallan website alli nodi. 60 dinagalalli pay maadi.
+hi|{city_hi} ट्रैफिक पुलिस: वाहन KA01 AB {awb} का {amt} का चालान बना है। विवरण केवल आधिकारिक ई-चालान वेबसाइट पर देखें।
+kn|{city_kn} ಸಂಚಾರ ಪೊಲೀಸ್: ವಾಹನ KA01 AB {awb} ಗೆ {amt} ಚಲನ್ ಆಗಿದೆ. ಅಧಿಕೃತ ಇ-ಚಲನ್ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಮಾತ್ರ ಪರಿಶೀಲಿಸಿ.
 @fam lg_friend_chat legitimate
 en|Bro, did you see the news about that digital arrest scam? Some uncle in {city} almost lost {amt}. Tell your grandparents to be careful.
 hi-en|Bhai, digital arrest scam ki news dekhi? {city} me ek uncle ke {amt} lagbhag chale gaye the. Apne dada-dadi ko bata dena.
@@ -136,6 +177,8 @@ kn-en|Hey {name}, movie tickets ge UPI inda {amt} kalisiddini. {bank} app nodi b
 en|Dear customer, your periodic KYC update is due. Please visit your {bank} home branch with Aadhaar and PAN copies before {date}. No online link or OTP is required.
 hi-en|Priya grahak, aapka periodic KYC update due hai. {date} se pehle {bank} branch me Aadhaar aur PAN copy ke saath aayein. Koi link ya OTP nahi chahiye.
 kn-en|Gauravanvita graahaka, nimma periodic KYC update due ide. {date} modalu {bank} branch ge Aadhaar mattu PAN copy jote banni. Yaavude link athava OTP beda.
+hi|प्रिय ग्राहक, आपका केवाईसी अपडेट बाकी है। कृपया {date} से पहले {bank} शाखा में आधार और पैन की कॉपी लेकर आएं। कोई लिंक या ओटीपी आवश्यक नहीं है।
+kn|ಆತ್ಮೀಯ ಗ್ರಾಹಕರೇ, ನಿಮ್ಮ ಕೆವೈಸಿ ನವೀಕರಣ ಬಾಕಿ ಇದೆ. ದಯವಿಟ್ಟು {date} ಒಳಗೆ {bank} ಶಾಖೆಗೆ ಆಧಾರ್ ಮತ್ತು ಪ್ಯಾನ್ ಪ್ರತಿ ತೆಗೆದುಕೊಂಡು ಬನ್ನಿ. ಯಾವುದೇ ಓಟಿಪಿ ಬೇಕಾಗಿಲ್ಲ.
 @fam lg_job_offer legitimate
 en|Hi {name}, congratulations on clearing the interviews! Your offer letter from our {city} office is attached. Please reply with a signed copy by {date}.
 hi-en|Hi {name}, interviews clear karne par badhai! {city} office ka offer letter attach hai. {date} tak signed copy reply karein.
@@ -144,3 +187,17 @@ kn-en|Hi {name}, interviews clear maadiddakke abhinandane! {city} office offer l
 en|Market update: Sensex closed {n}00 points higher today. Mutual fund investments are subject to market risks. Read all scheme documents carefully.
 hi-en|Market update: Sensex aaj {n}00 points upar band hua. Mutual fund investments market risks ke adheen hain. Scheme documents dhyaan se padhein.
 kn-en|Market update: Sensex ivattu {n}00 points mele close aagide. Mutual fund investment market risk ge olagagide. Scheme documents odi.
+hi|बाजार अपडेट: सेंसेक्स आज {n}00 अंक ऊपर बंद हुआ। म्यूचुअल फंड निवेश बाजार जोखिम के अधीन हैं।
+kn|ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿ: ಸೆನ್ಸೆಕ್ಸ್ ಇಂದು {n}00 ಅಂಶಗಳಷ್ಟು ಏರಿಕೆ ಕಂಡಿದೆ. ಮ್ಯೂಚುವಲ್ ಫಂಡ್ ಹೂಡಿಕೆ ಮಾರುಕಟ್ಟೆ ಅಪಾಯಕ್ಕೆ ಒಳಪಟ್ಟಿದೆ.
+@fam lg_call_bank_support legitimate
+en|Hello, calling from {bank} branch regarding your new passbook. Please collect it at the counter with your ID. We never ask for OTP or PIN over the phone.
+hi-en|Hello, {bank} branch se bol raha hoon aapki new passbook ke baare me. Counter par ID ke saath le jaiye. Hum phone par kabhi OTP ya PIN nahi maangte.
+kn-en|Hello, {bank} branch inda maatadtidini nimma hosa passbook bagge. Counter alli ID jote tegedukolli. Naavu phone alli OTP ya PIN keluvudilla.
+hi|नमस्ते, मैं {bank} शाखा से आपकी नई पासबुक के लिए बोल रहा हूँ। कृपया काउंटर से ले जाएं। हम फोन पर कभी ओटीपी या पिन नहीं पूछते।
+kn|ನಮಸ್ಕಾರ, ನಾನು {bank} ಶಾಖೆಯಿಂದ ನಿಮ್ಮ ಹೊಸ ಪಾಸ್‌ಬುಕ್ ಬಗ್ಗೆ ಕರೆ ಮಾಡಿದ್ದೇನೆ. ಬ್ಯಾಂಕ್ ಕೌಂಟರ್‌ನಲ್ಲಿ ತೆಗೆದುಕೊಳ್ಳಿ. ನಾವು ಫೋನ್‌ನಲ್ಲಿ ಓಟಿಪಿ ಕೇಳುವುದಿಲ್ಲ.
+@fam lg_call_courier_confirm legitimate
+en|Hello {name}, I am the {merchant} delivery boy at your apartment gate with your COD parcel. Should I leave it with the security guard?
+hi-en|Hello {name}, main {merchant} delivery boy bol raha hoon, gate par khada hoon aapka parcel leke. Security guard ke paas rakh doon?
+kn-en|Hello {name}, naanu {merchant} delivery boy, gate hattira bandiddini nimma parcel thagondu. Security guard hattira kodala?
+hi|नमस्ते {name_hi}, मैं {merchant} डिलीवरी बॉय गेट पर खड़ा हूँ। आपका पार्सल सुरक्षा गार्ड के पास रख दूँ?
+kn|ನಮಸ್ಕಾರ {name_kn}, ನಾನು {merchant} ಡೆಲಿವರಿ ಹುಡುಗ ಗೇಟ್ ಬಳಿ ಇದ್ದೇನೆ. ನಿಮ್ಮ ಪಾರ್ಸೆಲ್ ಸೆಕ್ಯುರಿಟಿ ಹತ್ತಿರ ಕೊಡಲಾ?

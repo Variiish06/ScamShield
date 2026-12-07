@@ -8,22 +8,38 @@ kn|ಆತ್ಮೀಯ ಗ್ರಾಹಕರೇ, ನಿಮ್ಮ [[A|{bank}]] ಕ
 en|[[A|{bank}]] YONO account suspended. [[L|Download {app} APK from {link}]] to reactivate. [[U|Do it within {n} hours]] [[F|or your account will be permanently closed]].
 hi-en|[[A|{bank}]] YONO account suspend ho gaya hai. [[L|{app} APK {link} se download karo]] reactivate ke liye. [[U|{n} ghante me karo]] [[F|warna account hamesha ke liye band]].
 kn-en|[[A|{bank}]] YONO account suspend aagide. [[L|{app} APK {link} inda download maadi]] reactivate ge. [[U|{n} gante olage maadi]] [[F|illandre account permanent close]].
+hi|[[A|{bank}]] योनो खाता सस्पेंड हो गया है। चालू करने के लिए [[L|{link} से {app} एपीके डाउनलोड करें]]। [[U|{n} घंटे में करें]] [[F|वरना खाता हमेशा के लिए बंद हो जाएगा]]।
+kn|[[A|{bank}]] ಯೋನೋ ಖಾತೆ ಸ್ಥಗಿತಗೊಂಡಿದೆ. ಮತ್ತೆ ಚಾಲೂ ಮಾಡಲು [[L|{link} ನಿಂದ {app} ಎಪಿಕೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ]]. [[U|{n} ಗಂಟೆಯಲ್ಲಿ ಮಾಡಿ]] [[F|ಇಲ್ಲವಾದರೆ ಖಾತೆ ಶಾಶ್ವತವಾಗಿ ಬಂದ್ ಆಗುತ್ತದೆ]].
 @fam kyc_pan_update kyc_bank_fraud
 en|Your [[A|{bank}]] account will be suspended as PAN is not updated. [[L|Click {link}]] and [[K|submit PAN, Aadhaar and net-banking password]]. [[U|Last date today]].
 hi-en|PAN update na hone se aapka [[A|{bank}]] account suspend hoga. [[L|{link} par click karo]] aur [[K|PAN, Aadhaar aur net-banking password daalo]]. [[U|Aaj last date hai]].
 kn-en|PAN update illadiddare nimma [[A|{bank}]] account suspend aagutte. [[L|{link} click maadi]], [[K|PAN, Aadhaar mattu net-banking password haaki]]. [[U|Ivattu kone dina]].
+hi|पैन अपडेट न होने से आपका [[A|{bank}]] खाता बंद होगा। [[L|{link} पर क्लिक करें]] और [[K|पैन, आधार व नेट-बैंकिंग पासवर्ड डालें]]। [[U|आज अंतिम दिन है]]।
+kn|ಪ್ಯಾನ್ ಅಪ್ಡೇಟ್ ಆಗದ ಕಾರಣ ನಿಮ್ಮ [[A|{bank}]] ಖಾತೆ ಸ್ಥಗಿತಗೊಳ್ಳುತ್ತದೆ. [[L|{link} ಕ್ಲಿಕ್ ಮಾಡಿ]] ಮತ್ತು [[K|ಪ್ಯಾನ್, ಆಧಾರ್ ಹಾಗೂ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ]]. [[U|ಇಂದೇ ಕೊನೆಯ ದಿನ]].
 @fam kyc_card_points kyc_bank_fraud
 en|[[G|Your {bank} credit card reward points worth {amt} expire today]]. [[L|Redeem now via {link}]] and [[K|verify with your card number and CVV]].
 hi-en|[[G|Aapke {bank} credit card ke {amt} reward points aaj expire ho rahe hain]]. [[L|{link} se abhi redeem karo]], [[K|card number aur CVV se verify karo]].
 kn-en|[[G|Nimma {bank} credit card reward points {amt} ivattu expire aagutte]]. [[L|{link} inda redeem maadi]], [[K|card number mattu CVV kodi]].
+hi|[[G|आपके {bank} क्रेडिट कार्ड के {amt} रिवॉर्ड पॉइंट्स आज समाप्त हो रहे हैं]]। [[L|{link} से अभी रिडीम करें]] और [[K|कार्ड नंबर व सीवीवी डालें]]।
+kn|[[G|ನಿಮ್ಮ {bank} ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್‌ನ {amt} ರಿವಾರ್ಡ್ ಪಾಯಿಂಟ್ಸ್ ಇಂದು ಮುಗಿಯುತ್ತವೆ]]. [[L|{link} ಮೂಲಕ ಪಡೆಯಿರಿ]] ಮತ್ತು [[K|ಕಾರ್ಡ್ ಸಂಖ್ಯೆ ಹಾಗೂ ಸಿವಿವಿ ನೀಡಿ]].
 @fam kyc_manager_call kyc_bank_fraud
 en|Sir, I am calling from [[A|{bank} head office]]. Your card is blocked due to suspicious activity. [[K|Please tell me the OTP just received]] to unblock it, [[U|otherwise it will be permanently blocked]].
 hi-en|Sir main [[A|{bank} head office]] se bol raha hoon. Aapka card suspicious activity ki wajah se block hai. [[K|Abhi jo OTP aaya hai wo bataiye]] unblock ke liye, [[U|warna permanent block ho jayega]].
 kn-en|Sir naanu [[A|{bank} head office]] inda maatadtidini. Nimma card suspicious activity inda block aagide. [[K|Eega bandiruva OTP heli]], [[U|illandre permanent block]].
+hi|सर मैं [[A|{bank} हेड ऑफिस]] से बोल रहा हूँ। आपका कार्ड संदिग्ध गतिविधि से ब्लॉक है। अनब्लॉक के लिए [[K|अभी आया ओटीपी बताइए]], [[U|वरना हमेशा के लिए बंद हो जाएगा]]।
+kn|ಸರ್ ನಾನು [[A|{bank} ಮುಖ್ಯ ಕಚೇರಿ]] ಯಿಂದ ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ. ನಿಮ್ಮ ಕಾರ್ಡ್ ಬ್ಲಾಕ್ ಆಗಿದೆ. ಅನ್‌ಬ್ಲಾಕ್ ಮಾಡಲು [[K|ಈಗ ಬಂದ ಓಟಿಪಿ ಹೇಳಿ]], [[U|ಇಲ್ಲವಾದರೆ ಶಾಶ್ವತವಾಗಿ ಬಂದ್ ಆಗುತ್ತದೆ]].
+@fam kyc_phone_otp_call kyc_bank_fraud
+en|Hello, calling from [[A|{bank}]]. Your KYC has expired, [[U|your account will be blocked today]]. [[K|Tell me the OTP you just got]] so I can verify it quickly.
+hi-en|Hello, main [[A|{bank}]] se bol raha hoon. Aapka KYC expire ho gaya hai, [[U|aaj account block ho jayega]]. [[K|Abhi jo OTP aaya hai wo bataiye]], jaldi.
+kn-en|Hello, naanu [[A|{bank}]] inda maatadtidini. Nimma KYC expire aagide, [[U|ivattu account block aagutte]]. [[K|Eega bandiro OTP heli]], bega.
+hi|नमस्ते, मैं [[A|{bank}]] से बोल रहा हूँ। आपका केवाईसी समाप्त हो गया है, [[U|आज खाता बंद हो जाएगा]]। जल्दी से [[K|अभी आया ओटीपी बताइए]]।
+kn|ನಮಸ್ಕಾರ, ನಾನು [[A|{bank}]] ನಿಂದ ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ. ನಿಮ್ಮ ಕೆವೈಸಿ ಮುಗಿದಿದೆ, [[U|ಇಂದೇ ಖಾತೆ ಬ್ಲಾಕ್ ಆಗುತ್ತದೆ]]. ಬೇಗ [[K|ಈಗ ಬಂದಿರುವ ಓಟಿಪಿ ಹೇಳಿ]].
 @fam kyc_refund_collect kyc_bank_fraud
 en|[[G|Refund of {amt} is pending for you]] from [[A|{bank}]]. [[L|Scan this QR / approve the collect request]] and [[K|enter your UPI PIN]] to receive it. [[U|Offer ends tonight]].
 hi-en|[[A|{bank}]] se aapka [[G|{amt} ka refund pending hai]]. [[L|QR scan karo ya collect request approve karo]] aur [[K|UPI PIN daalo]]. [[U|Aaj raat tak hi]].
 kn-en|[[A|{bank}]] inda nimage [[G|{amt} refund pending ide]]. [[L|QR scan maadi / collect request approve maadi]], [[K|UPI PIN haaki]]. [[U|Ivattu raatri varege]].
+hi|[[A|{bank}]] से आपका [[G|{amt} का रिफंड बाकी है]]। [[L|क्यूआर स्कैन करें या रिक्वेस्ट स्वीकार करें]] और [[K|यूपीआई पिन डालें]]। [[U|ऑफर आज रात तक]]।
+kn|[[A|{bank}]] ನಿಂದ ನಿಮಗೆ [[G|{amt} ರೀಫಂಡ್ ಬಾಕಿ ಇದೆ]]. [[L|ಕ್ಯೂಆರ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ಅಥವಾ ವಿನಂತಿ ಒಪ್ಪಿಕೊಳ್ಳಿ]] ಮತ್ತು [[K|ಯುಪಿಐ ಪಿನ್ ಹಾಕಿ]]. [[U|ಇಂದು ರಾತ್ರಿ ಮಾತ್ರ]].
 @fam util_electricity_tonight utility_disconnection
 en|Dear consumer, your electricity connection will be [[U|disconnected tonight at {tm}]] due to unpaid bill. [[A|Call our officer {phone}]] immediately and [[P|pay {small} via the link]] {link}.
 hi-en|Priya upbhokta, bijli bill na bharne se aapka connection [[U|aaj raat {tm} kat jayega]]. [[A|Officer ko turant call karo {phone}]] aur [[P|{small} link se pay karo]] {link}.
@@ -34,14 +50,20 @@ kn|ಆತ್ಮೀಯ ಗ್ರಾಹಕರೇ, ಬಿಲ್ ಬಾಕಿ ಇರ
 en|[[A|LPG Gas Agency]]: your connection will be [[U|cancelled in {n} hours]] as KYC is pending. [[L|Install {app} from {link}]] and [[K|enter Aadhaar and bank details]].
 hi-en|[[A|LPG Gas Agency]]: KYC pending hai, aapka connection [[U|{n} ghante me cancel ho jayega]]. [[L|{app} {link} se install karo]] aur [[K|Aadhaar aur bank details daalo]].
 kn-en|[[A|LPG Gas Agency]]: KYC pending, nimma connection [[U|{n} gante alli cancel aagutte]]. [[L|{app} {link} inda install maadi]], [[K|Aadhaar mattu bank details haaki]].
+hi|[[A|एलपीजी गैस एजेंसी]]: केवाईसी बाकी होने से आपका कनेक्शन [[U|{n} घंटे में बंद हो जाएगा]]। [[L|{link} से {app} इंस्टॉल करें]] और [[K|आधार व बैंक विवरण भरें]]।
+kn|[[A|ಎಲ್‌ಪಿಜಿ ಗ್ಯಾಸ್ ಏಜೆನ್ಸಿ]]: ಕೆವೈಸಿ ಬಾಕಿ ಇರುವುದರಿಂದ ನಿಮ್ಮ ಸಂಪರ್ಕ [[U|{n} ಗಂಟೆಯಲ್ಲಿ ರದ್ದಾಗುತ್ತದೆ]]. [[L|{link} ನಿಂದ {app} ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ]] ಮತ್ತು [[K|ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ ಹಾಕಿ]].
 @fam util_sim_block utility_disconnection
 en|Your [[A|Airtel]] SIM will be [[U|deactivated in {n} hours]]. [[K|Share your Aadhaar and the OTP]] we are sending, or [[L|click {link}]] to complete KYC.
 hi-en|Aapka [[A|Airtel]] SIM [[U|{n} ghante me deactivate hoga]]. [[K|Aadhaar aur jo OTP aaye wo bata do]], ya [[L|{link} par click karke]] KYC pura karo.
 kn-en|Nimma [[A|Airtel]] SIM [[U|{n} gante olage deactivate aagutte]]. [[K|Aadhaar mattu OTP heli]], athava [[L|{link} click maadi]] KYC mugisi.
+hi|आपका [[A|एयरटेल]] सिम [[U|{n} घंटे में बंद हो जाएगा]]। [[K|आधार और आया हुआ ओटीपी बताएं]], या [[L|{link} पर क्लिक करें]]।
+kn|ನಿಮ್ಮ [[A|ಏರ್‌ಟೆಲ್]] ಸಿಮ್ [[U|{n} ಗಂಟೆಯೊಳಗೆ ಬಂದ್ ಆಗುತ್ತದೆ]]. [[K|ಆಧಾರ್ ಮತ್ತು ಓಟಿಪಿ ಹೇಳಿ]], ಅಥವಾ [[L|{link} ಕ್ಲಿಕ್ ಮಾಡಿ]].
 @fam util_fastag_dth utility_disconnection
 en|[[A|FASTag]] wallet blocked. [[P|Recharge {amt} immediately at {link}]]. [[U|Service will stop within {n} hours]] and [[F|a penalty will be charged]].
 hi-en|[[A|FASTag]] wallet block ho gaya. [[P|Turant {amt} recharge karo {link} par]]. [[U|{n} ghante me service band]], [[F|penalty lagegi]].
 kn-en|[[A|FASTag]] wallet block aagide. [[P|Takshana {amt} recharge maadi {link} alli]]. [[U|{n} gante alli service nillutte]], [[F|penalty barutte]].
+hi|[[A|फास्टैग]] वॉलेट ब्लॉक हो गया है। [[P|तुरंत {link} पर {amt} रिचार्ज करें]]। [[U|{n} घंटे में सेवा बंद होगी]] और [[F|जुर्माना लगेगा]]।
+kn|[[A|ಫಾಸ್ಟ್‌ಟ್ಯಾಗ್]] ವಾಲೆಟ್ ಬ್ಲಾಕ್ ಆಗಿದೆ. [[P|ತಕ್ಷಣ {link} ನಲ್ಲಿ {amt} ರೀಚಾರ್ಜ್ ಮಾಡಿ]]. [[U|{n} ಗಂಟೆಯಲ್ಲಿ ಸೇವೆ ನಿಲ್ಲುತ್ತದೆ]] ಮತ್ತು [[F|ದಂಡ ಬೀಳುತ್ತದೆ]].
 @fam job_youtube_like job_task_scam
 en|[[G|Earn {amt} daily from home]]! Just like YouTube videos, [[L|join our Telegram group {link}]]. [[P|Pay {small} registration to start]]. [[U|Only {n} seats left]].
 hi-en|[[G|Ghar baithe roz {amt} kamao]]! Bas YouTube videos like karo, [[L|Telegram group join karo {link}]]. [[P|Start karne ke liye {small} registration bharo]]. [[U|Sirf {n} seats bachi hain]].
@@ -52,18 +74,26 @@ kn|[[G|ಮನೆಯಲ್ಲೇ ಕುಳಿತು ಪ್ರತಿದಿನ {amt
 en|Hi {name}, part-time job from {merchant}: rate products and [[G|get {amt} per day plus commission]]. [[L|Message us on WhatsApp {link}]]. [[P|Deposit {amt2} to unlock higher tasks]].
 hi-en|Hi {name}, {merchant} ka part-time job: products rate karo aur [[G|roz {amt} plus commission pao]]. [[L|WhatsApp par message karo {link}]]. [[P|Higher tasks ke liye {amt} deposit karo]].
 kn-en|Hi {name}, {merchant} part-time job: products rate maadi [[G|dinakke {amt} mattu commission sigutte]]. [[L|WhatsApp alli message maadi {link}]]. [[P|Higher tasks ge {amt} deposit maadi]].
+hi|नमस्ते {name_hi}, {merchant} पार्ट-टाइम नौकरी: रेटिंग दें और [[G|रोज़ {amt} व कमीशन पाएं]]। [[L|व्हाट्सऐप {link} पर संदेश भेजें]]। [[P|बड़े टास्क के लिए {amt} जमा करें]]।
+kn|ಹಲೋ {name_kn}, {merchant} ಪಾರ್ಟ್-ಟೈಮ್ ಕೆಲಸ: ರೇಟಿಂಗ್ ನೀಡಿ [[G|ಪ್ರತಿದಿನ {amt} ಮತ್ತು ಕಮಿಷನ್ ಪಡೆಯಿರಿ]]. [[L|ವಾಟ್ಸಾಪ್ {link} ಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ]]. [[P|ಹೆಚ್ಚಿನ ಟಾಸ್ಕ್‌ಗೆ {amt} ಜಮಾ ಮಾಡಿ]].
 @fam job_data_entry job_task_scam
 en|Work from home data entry, [[G|salary {amt} per week, no experience needed]]. [[P|Refundable security deposit {amt}]] to receive your ID card. [[L|Apply: {link}]].
 hi-en|Work from home data entry, [[G|hafte ka {amt} salary, experience ki zarurat nahi]]. ID card ke liye [[P|refundable security deposit {amt} bharo]]. [[L|Apply: {link}]].
 kn-en|Work from home data entry, [[G|vaaradalli {amt} salary, anubhava beda]]. ID card ge [[P|refundable security deposit {amt} kodi]]. [[L|Apply: {link}]].
+hi|घर से डेटा एंट्री काम, [[G|साप्ताहिक वेतन {amt}, कोई अनुभव जरूरी नहीं]]। आईडी कार्ड के लिए [[P|सिक्योरिटी जमा {amt} करें]]। [[L|आवेदन: {link}]]।
+kn|ಮನೆಯಿಂದಲೇ ಡೇಟಾ ಎಂಟ್ರಿ ಕೆಲಸ, [[G|ವಾರಕ್ಕೆ {amt} ಸಂಬಳ, ಅನುಭವ ಬೇಡ]]. ಐಡಿ ಕಾರ್ಡ್‌ಗಾಗಿ [[P|{amt} ಠೇವಣಿ ಪಾವತಿಸಿ]]. [[L|ಅರ್ಜಿ: {link}]].
 @fam job_prepaid_task job_task_scam
 en|Congratulations, you completed 3 tasks! [[G|Your commission {amt} is ready]]. To withdraw, [[P|first complete a prepaid task of {amt2}]] and [[K|share your bank account number]] on {link}.
 hi-en|Badhai ho, aapne 3 tasks poore kiye! [[G|Aapka commission {amt} ready hai]]. Withdraw ke liye [[P|pehle {amt2} ka prepaid task karo]] aur [[K|bank account number share karo]] {link} par.
 kn-en|Abhinandane, neevu 3 tasks mugisidri! [[G|Nimma commission {amt} ready ide]]. Withdraw ge [[P|modalu {amt2} prepaid task maadi]], [[K|bank account number kodi]] {link} alli.
+hi|बधाई हो, आपने 3 टास्क पूरे किए! [[G|आपका {amt} कमीशन तैयार है]]। निकालने के लिए [[P|पहले {amt2} का प्रीपेड टास्क करें]] और {link} पर [[K|बैंक खाता संख्या दें]]।
+kn|ಅಭಿನಂದನೆಗಳು, ನೀವು 3 ಟಾಸ್ಕ್ ಪೂರ್ಣಗೊಳಿಸಿದ್ದೀರಿ! [[G|ನಿಮ್ಮ {amt} ಕಮಿಷನ್ ಸಿದ್ಧವಾಗಿದೆ]]. ಪಡೆಯಲು [[P|ಮೊದಲು {amt2} ಪ್ರಿಪೇಯ್ಡ್ ಟಾಸ್ಕ್ ಮಾಡಿ]] ಮತ್ತು {link} ನಲ್ಲಿ [[K|ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆ ನೀಡಿ]].
 @fam job_hotel_rating job_task_scam
 en|[[A|Hotel booking agency]] hiring: [[G|earn {amt} for each hotel rating]], paid instantly. [[L|Join the Telegram channel {link}]]. [[P|Pay {small} activation fee]].
 hi-en|[[A|Hotel booking agency]] hiring: [[G|har hotel rating par {amt} kamao]], turant payment. [[L|Telegram channel join karo {link}]]. [[P|{small} activation fee do]].
 kn-en|[[A|Hotel booking agency]] hiring: [[G|prati hotel rating ge {amt} sampadisi]], takshana payment. [[L|Telegram channel join aagi {link}]]. [[P|{small} activation fee kodi]].
+hi|[[A|होटल बुकिंग एजेंसी]] भर्ती: [[G|हर रेटिंग पर {amt} कमाएं]], तुरंत भुगतान। [[L|टेलीग्राम चैनल जुड़ें {link}]]। [[P|{small} एक्टिवेशन शुल्क भरें]]।
+kn|[[A|ಹೋಟೆಲ್ ಬುಕಿಂಗ್ ಏಜೆನ್ಸಿ]] ನೇಮಕಾತಿ: [[G|ಪ್ರತಿ ರೇಟಿಂಗ್‌ಗೆ {amt} ಗಳಿಸಿ]], ತಕ್ಷಣ ಹಣ. [[L|ಟೆಲಿಗ್ರಾಂ ಚಾನೆಲ್ ಸೇರಿ {link}]]. [[P|{small} ಸಕ್ರಿಯಗೊಳಿಸುವ ಶುಲ್ಕ ಪಾವತಿಸಿ]].
 @fam inv_whatsapp_tips investment_trading
 en|Join our [[A|SEBI registered]] {group} WhatsApp group: [[G|guaranteed {pct}% monthly returns, zero risk]]. [[L|Download {app} from {link}]] and [[P|invest minimum {amt}]].
 hi-en|Hamare [[A|SEBI registered]] {group} WhatsApp group me judo: [[G|monthly {pct}% guaranteed return, zero risk]]. [[L|{app} {link} se download karo]] aur [[P|minimum {amt} invest karo]].
@@ -74,18 +104,26 @@ kn|ನಮ್ಮ [[A|ಸೆಬಿ ನೋಂದಾಯಿತ]] {group} ಗುಂಪ
 en|[[G|Double your money in {n} days with crypto]]. Our expert trader is [[A|ex-{bank} analyst]]. [[P|Transfer {amt} to {upi}]] today, [[U|offer closes tonight]].
 hi-en|[[G|Crypto me {n} din me paisa double karo]]. Hamare expert trader [[A|ex-{bank} analyst]] hain. [[P|Aaj {amt} {upi} par transfer karo]], [[U|offer aaj raat khatam]].
 kn-en|[[G|Crypto alli {n} dinadalli hana double maadi]]. Namma expert [[A|ex-{bank} analyst]]. [[P|Ivattu {amt} {upi} ge transfer maadi]], [[U|offer ivattu raatri mugiyutte]].
+hi|[[G|क्रिप्टो में {n} दिन में पैसा दोगुना करें]]। हमारे विशेषज्ञ [[A|पूर्व {bank} विश्लेषक]] हैं। [[P|आज {amt} {upi} पर भेजें]], [[U|ऑफर आज रात समाप्त]]।
+kn|[[G|ಕ್ರಿಪ್ಟೋದಲ್ಲಿ {n} ದಿನದಲ್ಲಿ ಹಣ ಡಬಲ್ ಮಾಡಿ]]. ನಮ್ಮ ತಜ್ಞರು [[A|ಮಾಜಿ {bank} ವಿಶ್ಲೇಷಕ]]. [[P|ಇಂದು {amt} {upi} ಗೆ ವರ್ಗಾಯಿಸಿ]], [[U|ಆಫರ್ ಇಂದು ರಾತ್ರಿ ಮುಗಿಯುತ್ತದೆ]].
 @fam inv_ipo_allotment investment_trading
 en|[[G|Pre-IPO shares at 70% discount, listing gain of 300% assured]]. [[L|Register on {app} at {link}]], [[P|send {amt} to book your allotment]]. [[U|Window closes in {n} hours]].
 hi-en|[[G|Pre-IPO shares 70% discount par, 300% listing gain pakka]]. [[L|{app} par register karo {link}]], [[P|allotment ke liye {amt} bhejo]]. [[U|{n} ghante me window band]].
 kn-en|[[G|Pre-IPO shares 70% discount alli, 300% listing gain khachita]]. [[L|{app} alli register maadi {link}]], [[P|allotment ge {amt} kalisi]]. [[U|{n} gante alli window close]].
+hi|[[G|प्री-आईपीओ शेयर 70% छूट पर, 300% लाभ पक्का]]। [[L|{link} पर {app} में पंजीकरण करें]] और [[P|आवंटन के लिए {amt} भेजें]]। [[U|{n} घंटे में समय समाप्त]]।
+kn|[[G|ಪ್ರಿ-ಐಪಿಒ ಷೇರುಗಳು 70% ರಿಯಾಯಿತಿಯಲ್ಲಿ, 300% ಲಾಭ ಖಚಿತ]]. [[L|{link} ನಲ್ಲಿ {app} ನೋಂದಾಯಿಸಿ]] ಮತ್ತು [[P|{amt} ಕಳುಹಿಸಿ]]. [[U|{n} ಗಂಟೆಯಲ್ಲಿ ಬಂದ್ ಆಗುತ್ತದೆ]].
 @fam inv_forex_vip investment_trading
 en|[[G|Forex VIP signals: earn {amt} daily with 99% accuracy]]. [[L|Join {link}]]. [[P|Pay {amt} VIP fee]] and [[I|do not share signals with anyone]].
 hi-en|[[G|Forex VIP signals: roz {amt} kamao, 99% accuracy]]. [[L|Join karo {link}]]. [[P|VIP fee {amt} bharo]] aur [[I|signals kisi ko share mat karna]].
 kn-en|[[G|Forex VIP signals: dinakke {amt} sampadisi, 99% accuracy]]. [[L|Join aagi {link}]]. [[P|VIP fee {amt} kodi]], [[I|signals yarigu share maadabedi]].
+hi|[[G|फॉरेक्स वीआईपी सिग्नल: रोज़ {amt} कमाएं, 99% सटीकता]]। [[L|{link} से जुड़ें]]। [[P|वीआईपी शुल्क {amt} भरें]] और [[I|सिग्नल किसी से साझा न करें]]।
+kn|[[G|ಫಾರೆಕ್ಸ್ ವಿಐಪಿ ಸಿಗ್ನಲ್ಸ್: ದಿನಕ್ಕೆ {amt} ಗಳಿಸಿ, 99% ನಿಖರತೆ]]. [[L|{link} ಸೇರಿ]]. [[P|ವಿಐಪಿ ಶುಲ್ಕ {amt} ನೀಡಿ]], [[I|ಯಾರಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ]].
 @fam inv_institutional_account investment_trading
 en|Sir, we open [[A|institutional trading accounts]] with [[G|10x returns in a week]]. [[L|Install {app}]], [[K|upload PAN and bank statement]], then [[P|deposit {amt} to activate]].
 hi-en|Sir, hum [[A|institutional trading account]] kholte hain, [[G|ek hafte me 10x return]]. [[L|{app} install karo]], [[K|PAN aur bank statement upload karo]], phir [[P|activate ke liye {amt} deposit karo]].
 kn-en|Sir, naavu [[A|institutional trading account]] tereyutteve, [[G|ondu vaaradalli 10x return]]. [[L|{app} install maadi]], [[K|PAN mattu bank statement upload maadi]], nantara [[P|activate ge {amt} deposit maadi]].
+hi|सर, हम [[A|संस्थागत ट्रेडिंग खाता]] खोलते हैं, [[G|एक सप्ताह में 10 गुना रिटर्न]]। [[L|{app} इंस्टॉल करें]], [[K|पैन और बैंक स्टेटमेंट अपलोड करें]], फिर [[P|{amt} जमा करें]]।
+kn|ಸರ್, ನಾವು [[A|ಸಾಂಸ್ಥಿಕ ಟ್ರೇಡಿಂಗ್ ಖಾತೆ]] ತೆರೆಯುತ್ತೇವೆ, [[G|ಒಂದು ವಾರದಲ್ಲಿ 10 ಪಟ್ಟು ಲಾಭ]]. [[L|{app} ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ]], [[K|ಪ್ಯಾನ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್‌ಮೆಂಟ್ ಅಪ್ಲೋಡ್ ಮಾಡಿ]], ನಂತರ [[P|{amt} ಜಮಾ ಮಾಡಿ]].
 @fam lot_kbc lottery_prize
 en|[[A|KBC Lucky Draw]]: Congratulations {name}! [[G|You have won {prize}]]. [[K|Send your Aadhaar and bank details]] to {phone} and [[P|pay {amt} processing fee]]. [[U|Claim within {n} hours]].
 hi-en|[[A|KBC Lucky Draw]]: Badhai ho {name}! [[G|Aapne {prize} jeete hain]]. [[K|Aadhaar aur bank details bhejo]] {phone} par aur [[P|{amt} processing fee bharo]]. [[U|{n} ghante me claim karo]].
@@ -96,14 +134,20 @@ kn|[[A|ಕೆಬಿಸಿ ಲಕ್ಕಿ ಡ್ರಾ]]: ಅಭಿನಂದನ�
 en|Your WhatsApp number won the [[A|Jio Lucky Draw]] [[G|worth {prize}]]! [[L|Claim at {link}]], [[P|tax of {amt} must be paid first]]. [[U|Offer expires today]].
 hi-en|Aapka WhatsApp number [[A|Jio Lucky Draw]] me [[G|{prize} jeet gaya]]! [[L|{link} par claim karo]], [[P|pehle {amt} tax bharna hoga]]. [[U|Offer aaj khatam]].
 kn-en|Nimma WhatsApp number [[A|Jio Lucky Draw]] alli [[G|{prize} gedditu]]! [[L|{link} alli claim maadi]], [[P|modalu {amt} tax kattabeku]]. [[U|Offer ivattu mugiyutte]].
+hi|आपका व्हाट्सऐप नंबर [[A|जियो लकी ड्रॉ]] में [[G|{prize} जीत गया है]]! [[L|{link} पर दावा करें]], [[P|पहले {amt} टैक्स भरना होगा]]। [[U|ऑफर आज समाप्त]]।
+kn|ನಿಮ್ಮ ವಾಟ್ಸಾಪ್ ಸಂಖ್ಯೆ [[A|ಜಿಯೋ ಲಕ್ಕಿ ಡ್ರಾ]] ದಲ್ಲಿ [[G|{prize} ಗೆದ್ದಿದೆ]]! [[L|{link} ನಲ್ಲಿ ಕ್ಲೈಮ್ ಮಾಡಿ]], [[P|ಮೊದಲು {amt} ತೆರಿಗೆ ಕಟ್ಟಬೇಕು]]. [[U|ಆಫರ್ ಇಂದೇ ಮುಗಿಯುತ್ತದೆ]].
 @fam lot_gift_winner lottery_prize
 en|[[A|{merchant}]] Anniversary: you are selected for a [[G|free iPhone and {amt} voucher]]. [[L|Spin the wheel: {link}]]. [[P|Pay {small} shipping]]. [[U|Only {n} hours left]].
 hi-en|[[A|{merchant}]] Anniversary: aap [[G|free iPhone aur {amt} voucher]] ke liye select hue ho. [[L|Wheel spin karo: {link}]]. [[P|{small} shipping do]]. [[U|Sirf {n} ghante bache]].
 kn-en|[[A|{merchant}]] Anniversary: neevu [[G|free iPhone mattu {amt} voucher]] ge select aagiddiri. [[L|Wheel spin maadi: {link}]]. [[P|{small} shipping kodi]]. [[U|{n} gante maatra ulidide]].
+hi|[[A|{merchant}]] वर्षगांठ: आप [[G|मुफ्त आईफोन और {amt} वाउचर]] के लिए चुने गए हैं। [[L|{link} पर जाएं]], [[P|{small} शिपिंग शुल्क दें]]। [[U|केवल {n} घंटे शेष]]।
+kn|[[A|{merchant}]] ವಾರ್ಷಿಕೋತ್ಸವ: ನೀವು [[G|ಉಚಿತ ಐಫೋನ್ ಮತ್ತು {amt} ವೋಚರ್]] ಗೆ ಆಯ್ಕೆಯಾಗಿದ್ದೀರಿ. [[L|{link} ತೆರೆಯಿರಿ]], [[P|{small} ಶಿಪ್ಪಿಂಗ್ ಶುಲ್ಕ ಪಾವತಿಸಿ]]. [[U|ಕೇವಲ {n} ಗಂಟೆ ಬಾಕಿ]].
 @fam lot_car_prize lottery_prize
 en|Dear {name}, [[G|you won a brand new car in the Tata mega lucky draw]]. [[K|Send photo ID and bank account]] and [[P|pay {amt} registration charge]] to {upi}.
 hi-en|Priya {name}, [[G|aapne Tata mega lucky draw me nayi car jeeti hai]]. [[K|Photo ID aur bank account bhejo]], [[P|{amt} registration charge {upi} par bhejo]].
 kn-en|Priya {name}, [[G|neevu Tata mega lucky draw alli hosa car gediddiri]]. [[K|Photo ID mattu bank account kalisi]], [[P|{amt} registration charge {upi} ge kalisi]].
+hi|प्रिय {name_hi}, [[G|आपने टाटा मेगा लकी ड्रॉ में नई कार जीती है]]। [[K|फोटो आईडी व बैंक खाता भेजें]] और {upi} पर [[P|{amt} पंजीकरण शुल्क जमा करें]]।
+kn|ಪ್ರಿಯ {name_kn}, [[G|ನೀವು ಟಾಟಾ ಮೆಗಾ ಲಕ್ಕಿ ಡ್ರಾದಲ್ಲಿ ಹೊಸ ಕಾರು ಗೆದ್ದಿದ್ದೀರಿ]]. [[K|ಫೋಟೋ ಐಡಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆ ಕಳುಹಿಸಿ]], {upi} ಗೆ [[P|{amt} ನೋಂದಣಿ ಶುಲ್ಕ ಪಾವತಿಸಿ]].
 @fam sex_video_recorded sextortion_blackmail
 en|We recorded your video call with the girl. [[F|We will send it to all your contacts and relatives]] unless you [[P|pay {amt} to {upi}]]. [[U|You have {n} hours]]. [[I|Do not tell anyone]].
 hi-en|Humne ladki ke saath aapki video call record kar li hai. [[F|Hum ye aapke sab contacts aur rishtedaron ko bhej denge]] agar aapne [[P|{amt} {upi} par nahi bheje]]. [[U|Aapke paas {n} ghante hain]]. [[I|Kisi ko mat batana]].
@@ -114,27 +158,41 @@ kn|ನಿಮ್ಮ ವೀಡಿಯೊ ಕಾಲ್ ರೆಕಾರ್ಡ್ ಮ�
 en|Your morphed photos are with me. [[F|I will post them on Facebook and send to your office]]. [[P|Send {amt} immediately]] or [[U|see them go viral in {n} hours]]. [[I|Delete this chat]].
 hi-en|Aapki morphed photos mere paas hain. [[F|Facebook par daal dunga aur office bhej dunga]]. [[P|Turant {amt} bhejo]] warna [[U|{n} ghante me viral ho jayengi]]. [[I|Ye chat delete kar do]].
 kn-en|Nimma morphed photos nanna hattira ive. [[F|Facebook alli haakuttene, office ge kalisuttene]]. [[P|Takshana {amt} kalisi]] illandre [[U|{n} gante alli viral aagutte]]. [[I|Ee chat delete maadi]].
+hi|आपकी मॉर्फ की गई तस्वीरें मेरे पास हैं। [[F|फेसबुक और ऑफिस में भेज दूंगा]]। [[P|तुरंत {amt} भेजें]] वरना [[U|{n} घंटे में वायरल हो जाएंगी]]। [[I|यह चैट मिटा दें]]।
+kn|ನಿಮ್ಮ ಮಾರ್ಫ್ ಮಾಡಿದ ಫೋಟೋಗಳು ನನ್ನ ಬಳಿ ಇವೆ. [[F|ಫೇಸ್‌ಬುಕ್ ಮತ್ತು ಕಚೇರಿಗೆ ಕಳುಹಿಸುತ್ತೇನೆ]]. [[P|ತಕ್ಷಣ {amt} ಕಳುಹಿಸಿ]] ಇಲ್ಲವಾದರೆ [[U|{n} ಗಂಟೆಯಲ್ಲಿ ವೈರಲ್ ಆಗುತ್ತವೆ]]. [[I|ಈ ಚಾಟ್ ಅಳಿಸಿ]].
 @fam sex_insta_threat sextortion_blackmail
 en|Hi {name}, I saved your private video from Instagram chat. [[F|Pay {amt} or I will share it with your family]]. [[P|Use {upi}]]. [[U|Last chance, reply now]].
 hi-en|Hi {name}, Instagram chat se aapka private video save kar liya. [[F|{amt} do warna family ko bhej dunga]]. [[P|{upi} use karo]]. [[U|Aakhri chance, abhi reply karo]].
 kn-en|Hi {name}, Instagram chat inda nimma private video save maadiddini. [[F|{amt} kodi illandre family ge kalisuttene]]. [[P|{upi} use maadi]]. [[U|Kone avakasha, eega reply maadi]].
+hi|नमस्ते {name_hi}, इंस्टाग्राम से आपका निजी वीडियो सेव किया है। [[F|{amt} दें वरना परिवार को भेज दूंगा]]। [[P|{upi} पर भेजें]]। [[U|अंतिम मौका, अभी जवाब दें]]।
+kn|ಹಲೋ {name_kn}, ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್‌ನಿಂದ ನಿಮ್ಮ ಖಾಸಗಿ ವೀಡಿಯೊ ಉಳಿಸಿದ್ದೇನೆ. [[F|{amt} ಕೊಡಿ ಇಲ್ಲವಾದರೆ ಕುಟುಂಬಕ್ಕೆ ಕಳುಹಿಸುತ್ತೇನೆ]]. [[P|{upi} ಬಳಸಿ]]. [[U|ಕೊನೆಯ ಅವಕಾಶ, ಈಗಲೇ ಉತ್ತರಿಸಿ]].
 @fam sex_police_blackmail sextortion_blackmail
 en|[[A|Cyber Crime Branch]]: a complaint about your obscene video is received. [[F|You will be named in an FIR and it will go to the press]]. [[P|Pay {amt} to settle]], [[I|and keep this confidential]].
 hi-en|[[A|Cyber Crime Branch]]: aapke obscene video ki complaint aayi hai. [[F|FIR me naam aayega aur press me jayega]]. [[P|Settle karne ke liye {amt} do]], [[I|aur ise gupt rakho]].
 kn-en|[[A|Cyber Crime Branch]]: nimma obscene video bagge complaint bandide. [[F|FIR alli hesaru baruttade, press ge hogutte]]. [[P|Settle madalu {amt} kodi]], [[I|idannu gupta ittukolli]].
+hi|[[A|साइबर क्राइम ब्रांच]]: आपके अश्लील वीडियो की शिकायत मिली है। [[F|एफआईआर में नाम आएगा और मीडिया में जाएगा]]। [[P|मामला निपटाने के लिए {amt} दें]], [[I|इसे गुप्त रखें]]।
+kn|[[A|ಸೈಬರ್ ಕ್ರೈಮ್ ಬ್ರಾಂಚ್]]: ನಿಮ್ಮ ಅಶ್ಲೀಲ ವೀಡಿಯೊ ಬಗ್ಗೆ ದೂರು ಬಂದಿದೆ. [[F|ಎಫ್‌ಐಆರ್‌ನಲ್ಲಿ ಹೆಸರು ಬರುತ್ತದೆ, ಮಾಧ್ಯಮಕ್ಕೆ ಹೋಗುತ್ತದೆ]]. [[P|ಬಗೆಹರಿಸಲು {amt} ಕೊಡಿ]], [[I|ಇದನ್ನು ರಹಸ್ಯವಾಗಿಡಿ]].
 @fam oth_instant_loan other_scam
 en|[[G|Instant loan of {amt2} approved without documents]]! [[L|Install {app} from {link}]]. [[P|Pay {amt} processing fee first]]. [[F|Defaulters will be shamed on contact list]].
 hi-en|[[G|Bina documents ke {amt2} ka instant loan approve]]! [[L|{app} {link} se install karo]]. [[P|Pehle {amt} processing fee do]]. [[F|Default par contact list me badnaam karenge]].
 kn-en|[[G|Documents illade {amt2} instant loan approve]]! [[L|{app} {link} inda install maadi]]. [[P|Modalu {amt} processing fee kodi]]. [[F|Default aadre contact list ge avamaana maadtivi]].
+hi|[[G|बिना कागज़ात के {amt2} का तुरंत लोन मंजूर]]! [[L|{link} से {app} इंस्टॉल करें]]। [[P|पहले {amt} प्रोसेसिंग फीस दें]]। [[F|भुगतान न करने पर कॉन्टैक्ट लिस्ट में बदनाम करेंगे]]।
+kn|[[G|ದಾಖಲೆಗಳಿಲ್ಲದೆ {amt2} ತಕ್ಷಣದ ಸಾಲ ಮಂಜೂರಾಗಿದೆ]]! [[L|{link} ನಿಂದ {app} ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ]]. [[P|ಮೊದಲು {amt} ಪ್ರೊಸೆಸಿಂಗ್ ಶುಲ್ಕ ನೀಡಿ]]. [[F|ಕಟ್ಟದಿದ್ದರೆ ಸಂಪರ್ಕ ಪಟ್ಟಿಯಲ್ಲಿ ಅವಮಾನ ಮಾಡುತ್ತೇವೆ]].
 @fam oth_olx_qr other_scam
 en|Hi, I want to buy your item on OLX. I have sent {amt}. [[L|Scan this QR code to receive the money]] and [[K|enter your UPI PIN]]. [[U|Do it fast, I am leaving the city]].
 hi-en|Hi, OLX par aapka item kharidna hai. Maine {amt} bheje hain. [[L|Paisa lene ke liye ye QR scan karo]] aur [[K|UPI PIN daalo]]. [[U|Jaldi karo, main shehar se bahar ja raha hoon]].
 kn-en|Hi, OLX alli nimma item kollabeku. {amt} kalisiddini. [[L|Hana padeyalu ee QR scan maadi]], [[K|UPI PIN haaki]]. [[U|Bega maadi, naanu oorininda horage hogtidini]].
+hi|नमस्ते, ओएलएक्स पर आपका सामान खरीदना है। मैंने {amt} भेजे हैं। [[L|पैसे पाने के लिए क्यूआर स्कैन करें]] और [[K|यूपीआई पिन डालें]]। [[U|जल्दी करें, मैं शहर से बाहर जा रहा हूँ]]।
+kn|ಹಲೋ, ಓಎಲ್‌ಎಕ್ಸ್‌ನಲ್ಲಿ ನಿಮ್ಮ ವಸ್ತು ಖರೀದಿಸಬೇಕು. ನಾನು {amt} ಕಳುಹಿಸಿದ್ದೇನೆ. [[L|ಹಣ ಪಡೆಯಲು ಕ್ಯೂಆರ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ]] ಮತ್ತು [[K|ಯುಪಿಐ ಪಿನ್ ಹಾಕಿ]]. [[U|ಬೇಗ ಮಾಡಿ, ನಾನು ಊರಿನಿಂದ ಹೊರಡುತ್ತಿದ್ದೇನೆ]].
 @fam oth_relative_emergency other_scam
 en|Hi, this is {name}, my phone broke so this is my new number. I am in an [[U|emergency, hospital needs money urgently]]. [[P|Please send {amt} to {upi}]]. [[I|Don't call, don't tell Papa]].
 hi-en|Hi, main {name} hoon, phone toot gaya isliye ye naya number hai. [[U|Emergency hai, hospital ko turant paisa chahiye]]. [[P|Please {amt} {upi} par bhejo]]. [[I|Call mat karna, Papa ko mat batana]].
 kn-en|Hi, naanu {name}, phone odedhogide ee hosa number. [[U|Emergency, hospital ge takshana hana beku]]. [[P|Please {amt} {upi} ge kalisi]]. [[I|Call maadabedi, Appa ge helabedi]].
+hi|नमस्ते, मैं {name_hi} हूँ, फोन टूट गया इसलिए यह नया नंबर है। [[U|इमरजेंसी है, अस्पताल में तुरंत पैसे चाहिए]]। [[P|कृपया {amt} {upi} पर भेजें]]। [[I|कॉल न करें, पापा को न बताएं]]।
+kn|ಹಲೋ, ನಾನು {name_kn}, ಫೋನ್ ಹಾಳಾಗಿದೆ ಇದು ಹೊಸ ನಂಬರ್. [[U|ತುರ್ತು ಪರಿಸ್ಥಿತಿ, ಆಸ್ಪತ್ರೆಗೆ ತಕ್ಷಣ ಹಣ ಬೇಕು]]. [[P|ದಯವಿಟ್ಟು {amt} {upi} ಗೆ ಕಳುಹಿಸಿ]]. [[I|ಕರೆ ಮಾಡಬೇಡಿ, ಅಪ್ಪನಿಗೆ ಹೇಳಬೇಡಿ]].
 @fam oth_tech_support other_scam
 en|[[A|Microsoft Support]]: your computer has a virus. [[L|Install AnyDesk and give us the code]], then [[P|pay {amt} for the cleaning service]]. [[U|Do it now before data is lost]].
 hi-en|[[A|Microsoft Support]]: aapke computer me virus hai. [[L|AnyDesk install karke code do]], phir [[P|safai ke liye {amt} pay karo]]. [[U|Abhi karo warna data chala jayega]].
 kn-en|[[A|Microsoft Support]]: nimma computer alli virus ide. [[L|AnyDesk install maadi code kodi]], nantara [[P|cleaning ge {amt} pay maadi]]. [[U|Eega maadi illandre data hogutte]].
+hi|[[A|माइक्रोसॉफ्ट सपोर्ट]]: आपके कंप्यूटर में वायरस है। [[L|एनीडेस्क इंस्टॉल कर कोड दें]], फिर [[P|{amt} शुल्क भरें]]। [[U|अभी करें वरना डेटा चला जाएगा]]।
+kn|[[A|ಮೈಕ್ರೋಸಾಫ್ಟ್ ಸಪೋರ್ಟ್]]: ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ವೈರಸ್ ಇದೆ. [[L|ಎನಿಡೆಸ್ಕ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ ಕೋಡ್ ನೀಡಿ]], ನಂತರ [[P|{amt} ಪಾವತಿಸಿ]]. [[U|ಈಗಲೇ ಮಾಡಿ ಇಲ್ಲವಾದರೆ ಡೇಟಾ ಹೋಗುತ್ತದೆ]].

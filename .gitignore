@@ -1,7 +1,7 @@
 .venv/
 __pycache__/
 *.pyc
-models/
+/models/
 *.log
 *.err
 .pytest_cache/

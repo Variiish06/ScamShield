@@ -2,32 +2,32 @@
  "val": {
   "verdict": {
    "n": 700,
-   "accuracy": 0.97,
-   "macro_f1": 0.9621367250585335,
+   "accuracy": 0.9171428571428571,
+   "macro_f1": 0.8966016054765494,
    "per_class": {
     "SAFE": {
-     "precision": 0.8955223880597015,
-     "recall": 1.0,
-     "f1-score": 0.9448818897637795,
+     "precision": 0.7932692307692307,
+     "recall": 0.9166666666666666,
+     "f1-score": 0.8505154639175257,
      "support": 180.0
     },
     "SCAM": {
-     "precision": 1.0,
-     "recall": 0.9596153846153846,
-     "f1-score": 0.9793915603532876,
+     "precision": 0.9695121951219512,
+     "recall": 0.9173076923076923,
+     "f1-score": 0.9426877470355731,
      "support": 520.0
     },
-    "accuracy": 0.97,
+    "accuracy": 0.9171428571428571,
     "macro avg": {
-     "precision": 0.9477611940298507,
-     "recall": 0.9798076923076924,
-     "f1-score": 0.9621367250585335,
+     "precision": 0.8813907129455909,
+     "recall": 0.9169871794871794,
+     "f1-score": 0.8966016054765494,
      "support": 700.0
     },
     "weighted avg": {
-     "precision": 0.9731343283582089,
-     "recall": 0.97,
-     "f1-score": 0.9705176450588426,
+     "precision": 0.9241925757169659,
+     "recall": 0.9171428571428571,
+     "f1-score": 0.9189863028052181,
      "support": 700.0
     }
    },
@@ -37,42 +37,42 @@
    ],
    "confusion": [
     [
-     180,
-     0
+     165,
+     15
     ],
     [
-     21,
-     499
+     43,
+     477
     ]
    ]
   },
   "category_flat": {
    "n": 700,
-   "accuracy": 0.4085714285714286,
-   "macro_f1": 0.1813299973896462,
+   "accuracy": 0.44285714285714284,
+   "macro_f1": 0.23798296325129759,
    "per_class": {
     "digital_arrest": {
-     "precision": 0.648,
-     "recall": 0.7788461538461539,
-     "f1-score": 0.7074235807860262,
+     "precision": 0.6168831168831169,
+     "recall": 0.9134615384615384,
+     "f1-score": 0.7364341085271318,
      "support": 104.0
     },
     "kyc_bank_fraud": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
+     "precision": 0.0410958904109589,
+     "recall": 0.057692307692307696,
+     "f1-score": 0.048,
      "support": 52.0
     },
     "utility_disconnection": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
+     "precision": 1.0,
+     "recall": 0.09615384615384616,
+     "f1-score": 0.17543859649122806,
      "support": 52.0
     },
     "job_task_scam": {
-     "precision": 0.78125,
-     "recall": 0.4807692307692308,
-     "f1-score": 0.5952380952380952,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
      "support": 52.0
     },
     "investment_trading": {
@@ -82,9 +82,9 @@
      "support": 52.0
     },
     "lottery_prize": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
+     "precision": 1.0,
+     "recall": 0.75,
+     "f1-score": 0.8571428571428571,
      "support": 52.0
     },
     "sextortion_blackmail": {
@@ -106,22 +106,22 @@
      "support": 52.0
     },
     "legitimate": {
-     "precision": 0.34285714285714286,
-     "recall": 1.0,
-     "f1-score": 0.5106382978723404,
+     "precision": 0.4028776978417266,
+     "recall": 0.9333333333333333,
+     "f1-score": 0.5628140703517588,
      "support": 180.0
     },
-    "accuracy": 0.4085714285714286,
+    "accuracy": 0.44285714285714284,
     "macro avg": {
-     "precision": 0.1772107142857143,
-     "recall": 0.22596153846153846,
-     "f1-score": 0.1813299973896462,
+     "precision": 0.30608567051358027,
+     "recall": 0.2750641025641026,
+     "f1-score": 0.23798296325129759,
      "support": 700.0
     },
     "weighted avg": {
-     "precision": 0.24247326530612245,
-     "recall": 0.4085714285714286,
-     "f1-score": 0.2806276099587842,
+     "precision": 0.3468725943838926,
+     "recall": 0.44285714285714284,
+     "f1-score": 0.3344084507701582,
      "support": 700.0
     }
    },
@@ -139,7 +139,8 @@
    ],
    "confusion": [
     [
-     81,
+     95,
+     1,
      0,
      0,
      0,
@@ -147,12 +148,225 @@
      0,
      0,
      0,
-     0,
-     23
+     8
     ],
     [
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     49
+    ],
+    [
+     0,
+     44,
+     5,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     52
+    ],
+    [
+     4,
+     12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     36
+    ],
+    [
+     0,
+     13,
+     0,
+     0,
+     0,
+     39,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     52
+    ],
+    [
+     21,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     31
+    ],
+    [
+     22,
+     0,
+     0,
+     0,
+     0,
+     0,
      9,
      0,
+     0,
+     21
+    ],
+    [
+     12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     168
+    ]
+   ]
+  },
+  "category_hier": {
+   "n": 700,
+   "accuracy": 0.48,
+   "macro_f1": 0.2954945514078501,
+   "per_class": {
+    "digital_arrest": {
+     "precision": 0.34105960264900664,
+     "recall": 0.9903846153846154,
+     "f1-score": 0.5073891625615764,
+     "support": 104.0
+    },
+    "kyc_bank_fraud": {
+     "precision": 0.10112359550561797,
+     "recall": 0.17307692307692307,
+     "f1-score": 0.1276595744680851,
+     "support": 52.0
+    },
+    "utility_disconnection": {
+     "precision": 0.4166666666666667,
+     "recall": 0.09615384615384616,
+     "f1-score": 0.15625,
+     "support": 52.0
+    },
+    "job_task_scam": {
+     "precision": 1.0,
+     "recall": 0.2692307692307692,
+     "f1-score": 0.42424242424242425,
+     "support": 52.0
+    },
+    "investment_trading": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
+     "support": 52.0
+    },
+    "lottery_prize": {
+     "precision": 1.0,
+     "recall": 0.75,
+     "f1-score": 0.8571428571428571,
+     "support": 52.0
+    },
+    "sextortion_blackmail": {
+     "precision": 0.09090909090909091,
+     "recall": 0.019230769230769232,
+     "f1-score": 0.031746031746031744,
+     "support": 52.0
+    },
+    "courier_customs": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
+     "support": 52.0
+    },
+    "other_scam": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
+     "support": 52.0
+    },
+    "legitimate": {
+     "precision": 0.7932692307692307,
+     "recall": 0.9166666666666666,
+     "f1-score": 0.8505154639175257,
+     "support": 180.0
+    },
+    "accuracy": 0.48,
+    "macro avg": {
+     "precision": 0.3743028186499613,
+     "recall": 0.321474358974359,
+     "f1-score": 0.2954945514078501,
+     "support": 700.0
+    },
+    "weighted avg": {
+     "precision": 0.44844432367741394,
+     "recall": 0.48,
+     "f1-score": 0.41272483223818185,
+     "support": 700.0
+    }
+   },
+   "labels": [
+    "digital_arrest",
+    "kyc_bank_fraud",
+    "utility_disconnection",
+    "job_task_scam",
+    "investment_trading",
+    "lottery_prize",
+    "sextortion_blackmail",
+    "courier_customs",
+    "other_scam",
+    "legitimate"
+   ],
+   "confusion": [
+    [
+     103,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     9,
      0,
      0,
      0,
@@ -163,571 +377,31 @@
      43
     ],
     [
-     8,
+     0,
+     44,
+     5,
      0,
      0,
      0,
      0,
+     3,
      0,
-     0,
-     0,
-     0,
-     44
+     0
     ],
     [
-     1,
+     19,
+     3,
      0,
-     0,
-     25,
-     0,
-     0,
-     0,
-     0,
-     0,
-     26
-    ],
-    [
-     0,
-     0,
-     0,
-     7,
-     0,
-     0,
-     0,
-     0,
-     0,
-     45
-    ],
-    [
-     0,
-     0,
-     0,
-     0,
-     0,
+     14,
+     15,
      0,
      0,
      1,
      0,
-     51
-    ],
-    [
-     26,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     26
-    ],
-    [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     52
-    ],
-    [
-     0,
-     17,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     35
-    ],
-    [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     180
-    ]
-   ]
-  },
-  "category": {
-   "n": 700,
-   "accuracy": 0.4514285714285714,
-   "macro_f1": 0.20576800458062103,
-   "per_class": {
-    "digital_arrest": {
-     "precision": 0.3277027027027027,
-     "recall": 0.9326923076923077,
-     "f1-score": 0.485,
-     "support": 104.0
-    },
-    "kyc_bank_fraud": {
-     "precision": 0.06896551724137931,
-     "recall": 0.07692307692307693,
-     "f1-score": 0.07272727272727272,
-     "support": 52.0
-    },
-    "utility_disconnection": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
-     "support": 52.0
-    },
-    "job_task_scam": {
-     "precision": 0.34177215189873417,
-     "recall": 0.5192307692307693,
-     "f1-score": 0.4122137404580153,
-     "support": 52.0
-    },
-    "investment_trading": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
-     "support": 52.0
-    },
-    "lottery_prize": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
-     "support": 52.0
-    },
-    "sextortion_blackmail": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
-     "support": 52.0
-    },
-    "courier_customs": {
-     "precision": 0.13333333333333333,
-     "recall": 0.15384615384615385,
-     "f1-score": 0.14285714285714285,
-     "support": 52.0
-    },
-    "other_scam": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
-     "support": 52.0
-    },
-    "legitimate": {
-     "precision": 0.8955223880597015,
-     "recall": 1.0,
-     "f1-score": 0.9448818897637795,
-     "support": 180.0
-    },
-    "accuracy": 0.4514285714285714,
-    "macro avg": {
-     "precision": 0.1767296093235851,
-     "recall": 0.26826923076923076,
-     "f1-score": 0.20576800458062103,
-     "support": 700.0
-    },
-    "weighted avg": {
-     "precision": 0.3193811472292094,
-     "recall": 0.4514285714285714,
-     "f1-score": 0.3616632061024096,
-     "support": 700.0
-    }
-   },
-   "labels": [
-    "digital_arrest",
-    "kyc_bank_fraud",
-    "utility_disconnection",
-    "job_task_scam",
-    "investment_trading",
-    "lottery_prize",
-    "sextortion_blackmail",
-    "courier_customs",
-    "other_scam",
-    "legitimate"
-   ],
-   "confusion": [
-    [
-     97,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     7
-    ],
-    [
-     43,
-     4,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     5
-    ],
-    [
-     41,
-     2,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     9
-    ],
-    [
-     21,
-     0,
-     0,
-     27,
-     4,
-     0,
-     0,
-     0,
-     0,
      0
     ],
     [
-     0,
-     0,
-     0,
-     52,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     52,
-     0,
-     0
-    ],
-    [
-     52,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     42,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     8,
-     2,
-     0
-    ],
-    [
-     0,
-     52,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     180
-    ]
-   ]
-  },
-  "tactics_rules": {
-   "exact": {
-    "precision": 0.15396498455200824,
-    "recall": 0.16356673960612692,
-    "f1": 0.15862068965517243
-   },
-   "partial": {
-    "precision": 0.8676622039134912,
-    "recall": 0.7543763676148797,
-    "f1": 0.8070632513852424
-   },
-   "per_tactic_partial": {
-    "AUTHORITY_IMPERSONATION": {
-     "precision": 0.7892030848329049,
-     "recall": 0.8493589743589743,
-     "f1": 0.8181767897460137,
-     "support": 312
-    },
-    "URGENCY_THREAT": {
-     "precision": 0.7509157509157509,
-     "recall": 0.5625,
-     "f1": 0.6431933066062402,
-     "support": 320
-    },
-    "ISOLATION_SECRECY": {
-     "precision": 1.0,
-     "recall": 0.8125,
-     "f1": 0.896551724137931,
-     "support": 208
-    },
-    "PAYMENT_DEMAND": {
-     "precision": 0.8950617283950617,
-     "recall": 0.6236263736263736,
-     "f1": 0.7350872099515376,
-     "support": 364
-    },
-    "PERSONAL_INFO_REQUEST": {
-     "precision": 1.0,
-     "recall": 0.9903846153846154,
-     "f1": 0.9951690821256038,
-     "support": 104
-    },
-    "SUSPICIOUS_LINK_OR_APP": {
-     "precision": 0.8324873096446701,
-     "recall": 0.7307692307692307,
-     "f1": 0.7783189709004621,
-     "support": 208
-    },
-    "TOO_GOOD_TO_BE_TRUE": {
-     "precision": 0.8681318681318682,
-     "recall": 0.9423076923076923,
-     "f1": 0.9037002451266488,
-     "support": 156
-    },
-    "FEAR_LEGAL_CONSEQUENCE": {
-     "precision": 0.9203980099502488,
-     "recall": 0.8717948717948718,
-     "f1": 0.8954373976795502,
-     "support": 156
-    }
-   },
-   "n_gold": 1828,
-   "n_pred": 1942
-  }
- },
- "test": {
-  "verdict": {
-   "n": 696,
-   "accuracy": 0.9066091954022989,
-   "macro_f1": 0.8722376763297985,
-   "per_class": {
-    "SAFE": {
-     "precision": 0.8490566037735849,
-     "recall": 0.7670454545454546,
-     "f1-score": 0.8059701492537313,
-     "support": 176.0
-    },
-    "SCAM": {
-     "precision": 0.9236499068901304,
-     "recall": 0.9538461538461539,
-     "f1-score": 0.9385052034058656,
-     "support": 520.0
-    },
-    "accuracy": 0.9066091954022989,
-    "macro avg": {
-     "precision": 0.8863532553318576,
-     "recall": 0.8604458041958043,
-     "f1-score": 0.8722376763297985,
-     "support": 696.0
-    },
-    "weighted avg": {
-     "precision": 0.90478723253882,
-     "recall": 0.9066091954022989,
-     "f1-score": 0.9049905920110731,
-     "support": 696.0
-    }
-   },
-   "labels": [
-    "SAFE",
-    "SCAM"
-   ],
-   "confusion": [
-    [
-     135,
-     41
-    ],
-    [
-     24,
-     496
-    ]
-   ]
-  },
-  "category_flat": {
-   "n": 696,
-   "accuracy": 0.47701149425287354,
-   "macro_f1": 0.3227842847347109,
-   "per_class": {
-    "digital_arrest": {
-     "precision": 0.5390625,
-     "recall": 0.6634615384615384,
-     "f1-score": 0.5948275862068966,
-     "support": 104.0
-    },
-    "kyc_bank_fraud": {
-     "precision": 0.6122448979591837,
-     "recall": 0.5769230769230769,
-     "f1-score": 0.594059405940594,
-     "support": 52.0
-    },
-    "utility_disconnection": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
-     "support": 52.0
-    },
-    "job_task_scam": {
-     "precision": 1.0,
-     "recall": 0.5769230769230769,
-     "f1-score": 0.7317073170731707,
-     "support": 52.0
-    },
-    "investment_trading": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
-     "support": 52.0
-    },
-    "lottery_prize": {
-     "precision": 1.0,
-     "recall": 0.5961538461538461,
-     "f1-score": 0.7469879518072289,
-     "support": 52.0
-    },
-    "sextortion_blackmail": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
-     "support": 52.0
-    },
-    "courier_customs": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
-     "support": 52.0
-    },
-    "other_scam": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
-     "support": 52.0
-    },
-    "legitimate": {
-     "precision": 0.3926940639269406,
-     "recall": 0.9772727272727273,
-     "f1-score": 0.5602605863192183,
-     "support": 176.0
-    },
-    "accuracy": 0.47701149425287354,
-    "macro avg": {
-     "precision": 0.3544001461886125,
-     "recall": 0.3390734265734266,
-     "f1-score": 0.3227842847347109,
-     "support": 696.0
-    },
-    "weighted avg": {
-     "precision": 0.3750192384267516,
-     "recall": 0.47701149425287354,
-     "f1-score": 0.38541835524194157,
-     "support": 696.0
-    }
-   },
-   "labels": [
-    "digital_arrest",
-    "kyc_bank_fraud",
-    "utility_disconnection",
-    "job_task_scam",
-    "investment_trading",
-    "lottery_prize",
-    "sextortion_blackmail",
-    "courier_customs",
-    "other_scam",
-    "legitimate"
-   ],
-   "confusion": [
-    [
-     69,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     35
-    ],
-    [
-     22,
-     30,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     20,
-     0,
-     31
-    ],
-    [
-     0,
-     0,
-     0,
-     30,
-     0,
-     0,
-     0,
-     0,
-     0,
-     22
-    ],
-    [
-     0,
+     33,
      19,
      0,
      0,
@@ -736,85 +410,133 @@
      0,
      0,
      0,
-     33
+     0
+    ],
+    [
+     0,
+     13,
+     0,
+     0,
+     0,
+     39,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     44,
+     0,
+     7,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     52,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     36,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     6,
+     0,
+     0
+    ],
+    [
+     15,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     165
+    ]
+   ]
+  }
+ },
+ "test": {
+  "verdict": {
+   "n": 695,
+   "accuracy": 0.9323741007194245,
+   "macro_f1": 0.9068122751612562,
+   "per_class": {
+    "SAFE": {
+     "precision": 0.9281045751633987,
+     "recall": 0.797752808988764,
+     "f1-score": 0.8580060422960725,
+     "support": 178.0
+    },
+    "SCAM": {
+     "precision": 0.933579335793358,
+     "recall": 0.9787234042553191,
+     "f1-score": 0.95561850802644,
+     "support": 517.0
+    },
+    "accuracy": 0.9323741007194245,
+    "macro avg": {
+     "precision": 0.9308419554783783,
+     "recall": 0.8882381066220415,
+     "f1-score": 0.9068122751612562,
+     "support": 695.0
+    },
+    "weighted avg": {
+     "precision": 0.9321771668838145,
+     "recall": 0.9323741007194245,
+     "f1-score": 0.9306184808321876,
+     "support": 695.0
+    }
+   },
+   "labels": [
+    "SAFE",
+    "SCAM"
+   ],
+   "confusion": [
+    [
+     142,
+     36
     ],
     [
      11,
-     0,
-     0,
-     0,
-     0,
-     31,
-     0,
-     0,
-     0,
-     10
-    ],
-    [
-     21,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     31
-    ],
-    [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     52
-    ],
-    [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     52
-    ],
-    [
-     4,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     172
+     506
     ]
    ]
   },
-  "category": {
-   "n": 696,
-   "accuracy": 0.5028735632183908,
-   "macro_f1": 0.3517160676067621,
+  "category_flat": {
+   "n": 695,
+   "accuracy": 0.5467625899280576,
+   "macro_f1": 0.34036923918669365,
    "per_class": {
     "digital_arrest": {
-     "precision": 0.3248407643312102,
-     "recall": 0.9807692307692307,
-     "f1-score": 0.4880382775119617,
-     "support": 104.0
+     "precision": 0.5460122699386503,
+     "recall": 0.8811881188118812,
+     "f1-score": 0.6742424242424242,
+     "support": 101.0
     },
     "kyc_bank_fraud": {
-     "precision": 0.44776119402985076,
-     "recall": 0.5769230769230769,
-     "f1-score": 0.5042016806722689,
+     "precision": 0.47706422018348627,
+     "recall": 1.0,
+     "f1-score": 0.6459627329192547,
      "support": 52.0
     },
     "utility_disconnection": {
@@ -824,21 +546,21 @@
      "support": 52.0
     },
     "job_task_scam": {
-     "precision": 0.9454545454545454,
-     "recall": 1.0,
-     "f1-score": 0.9719626168224299,
+     "precision": 0.8918918918918919,
+     "recall": 0.6346153846153846,
+     "f1-score": 0.7415730337078652,
      "support": 52.0
     },
     "investment_trading": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
+     "precision": 0.5365853658536586,
+     "recall": 0.4230769230769231,
+     "f1-score": 0.4731182795698925,
      "support": 52.0
     },
     "lottery_prize": {
-     "precision": 1.0,
-     "recall": 0.5961538461538461,
-     "f1-score": 0.7469879518072289,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
      "support": 52.0
     },
     "sextortion_blackmail": {
@@ -848,9 +570,9 @@
      "support": 52.0
     },
     "courier_customs": {
-     "precision": 0.0,
-     "recall": 0.0,
-     "f1-score": 0.0,
+     "precision": 0.20689655172413793,
+     "recall": 0.11538461538461539,
+     "f1-score": 0.14814814814814814,
      "support": 52.0
     },
     "other_scam": {
@@ -860,23 +582,23 @@
      "support": 52.0
     },
     "legitimate": {
-     "precision": 0.8490566037735849,
-     "recall": 0.7670454545454546,
-     "f1-score": 0.8059701492537313,
-     "support": 176.0
+     "precision": 0.5632911392405063,
+     "recall": 1.0,
+     "f1-score": 0.7206477732793523,
+     "support": 178.0
     },
-    "accuracy": 0.5028735632183908,
+    "accuracy": 0.5467625899280576,
     "macro avg": {
-     "precision": 0.35671131075891915,
-     "recall": 0.39208916083916084,
-     "f1-score": 0.3517160676067621,
-     "support": 696.0
+     "precision": 0.3221741438832331,
+     "recall": 0.40542650418888043,
+     "f1-score": 0.34036923918669365,
+     "support": 695.0
     },
     "weighted avg": {
-     "precision": 0.4420468681146343,
-     "recall": 0.5028735632183908,
-     "f1-score": 0.4428313851919555,
-     "support": 696.0
+     "precision": 0.38166883394327894,
+     "recall": 0.5467625899280576,
+     "f1-score": 0.43285108287504725,
+     "support": 695.0
     }
    },
    "labels": [
@@ -893,88 +615,76 @@
    ],
    "confusion": [
     [
-     102,
-     0,
-     0,
-     0,
-     1,
+     89,
      0,
      0,
      0,
      0,
-     1
+     0,
+     0,
+     0,
+     0,
+     12
     ],
     [
+     0,
+     52,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     52,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     33,
+     19,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     5,
+     0,
+     1,
      22,
-     30,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     12,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     40,
-     0,
-     0
-    ],
-    [
-     0,
-     0,
-     0,
-     52,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     14,
-     37,
      0,
      1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0
+     21
     ],
     [
-     21,
      0,
      0,
      0,
-     0,
-     31,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     37,
+     3,
      0,
      0,
      0,
+     22,
      0,
-     0,
-     0,
-     0,
-     0,
-     15
+     27
     ],
     [
      52,
@@ -989,125 +699,287 @@
      0
     ],
     [
-     24,
      0,
      0,
      0,
      0,
      0,
      0,
+     0,
+     6,
+     0,
+     46
+    ],
+    [
      20,
      0,
-     8
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     32
     ],
     [
-     30,
-     0,
-     9,
-     2,
      0,
      0,
      0,
      0,
      0,
-     135
+     0,
+     0,
+     0,
+     0,
+     178
     ]
    ]
   },
-  "tactics_rules": {
-   "exact": {
-    "precision": 0.26028084252758277,
-    "recall": 0.25441176470588234,
-    "f1": 0.25731284085275163
-   },
-   "partial": {
-    "precision": 0.7923771313941825,
-    "recall": 0.7318627450980392,
-    "f1": 0.760918686722228
-   },
-   "per_tactic_partial": {
-    "AUTHORITY_IMPERSONATION": {
-     "precision": 0.7285974499089253,
-     "recall": 0.8641425389755011,
-     "f1": 0.7906024268234287,
-     "support": 449
+  "category_hier": {
+   "n": 695,
+   "accuracy": 0.5323741007194245,
+   "macro_f1": 0.36052466887226575,
+   "per_class": {
+    "digital_arrest": {
+     "precision": 0.4298642533936652,
+     "recall": 0.9405940594059405,
+     "f1-score": 0.5900621118012422,
+     "support": 101.0
     },
-    "URGENCY_THREAT": {
-     "precision": 0.640495867768595,
-     "recall": 0.6108786610878661,
-     "f1": 0.6253367782582866,
-     "support": 239
+    "kyc_bank_fraud": {
+     "precision": 0.3795620437956204,
+     "recall": 1.0,
+     "f1-score": 0.5502645502645502,
+     "support": 52.0
     },
-    "ISOLATION_SECRECY": {
-     "precision": 1.0,
-     "recall": 0.8076923076923077,
-     "f1": 0.8936170212765957,
-     "support": 104
+    "utility_disconnection": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
+     "support": 52.0
     },
-    "PAYMENT_DEMAND": {
-     "precision": 0.9652173913043478,
-     "recall": 0.7211538461538461,
-     "f1": 0.8255243195002232,
-     "support": 416
+    "job_task_scam": {
+     "precision": 0.7857142857142857,
+     "recall": 0.6346153846153846,
+     "f1-score": 0.7021276595744681,
+     "support": 52.0
     },
-    "PERSONAL_INFO_REQUEST": {
-     "precision": 0.9793103448275862,
-     "recall": 0.6826923076923077,
-     "f1": 0.8045325779036827,
-     "support": 208
+    "investment_trading": {
+     "precision": 0.6041666666666666,
+     "recall": 0.5576923076923077,
+     "f1-score": 0.58,
+     "support": 52.0
     },
-    "SUSPICIOUS_LINK_OR_APP": {
-     "precision": 0.7577319587628866,
-     "recall": 0.7067307692307693,
-     "f1": 0.7313432835820896,
-     "support": 208
+    "lottery_prize": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
+     "support": 52.0
     },
-    "TOO_GOOD_TO_BE_TRUE": {
-     "precision": 0.75,
-     "recall": 0.7163461538461539,
-     "f1": 0.7327868852459017,
-     "support": 208
+    "sextortion_blackmail": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
+     "support": 52.0
     },
-    "FEAR_LEGAL_CONSEQUENCE": {
-     "precision": 0.7191489361702128,
-     "recall": 0.6586538461538461,
-     "f1": 0.6875733143272901,
-     "support": 208
+    "courier_customs": {
+     "precision": 0.2923076923076923,
+     "recall": 0.36538461538461536,
+     "f1-score": 0.3247863247863248,
+     "support": 52.0
+    },
+    "other_scam": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
+     "support": 52.0
+    },
+    "legitimate": {
+     "precision": 0.9281045751633987,
+     "recall": 0.797752808988764,
+     "f1-score": 0.8580060422960725,
+     "support": 178.0
+    },
+    "accuracy": 0.5323741007194245,
+    "macro avg": {
+     "precision": 0.34197195170413297,
+     "recall": 0.4296039176087012,
+     "f1-score": 0.36052466887226575,
+     "support": 695.0
+    },
+    "weighted avg": {
+     "precision": 0.4544315680187438,
+     "recall": 0.5323741007194245,
+     "f1-score": 0.46689875197286934,
+     "support": 695.0
     }
    },
-   "n_gold": 2040,
-   "n_pred": 1994
+   "labels": [
+    "digital_arrest",
+    "kyc_bank_fraud",
+    "utility_disconnection",
+    "job_task_scam",
+    "investment_trading",
+    "lottery_prize",
+    "sextortion_blackmail",
+    "courier_customs",
+    "other_scam",
+    "legitimate"
+   ],
+   "confusion": [
+    [
+     95,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     52,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     52,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     33,
+     19,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     10,
+     10,
+     0,
+     1,
+     29,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     44,
+     0,
+     0
+    ],
+    [
+     52,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     9,
+     0,
+     0,
+     6,
+     14,
+     19,
+     0,
+     0
+    ],
+    [
+     41,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11
+    ],
+    [
+     19,
+     17,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     142
+    ]
+   ]
   }
  },
  "hand_test": {
   "verdict": {
    "n": 318,
-   "accuracy": 0.9119496855345912,
-   "macro_f1": 0.9118241235888295,
+   "accuracy": 0.9308176100628931,
+   "macro_f1": 0.9307737977439146,
    "per_class": {
     "SAFE": {
-     "precision": 0.9144736842105263,
-     "recall": 0.9025974025974026,
-     "f1-score": 0.9084967320261438,
+     "precision": 0.9230769230769231,
+     "recall": 0.935064935064935,
+     "f1-score": 0.9290322580645162,
      "support": 154.0
     },
     "SCAM": {
-     "precision": 0.9096385542168675,
-     "recall": 0.9207317073170732,
-     "f1-score": 0.9151515151515152,
+     "precision": 0.9382716049382716,
+     "recall": 0.926829268292683,
+     "f1-score": 0.9325153374233128,
      "support": 164.0
     },
-    "accuracy": 0.9119496855345912,
+    "accuracy": 0.9308176100628931,
     "macro avg": {
-     "precision": 0.9120561192136969,
-     "recall": 0.911664554957238,
-     "f1-score": 0.9118241235888295,
+     "precision": 0.9306742640075973,
+     "recall": 0.930947101678809,
+     "f1-score": 0.9307737977439146,
      "support": 318.0
     },
     "weighted avg": {
-     "precision": 0.9119800951571927,
-     "recall": 0.9119496855345912,
-     "f1-score": 0.9119287585436311,
+     "precision": 0.9309131740997569,
+     "recall": 0.9308176100628931,
+     "f1-score": 0.9308285631426376,
      "support": 318.0
     }
    },
@@ -1117,66 +989,66 @@
    ],
    "confusion": [
     [
-     139,
-     15
+     144,
+     10
     ],
     [
-     13,
-     151
+     12,
+     152
     ]
    ]
   },
   "category_flat": {
    "n": 318,
-   "accuracy": 0.7484276729559748,
-   "macro_f1": 0.6622553996857403,
+   "accuracy": 0.7830188679245284,
+   "macro_f1": 0.6647060883512924,
    "per_class": {
     "digital_arrest": {
-     "precision": 0.6530612244897959,
-     "recall": 0.7619047619047619,
-     "f1-score": 0.7032967032967034,
+     "precision": 0.875,
+     "recall": 0.8333333333333334,
+     "f1-score": 0.8536585365853658,
      "support": 42.0
     },
     "kyc_bank_fraud": {
-     "precision": 0.7857142857142857,
-     "recall": 0.5238095238095238,
-     "f1-score": 0.6285714285714286,
+     "precision": 0.8888888888888888,
+     "recall": 0.7619047619047619,
+     "f1-score": 0.8205128205128205,
      "support": 21.0
     },
     "utility_disconnection": {
      "precision": 1.0,
-     "recall": 0.4166666666666667,
-     "f1-score": 0.5882352941176471,
+     "recall": 0.5,
+     "f1-score": 0.6666666666666666,
      "support": 12.0
     },
     "job_task_scam": {
      "precision": 1.0,
-     "recall": 0.6666666666666666,
-     "f1-score": 0.8,
+     "recall": 0.5555555555555556,
+     "f1-score": 0.7142857142857143,
      "support": 18.0
     },
     "investment_trading": {
      "precision": 1.0,
-     "recall": 0.42105263157894735,
-     "f1-score": 0.5925925925925926,
+     "recall": 0.5263157894736842,
+     "f1-score": 0.6896551724137931,
      "support": 19.0
     },
     "lottery_prize": {
-     "precision": 1.0,
+     "precision": 0.8333333333333334,
      "recall": 0.38461538461538464,
-     "f1-score": 0.5555555555555556,
+     "f1-score": 0.5263157894736842,
      "support": 13.0
     },
     "sextortion_blackmail": {
      "precision": 1.0,
-     "recall": 0.5833333333333334,
-     "f1-score": 0.7368421052631579,
+     "recall": 0.25,
+     "f1-score": 0.4,
      "support": 12.0
     },
     "courier_customs": {
      "precision": 1.0,
-     "recall": 0.6153846153846154,
-     "f1-score": 0.7619047619047619,
+     "recall": 0.5384615384615384,
+     "f1-score": 0.7,
      "support": 13.0
     },
     "other_scam": {
@@ -1186,236 +1058,22 @@
      "support": 14.0
     },
     "legitimate": {
-     "precision": 0.7087378640776699,
-     "recall": 0.948051948051948,
-     "f1-score": 0.8111111111111111,
+     "precision": 0.7149532710280374,
+     "recall": 0.9935064935064936,
+     "f1-score": 0.8315217391304348,
      "support": 154.0
     },
-    "accuracy": 0.7484276729559748,
+    "accuracy": 0.7830188679245284,
     "macro avg": {
-     "precision": 0.914751337428175,
-     "recall": 0.5607199817726134,
-     "f1-score": 0.6622553996857403,
+     "precision": 0.9312175493250259,
+     "recall": 0.5629407142565037,
+     "f1-score": 0.6647060883512924,
      "support": 318.0
     },
     "weighted avg": {
-     "precision": 0.7989754795488447,
-     "recall": 0.7484276729559748,
-     "f1-score": 0.7313175064484526,
-     "support": 318.0
-    }
-   },
-   "labels": [
-    "digital_arrest",
-    "kyc_bank_fraud",
-    "utility_disconnection",
-    "job_task_scam",
-    "investment_trading",
-    "lottery_prize",
-    "sextortion_blackmail",
-    "courier_customs",
-    "other_scam",
-    "legitimate"
-   ],
-   "confusion": [
-    [
-     32,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     10
-    ],
-    [
-     2,
-     11,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     8
-    ],
-    [
-     1,
-     0,
-     5,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     6
-    ],
-    [
-     0,
-     0,
-     0,
-     12,
-     0,
-     0,
-     0,
-     0,
-     0,
-     6
-    ],
-    [
-     0,
-     0,
-     0,
-     0,
-     8,
-     0,
-     0,
-     0,
-     0,
-     11
-    ],
-    [
-     1,
-     0,
-     0,
-     0,
-     0,
-     5,
-     0,
-     0,
-     0,
-     7
-    ],
-    [
-     3,
-     0,
-     0,
-     0,
-     0,
-     0,
-     7,
-     0,
-     0,
-     2
-    ],
-    [
-     2,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     8,
-     0,
-     3
-    ],
-    [
-     0,
-     3,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     4,
-     7
-    ],
-    [
-     8,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     146
-    ]
-   ]
-  },
-  "category": {
-   "n": 318,
-   "accuracy": 0.7987421383647799,
-   "macro_f1": 0.7403130039894745,
-   "per_class": {
-    "digital_arrest": {
-     "precision": 0.5,
-     "recall": 0.8333333333333334,
-     "f1-score": 0.625,
-     "support": 42.0
-    },
-    "kyc_bank_fraud": {
-     "precision": 0.5714285714285714,
-     "recall": 0.5714285714285714,
-     "f1-score": 0.5714285714285714,
-     "support": 21.0
-    },
-    "utility_disconnection": {
-     "precision": 0.5555555555555556,
-     "recall": 0.4166666666666667,
-     "f1-score": 0.47619047619047616,
-     "support": 12.0
-    },
-    "job_task_scam": {
-     "precision": 0.875,
-     "recall": 0.7777777777777778,
-     "f1-score": 0.8235294117647058,
-     "support": 18.0
-    },
-    "investment_trading": {
-     "precision": 1.0,
-     "recall": 0.7368421052631579,
-     "f1-score": 0.8484848484848485,
-     "support": 19.0
-    },
-    "lottery_prize": {
-     "precision": 1.0,
-     "recall": 0.8461538461538461,
-     "f1-score": 0.9166666666666666,
-     "support": 13.0
-    },
-    "sextortion_blackmail": {
-     "precision": 1.0,
-     "recall": 0.6666666666666666,
-     "f1-score": 0.8,
-     "support": 12.0
-    },
-    "courier_customs": {
-     "precision": 0.9090909090909091,
-     "recall": 0.7692307692307693,
-     "f1-score": 0.8333333333333334,
-     "support": 13.0
-    },
-    "other_scam": {
-     "precision": 1.0,
-     "recall": 0.42857142857142855,
-     "f1-score": 0.6,
-     "support": 14.0
-    },
-    "legitimate": {
-     "precision": 0.9144736842105263,
-     "recall": 0.9025974025974026,
-     "f1-score": 0.9084967320261438,
-     "support": 154.0
-    },
-    "accuracy": 0.7987421383647799,
-    "macro avg": {
-     "precision": 0.8325548720285563,
-     "recall": 0.6949268567689619,
-     "f1-score": 0.7403130039894745,
-     "support": 318.0
-    },
-    "weighted avg": {
-     "precision": 0.8366786033121684,
-     "recall": 0.7987421383647799,
-     "f1-score": 0.803671459054367,
+     "precision": 0.8312981249632635,
+     "recall": 0.7830188679245284,
+     "f1-score": 0.7612065855717819,
      "support": 318.0
     }
    },
@@ -1445,91 +1103,234 @@
      7
     ],
     [
-     2,
-     12,
-     4,
+     0,
+     16,
      0,
      0,
      0,
      0,
      0,
      0,
-     3
+     0,
+     5
     ],
     [
-     5,
-     0,
-     5,
-     0,
-     0,
-     0,
-     0,
-     1,
-     0,
-     1
-    ],
-    [
-     3,
-     0,
-     0,
-     14,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1
-    ],
-    [
-     2,
-     0,
      0,
      2,
-     14,
+     6,
      0,
      0,
      0,
      0,
-     1
+     0,
+     0,
+     4
     ],
     [
-     2,
-     0,
-     0,
-     0,
-     0,
-     11,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     4,
-     0,
-     0,
-     0,
-     0,
-     0,
-     8,
-     0,
-     0,
-     0
-    ],
-    [
-     3,
-     0,
-     0,
-     0,
      0,
      0,
      0,
      10,
      0,
-     0
+     1,
+     0,
+     0,
+     0,
+     7
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     8
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     8
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     8
     ],
     [
      2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     4
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     10
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     153
+    ]
+   ]
+  },
+  "category_hier": {
+   "n": 318,
+   "accuracy": 0.8333333333333334,
+   "macro_f1": 0.7397393527783671,
+   "per_class": {
+    "digital_arrest": {
+     "precision": 0.6507936507936508,
+     "recall": 0.9761904761904762,
+     "f1-score": 0.780952380952381,
+     "support": 42.0
+    },
+    "kyc_bank_fraud": {
+     "precision": 0.625,
+     "recall": 0.9523809523809523,
+     "f1-score": 0.7547169811320755,
+     "support": 21.0
+    },
+    "utility_disconnection": {
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1-score": 0.6666666666666666,
+     "support": 12.0
+    },
+    "job_task_scam": {
+     "precision": 0.8666666666666667,
+     "recall": 0.7222222222222222,
+     "f1-score": 0.7878787878787878,
+     "support": 18.0
+    },
+    "investment_trading": {
+     "precision": 0.9230769230769231,
+     "recall": 0.631578947368421,
+     "f1-score": 0.75,
+     "support": 19.0
+    },
+    "lottery_prize": {
+     "precision": 0.7,
+     "recall": 0.5384615384615384,
+     "f1-score": 0.6086956521739131,
+     "support": 13.0
+    },
+    "sextortion_blackmail": {
+     "precision": 1.0,
+     "recall": 0.5833333333333334,
+     "f1-score": 0.7368421052631579,
+     "support": 12.0
+    },
+    "courier_customs": {
+     "precision": 0.9,
+     "recall": 0.6923076923076923,
+     "f1-score": 0.782608695652174,
+     "support": 13.0
+    },
+    "other_scam": {
+     "precision": 1.0,
+     "recall": 0.42857142857142855,
+     "f1-score": 0.6,
+     "support": 14.0
+    },
+    "legitimate": {
+     "precision": 0.9230769230769231,
+     "recall": 0.935064935064935,
+     "f1-score": 0.9290322580645162,
+     "support": 154.0
+    },
+    "accuracy": 0.8333333333333334,
+    "macro avg": {
+     "precision": 0.8588614163614163,
+     "recall": 0.6960111525900999,
+     "f1-score": 0.7397393527783671,
+     "support": 318.0
+    },
+    "weighted avg": {
+     "precision": 0.8633667956781166,
+     "recall": 0.8333333333333334,
+     "f1-score": 0.8285563028692587,
+     "support": 318.0
+    }
+   },
+   "labels": [
+    "digital_arrest",
+    "kyc_bank_fraud",
+    "utility_disconnection",
+    "job_task_scam",
+    "investment_trading",
+    "lottery_prize",
+    "sextortion_blackmail",
+    "courier_customs",
+    "other_scam",
+    "legitimate"
+   ],
+   "confusion": [
+    [
+     41,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     6,
      6,
      0,
      0,
@@ -1537,11 +1338,69 @@
      0,
      0,
      0,
-     6,
      0
     ],
     [
+     0,
+     0,
+     0,
+     13,
+     1,
+     3,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     5,
+     0,
+     0,
+     0,
      12,
+     0,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     5,
+     0,
+     1,
+     0,
+     7,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     1
+    ],
+    [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     0,
+     1
+    ],
+    [
      3,
      0,
      0,
@@ -1550,73 +1409,22 @@
      0,
      0,
      0,
-     139
+     6,
+     5
+    ],
+    [
+     7,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     144
     ]
    ]
-  },
-  "tactics_rules": {
-   "exact": {
-    "precision": 0.22789115646258504,
-    "recall": 0.23885918003565063,
-    "f1": 0.23324630113141862
-   },
-   "partial": {
-    "precision": 0.7414965986394558,
-    "recall": 0.7254901960784313,
-    "f1": 0.7334060738316057
-   },
-   "per_tactic_partial": {
-    "AUTHORITY_IMPERSONATION": {
-     "precision": 0.5741626794258373,
-     "recall": 0.9224137931034483,
-     "f1": 0.7077694788192818,
-     "support": 116
-    },
-    "URGENCY_THREAT": {
-     "precision": 0.7162162162162162,
-     "recall": 0.6956521739130435,
-     "f1": 0.7057844361215148,
-     "support": 69
-    },
-    "ISOLATION_SECRECY": {
-     "precision": 0.9722222222222222,
-     "recall": 0.9117647058823529,
-     "f1": 0.9410234171725932,
-     "support": 34
-    },
-    "PAYMENT_DEMAND": {
-     "precision": 0.8620689655172413,
-     "recall": 0.5280898876404494,
-     "f1": 0.6549609810479375,
-     "support": 89
-    },
-    "PERSONAL_INFO_REQUEST": {
-     "precision": 1.0,
-     "recall": 0.8867924528301887,
-     "f1": 0.9400000000000001,
-     "support": 53
-    },
-    "SUSPICIOUS_LINK_OR_APP": {
-     "precision": 0.9629629629629629,
-     "recall": 0.7352941176470589,
-     "f1": 0.8338678640153945,
-     "support": 68
-    },
-    "TOO_GOOD_TO_BE_TRUE": {
-     "precision": 0.8113207547169812,
-     "recall": 0.6119402985074627,
-     "f1": 0.6976652156707559,
-     "support": 67
-    },
-    "FEAR_LEGAL_CONSEQUENCE": {
-     "precision": 0.631578947368421,
-     "recall": 0.5538461538461539,
-     "f1": 0.5901639344262295,
-     "support": 65
-    }
-   },
-   "n_gold": 561,
-   "n_pred": 588
   }
  }
 }

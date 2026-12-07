@@ -41,9 +41,9 @@ consistency, duplicate ids, family leakage between splits and identical text acr
 
 | split | n | SCAM | SAFE | spans | noisy |
 |---|---|---|---|---|---|
-| train | 2268 | 1404 | 864 | 5274 | 615 |
-| val | 700 | 520 | 180 | 1828 | 227 |
-| test | 696 | 520 | 176 | 2040 | 207 |
+| train | 2444 | 1508 | 936 | 5455 | 670 |
+| val | 700 | 520 | 180 | 1878 | 167 |
+| test | 700 | 520 | 180 | 2132 | 213 |
 | hand_test | 318 | 164 | 154 | 561 | 0 |
 
 ### Category by split
@@ -51,11 +51,11 @@ consistency, duplicate ids, family leakage between splits and identical text acr
 | category | train | val | test | hand_test |
 |---|---|---|---|---|
 | courier_customs | 156 | 52 | 52 | 13 |
-| digital_arrest | 312 | 104 | 104 | 42 |
+| digital_arrest | 364 | 104 | 104 | 42 |
 | investment_trading | 156 | 52 | 52 | 19 |
 | job_task_scam | 156 | 52 | 52 | 18 |
-| kyc_bank_fraud | 208 | 52 | 52 | 21 |
-| legitimate | 864 | 180 | 176 | 154 |
+| kyc_bank_fraud | 260 | 52 | 52 | 21 |
+| legitimate | 936 | 180 | 180 | 154 |
 | lottery_prize | 104 | 52 | 52 | 13 |
 | other_scam | 104 | 52 | 52 | 14 |
 | sextortion_blackmail | 104 | 52 | 52 | 12 |
@@ -65,26 +65,26 @@ consistency, duplicate ids, family leakage between splits and identical text acr
 
 | language_mix | train | val | test | hand_test |
 |---|---|---|---|---|
-| english | 675 | 193 | 207 | 132 |
-| hindi_devanagari | 91 | 38 | 31 | 17 |
-| hinglish | 703 | 221 | 195 | 80 |
-| kanglish | 729 | 207 | 228 | 72 |
-| kannada_script | 70 | 41 | 35 | 17 |
+| english | 532 | 163 | 157 | 132 |
+| hindi_devanagari | 409 | 127 | 129 | 17 |
+| hinglish | 501 | 141 | 142 | 80 |
+| kanglish | 556 | 149 | 135 | 72 |
+| kannada_script | 446 | 120 | 137 | 17 |
 
 ### Tactic spans by split
 
 | tactic | train | val | test | hand_test |
 |---|---|---|---|---|
-| AUTHORITY_IMPERSONATION | 988 | 312 | 449 | 116 |
-| URGENCY_THREAT | 906 | 320 | 239 | 69 |
-| ISOLATION_SECRECY | 260 | 208 | 104 | 34 |
-| PAYMENT_DEMAND | 676 | 364 | 416 | 89 |
-| PERSONAL_INFO_REQUEST | 572 | 104 | 208 | 53 |
-| SUSPICIOUS_LINK_OR_APP | 728 | 208 | 208 | 68 |
-| TOO_GOOD_TO_BE_TRUE | 572 | 156 | 208 | 67 |
-| FEAR_LEGAL_CONSEQUENCE | 572 | 156 | 208 | 65 |
+| AUTHORITY_IMPERSONATION | 1023 | 364 | 468 | 116 |
+| URGENCY_THREAT | 948 | 266 | 312 | 69 |
+| ISOLATION_SECRECY | 416 | 104 | 104 | 34 |
+| PAYMENT_DEMAND | 832 | 416 | 260 | 89 |
+| PERSONAL_INFO_REQUEST | 520 | 156 | 260 | 53 |
+| SUSPICIOUS_LINK_OR_APP | 676 | 156 | 312 | 68 |
+| TOO_GOOD_TO_BE_TRUE | 572 | 208 | 156 | 67 |
+| FEAR_LEGAL_CONSEQUENCE | 468 | 208 | 260 | 65 |
 
-Template families: train 51, val 15, test 15.
+Template families: train 55, val 15, test 15.
 
 ## Limitations
 * **Synthetic**: messages are generated from a limited number of hand-written templates, so vocabulary and
